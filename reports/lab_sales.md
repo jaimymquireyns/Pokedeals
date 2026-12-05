@@ -1,6 +1,6 @@
-# Testlab op echte verkopen (2026-12-03)
+# Testlab op echte verkopen (2026-12-05)
 
-Cardmarket-verkoopgemiddelden van 20525 kaarten, van 2026-09-21 t/m 2026-12-03. Testmomenten met een uitkomst na 30 dagen: 125692 (6082 kaarten, 44 data, 2026-09-21 t/m 2026-11-03). Vandaag te beoordelen: 5975 kaarten.
+Cardmarket-verkoopgemiddelden van 20576 kaarten, van 2026-09-21 t/m 2026-12-04. Testmomenten met een uitkomst na 30 dagen: 131420 (6088 kaarten, 45 data, 2026-09-21 t/m 2026-11-04). Vandaag te beoordelen: 6014 kaarten.
 
 Uitkomst: steeg het verkoopgemiddelde van 30 dagen (echte verkopen, niet te sturen met een vraagprijs). Handel = kopen tegen de goedkoopste aanbieding plus verzending, na 30 dagen verkopen tegen het verkoopgemiddelde min commissie en verpakking.
 
@@ -10,88 +10,88 @@ Uitkomst: steeg het verkoopgemiddelde van 30 dagen (echte verkopen, niet te stur
 
 | methode | vaardigheid | toplijst: kans | stegen echt | mediaan stijging | handel: mediaan | handel: met winst |
 |---|---|---|---|---|---|---|
-| basis | +0.0% | 24% | 26% (3124) | +0.2% | +70.4% | 73% |
-| verkopen | +5.3% | 42% | 52% (3124) | +11.2% | +341.4% | 97% |
-| aanbod | +4.2% | 34% | 32% (3124) | +4.5% | +51.8% | 74% |
-| logistisch | +13.3% | 62% | 54% (3124) | +12.3% | +341.2% | 94% |
-| boom | +20.2% | 69% | 76% (3124) | +27.3% | +332.8% | 96% |
+| basis | +0.0% | 23% | 25% (3276) | +0.0% | +70.1% | 74% |
+| verkopen | +4.8% | 43% | 49% (3276) | +9.1% | +305.5% | 96% |
+| aanbod | +3.8% | 34% | 34% (3276) | +4.7% | +80.7% | 79% |
+| logistisch | +12.3% | 61% | 52% (3276) | +11.2% | +313.9% | 93% |
+| boom | +18.7% | 68% | 74% (3276) | +26.1% | +311.7% | 97% |
 
-Ter vergelijking, alle testkaarten: handel mediaan +45.1%, met winst 73%.
+Ter vergelijking, alle testkaarten: handel mediaan +46.3%, met winst 74%.
 
-**Toets op tijd** (basis: 19% steeg zoveel)
+**Toets op tijd** (basis: 18% steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans | stegen echt | mediaan stijging | handel: mediaan | handel: met winst |
 |---|---|---|---|---|---|---|
-| basis | +0.0% | 27% | 20% (2593) | -3.4% | +36.5% | 67% |
-| verkopen | -1.0% | 55% | 34% (2593) | +4.5% | +314.3% | 96% |
-| aanbod | +1.4% | 40% | 29% (2593) | +3.1% | +71.0% | 77% |
-| logistisch | -1.8% | 75% | 32% (2593) | +4.9% | +455.9% | 97% |
-| boom | +4.6% | 71% | 49% (2593) | +9.4% | +355.5% | 99% |
+| basis | +0.0% | 27% | 19% (2593) | -3.6% | +40.8% | 68% |
+| verkopen | -1.8% | 54% | 32% (2593) | +3.8% | +307.5% | 96% |
+| aanbod | +0.7% | 40% | 28% (2593) | +2.9% | +71.1% | 77% |
+| logistisch | -3.8% | 73% | 27% (2593) | +3.6% | +433.5% | 97% |
+| boom | +2.6% | 69% | 42% (2593) | +7.0% | +323.1% | 98% |
 
-Ter vergelijking, alle testkaarten: handel mediaan +45.4%, met winst 73%.
+Ter vergelijking, alle testkaarten: handel mediaan +45.2%, met winst 73%.
 
-**Winnaar: boom.** Toplijst in de toets: 76% steeg minstens 10% (basis 24%); handel met winst 96%.
+**Winnaar: boom.** Toplijst in de toets: 74% steeg minstens 10% (basis 24%); handel met winst 97%.
 
 Toplijst van vandaag (eerste 15):
 
 | kaart | verkoopgemiddelde 30d | goedkoopste | kans |
 |---|---|---|---|
-| Primeape (Southern Islands 18) | EUR 40.57 | EUR 25.00 | 86% |
-| Kingdra (Neo Genesis 8) | EUR 11.88 | EUR 1.00 | 83% |
-| Togepi (Southern Islands 4) | EUR 162.51 | EUR 69.88 | 82% |
-| Vileplume (Southern Islands 17) | EUR 72.93 | EUR 59.99 | 82% |
-| Butterfree (Southern Islands 9) | EUR 61.10 | EUR 19.90 | 82% |
-| Raikou (Skyridge 28) | EUR 292.18 | EUR 69.99 | 82% |
-| Terrakion (Noble Victories 99) | EUR 35.94 | EUR 1.99 | 82% |
-| Milotic (Supreme Victors 70) | EUR 55.40 | EUR 44.99 | 82% |
-| Raticate (Southern Islands 6) | EUR 30.91 | EUR 17.89 | 81% |
-| Zapdos (Aquapolis 44) | EUR 265.81 | EUR 39.98 | 80% |
-| Entei (Call of Legends SL3) | EUR 145.44 | EUR 34.90 | 80% |
-| Eevee (Delta Species 69) | EUR 5.50 | EUR 0.10 | 80% |
-| Suicune (Neo Revelation 14) | EUR 134.75 | EUR 14.99 | 79% |
-| Ho-Oh ex (POP Series 3 17) | EUR 36.63 | EUR 2.99 | 79% |
-| Rocket's Moltres ex (Team Rocket Returns 100) | EUR 286.89 | EUR 50.00 | 79% |
+| Kingdra (Neo Genesis 8) | EUR 11.88 | EUR 1.00 | 91% |
+| Azumarill (Neo Genesis 2) | EUR 20.60 | EUR 3.98 | 89% |
+| Heracross (Neo Genesis 6) | EUR 28.65 | EUR 3.90 | 86% |
+| Espeon (Undaunted 81) | EUR 150.89 | EUR 18.99 | 84% |
+| Electabuzz (Platinum 128) | EUR 12.82 | EUR 1.50 | 82% |
+| Tyranitar ex δ (Dragon Frontiers 99) | EUR 100.86 | EUR 14.99 | 82% |
+| Raichu ex (Emerald 97) | EUR 88.83 | EUR 18.90 | 80% |
+| Absol (Holon Phantoms 18) | EUR 4.62 | EUR 0.60 | 80% |
+| Mawile (Holon Phantoms 23) | EUR 3.87 | EUR 0.39 | 80% |
+| Mew (Legend Maker 10) | EUR 111.98 | EUR 10.50 | 78% |
+| Mewtwo (Legendary Collection 29) | EUR 40.27 | EUR 15.00 | 78% |
+| Togetic (Aquapolis 39) | EUR 178.17 | EUR 17.00 | 78% |
+| Gardevoir (Power Keepers 9) | EUR 7.92 | EUR 0.50 | 78% |
+| Suicune (Neo Revelation 14) | EUR 134.75 | EUR 14.99 | 77% |
+| Lugia (POP Series 5 2) | EUR 114.71 | EUR 74.95 | 77% |
 
 Sets met de meeste kansrijke kaarten:
 
 | set | kaarten | gemiddelde kans |
 |---|---|---|
-| Aquapolis | 41 | 64% |
-| Expedition Base Set | 37 | 66% |
-| Skyridge | 31 | 65% |
-| Neo Destiny | 20 | 62% |
-| Unseen Forces | 19 | 66% |
-| Southern Islands | 17 | 75% |
-| Legendary Collection | 17 | 64% |
-| SM Black Star Promos | 15 | 66% |
-| FireRed & LeafGreen | 15 | 63% |
-| Call of Legends | 15 | 62% |
+| Aquapolis | 35 | 61% |
+| Expedition Base Set | 33 | 62% |
+| Skyridge | 30 | 60% |
+| Delta Species | 20 | 63% |
+| Unseen Forces | 18 | 63% |
+| Neo Destiny | 18 | 59% |
+| FireRed & LeafGreen | 18 | 57% |
+| Southern Islands | 17 | 68% |
+| Team Rocket Returns | 15 | 60% |
+| Legendary Collection | 14 | 63% |
 
 ## Kans dat de verkoopprijs +20% stijgt in 30 dagen
 
-**Toets op kaarten** (basis: 14% steeg zoveel)
+**Toets op kaarten** (basis: 13% steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans | stegen echt | mediaan stijging | handel: mediaan | handel: met winst |
 |---|---|---|---|---|---|---|
-| basis | +0.0% | 13% | 15% (3124) | +0.2% | +70.4% | 73% |
-| verkopen | +3.3% | 27% | 36% (3124) | +11.2% | +341.4% | 97% |
-| aanbod | +2.4% | 20% | 19% (3124) | +4.5% | +51.8% | 74% |
-| logistisch | +10.0% | 44% | 40% (3124) | +12.0% | +408.6% | 97% |
-| boom | +18.6% | 54% | 63% (3124) | +30.2% | +388.2% | 98% |
+| basis | +0.0% | 13% | 15% (3276) | +0.0% | +70.1% | 74% |
+| verkopen | +3.0% | 28% | 32% (3276) | +9.1% | +305.5% | 96% |
+| aanbod | +2.2% | 20% | 17% (3276) | +4.6% | +51.5% | 74% |
+| logistisch | +9.7% | 43% | 39% (3276) | +11.0% | +353.7% | 94% |
+| boom | +17.9% | 52% | 60% (3276) | +28.4% | +345.5% | 97% |
 
-Ter vergelijking, alle testkaarten: handel mediaan +45.1%, met winst 73%.
+Ter vergelijking, alle testkaarten: handel mediaan +46.3%, met winst 74%.
 
-**Toets op tijd** (basis: 9% steeg zoveel)
+**Toets op tijd** (basis: 8% steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans | stegen echt | mediaan stijging | handel: mediaan | handel: met winst |
 |---|---|---|---|---|---|---|
-| basis | +0.0% | 17% | 10% (2593) | -3.4% | +36.5% | 67% |
-| verkopen | -5.5% | 40% | 17% (2593) | +4.5% | +314.3% | 96% |
-| aanbod | -1.1% | 26% | 15% (2593) | +3.1% | +71.0% | 77% |
-| logistisch | -12.0% | 59% | 16% (2593) | +4.0% | +508.3% | 97% |
-| boom | -1.3% | 54% | 28% (2593) | +8.4% | +387.1% | 99% |
+| basis | +0.0% | 17% | 10% (2593) | -3.6% | +40.8% | 68% |
+| verkopen | -6.6% | 40% | 14% (2593) | +3.8% | +307.5% | 96% |
+| aanbod | -2.0% | 25% | 15% (2593) | +2.9% | +71.1% | 77% |
+| logistisch | -14.6% | 57% | 12% (2593) | +3.1% | +491.0% | 97% |
+| boom | -4.8% | 52% | 20% (2593) | +5.8% | +364.5% | 98% |
 
-Ter vergelijking, alle testkaarten: handel mediaan +45.4%, met winst 73%.
+Ter vergelijking, alle testkaarten: handel mediaan +45.2%, met winst 73%.
 
 **Geen winnaar:** geen methode is beter dan voor elke kaart hetzelfde percentage. Geen toplijst.
 

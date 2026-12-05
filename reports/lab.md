@@ -1,77 +1,77 @@
-# Testlab kansen (2026-12-03)
+# Testlab kansen (2026-12-05)
 
-26757 testmomenten van 4829 kaarten, op 76 data (2026-08-10 t/m 2026-10-29). Vandaag te beoordelen: 5445 kaarten.
+27847 testmomenten van 4866 kaarten, op 78 data (2026-08-10 t/m 2026-10-31). Vandaag te beoordelen: 5457 kaarten.
 
 Toplijst = de 5% kaarten met de hoogste kans. 'Stegen echt' is hoeveel daarvan na 30 dagen echt minstens zoveel hoger stonden. Vaardigheid boven 0 = de methode weet iets dat 'voor elke kaart hetzelfde percentage' niet weet.
 
 ## Kans op +10% in 30 dagen
 
-**Toets op kaarten** (basis: 21% van alle kaarten steeg zoveel)
+**Toets op kaarten** (basis: 22% van alle kaarten steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans gezegd | toplijst: stegen echt | toplijst: mediaan rendement |
 |---|---|---|---|---|
-| basis | +0.0% | 22% | 28% (674) | +0.0% |
-| tabel | +3.1% | 39% | 44% (674) | +2.1% |
-| afstand | +3.3% | 40% | 44% (674) | +2.9% |
-| logistisch | +6.4% | 54% | 40% (674) | +0.0% |
-| boom | +11.2% | 59% | 53% (674) | +13.1% |
+| basis | +0.0% | 21% | 27% (693) | +0.0% |
+| tabel | +2.4% | 41% | 41% (693) | +0.2% |
+| afstand | +2.9% | 41% | 44% (693) | +1.8% |
+| logistisch | +6.8% | 55% | 44% (693) | +0.0% |
+| boom | +12.1% | 57% | 55% (693) | +14.3% |
 
 **Toets op tijd** (basis: 22% van alle kaarten steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans gezegd | toplijst: stegen echt | toplijst: mediaan rendement |
 |---|---|---|---|---|
-| basis | +0.0% | 21% | 30% (608) | +0.0% |
-| tabel | +2.9% | 35% | 47% (608) | +2.9% |
-| afstand | +2.9% | 38% | 43% (608) | +0.7% |
-| logistisch | +6.6% | 52% | 43% (608) | +0.0% |
-| boom | +10.7% | 57% | 51% (608) | +11.7% |
+| basis | +0.0% | 20% | 30% (634) | +0.0% |
+| tabel | +3.1% | 35% | 47% (634) | +3.0% |
+| afstand | +3.1% | 38% | 43% (634) | +0.2% |
+| logistisch | +7.0% | 52% | 42% (634) | +0.0% |
+| boom | +11.3% | 57% | 51% (634) | +11.6% |
 
-**Winnaar: boom.** In de toets stegen 53% van de toplijst minstens 10% (basis 21%).
+**Winnaar: boom.** In de toets stegen 55% van de toplijst minstens 10% (basis 22%).
 
 Controle: wat voor kaarten staan in de toplijst van de toets? (vloeibaar = minstens 40 prijspunten in 60 dagen en geen sprongen)
 
 | groep | aantal | stegen echt | mediaanprijs | prijspunten | met sprongen | prijs t.o.v. normaal | t.o.v. 60d-minimum | set ouder dan 10 jaar |
 |---|---|---|---|---|---|---|---|---|
-| alle testkaarten | 13487 | 21% | EUR 17.50 | 40 | 43% | x1.00 | x1.21 | 44% |
-| alle vloeibare | 4336 | 18% | EUR 14.00 | 48 | 0% | x1.00 | x1.09 | 31% |
-| toplijst | 674 | 53% | EUR 12.00 | 42 | 70% | x0.80 | x1.00 | 72% |
-| toplijst, vloeibaar | 137 | 54% | EUR 10.00 | 48 | 0% | x0.80 | x1.00 | 50% |
-| toplijst, dun | 537 | 53% | EUR 12.50 | 38 | 88% | x0.78 | x1.00 | 78% |
+| alle testkaarten | 13870 | 22% | EUR 16.80 | 40 | 42% | x1.00 | x1.20 | 44% |
+| alle vloeibare | 4508 | 21% | EUR 13.90 | 48 | 0% | x1.00 | x1.09 | 33% |
+| toplijst | 693 | 55% | EUR 12.00 | 40 | 67% | x0.76 | x1.00 | 66% |
+| toplijst, vloeibaar | 143 | 63% | EUR 10.00 | 49 | 0% | x0.80 | x1.00 | 40% |
+| toplijst, dun | 550 | 52% | EUR 14.00 | 36 | 84% | x0.75 | x1.00 | 72% |
 
 Toplijst van vandaag (eerste 15):
 
 | kaart | prijs | kans |
 |---|---|---|
-| Ditto (ex11 39) | EUR 46.70 | 78% |
-| Veluza (sv04 192) | EUR 4.50 | 75% |
-| Arcanine (hgss1 1) | EUR 30.00 | 75% |
-| Team Aqua's Cacturne (ex4 1) | EUR 9.00 | 75% |
-| Victini (svp 208) | EUR 4.00 | 74% |
-| Area Zero Underdepths (sv07 174) | EUR 4.00 | 73% |
-| Lunatone (ex2 8) | EUR 40.00 | 72% |
-| Mew (sm10 76) | EUR 10.00 | 72% |
+| Mega Lucario ex (me01 160) | EUR 4.50 | 78% |
+| Team Magma's Houndoom (ex4 10) | EUR 85.00 | 75% |
+| Umbreon (dp5 32) | EUR 17.50 | 73% |
+| Typhlosion (neo1 18) | EUR 86.95 | 73% |
+| Gengar (pl4 17) | EUR 50.00 | 72% |
 | Feraligatr (col1 25) | EUR 8.65 | 72% |
-| Pikachu V (swshp SWSH143) | EUR 10.00 | 72% |
-| Deoxys Speed Forme (dp6 26) | EUR 5.99 | 71% |
-| Latios EX (xyp XY72) | EUR 8.64 | 71% |
-| Chesnaught (xy0 5) | EUR 3.00 | 71% |
-| Plusle (dp5 28) | EUR 3.50 | 71% |
-| Ledian (hgss1 25) | EUR 22.00 | 70% |
+| Hitmonchan (pl1 129) | EUR 11.00 | 71% |
+| Charmeleon (bw11 18) | EUR 8.00 | 70% |
+| Vaporeon EX (g1 24) | EUR 13.00 | 70% |
+| Pikachu & Zekrom GX (sm9 162) | EUR 100.00 | 69% |
+| Psyduck (pl1 87) | EUR 10.00 | 68% |
+| Victini (svp 208) | EUR 4.00 | 68% |
+| Guzma (sm3 115) | EUR 9.99 | 68% |
+| Greninja BREAK (xy9 41) | EUR 14.00 | 67% |
+| Regigigas (dp6 15) | EUR 18.00 | 66% |
 
 Sets met de meeste kansrijke kaarten (bij de 10% hoogste kansen van vandaag):
 
 | set | kaarten | gemiddelde kans |
 |---|---|---|
-| xyp | 17 | 53% |
-| ecard3 | 15 | 48% |
-| hgss1 | 14 | 56% |
-| smp | 14 | 54% |
-| ex6 | 13 | 48% |
-| ex10 | 12 | 50% |
-| pl4 | 11 | 51% |
-| ecard2 | 11 | 50% |
-| ex11 | 11 | 48% |
-| ex4 | 10 | 55% |
+| xyp | 18 | 47% |
+| ecard3 | 17 | 48% |
+| ecard2 | 15 | 47% |
+| ex6 | 14 | 47% |
+| hgss1 | 13 | 54% |
+| dp5 | 13 | 53% |
+| ex4 | 11 | 53% |
+| ex2 | 11 | 52% |
+| pl3 | 11 | 46% |
+| ex11 | 11 | 46% |
 
 ## Kans op +20% in 30 dagen
 
@@ -79,66 +79,66 @@ Sets met de meeste kansrijke kaarten (bij de 10% hoogste kansen van vandaag):
 
 | methode | vaardigheid | toplijst: kans gezegd | toplijst: stegen echt | toplijst: mediaan rendement |
 |---|---|---|---|---|
-| basis | +0.0% | 14% | 18% (674) | +0.0% |
-| tabel | +2.9% | 32% | 34% (674) | +2.1% |
-| afstand | +3.5% | 33% | 36% (674) | +3.6% |
-| logistisch | +7.0% | 48% | 32% (674) | +0.0% |
-| boom | +11.8% | 51% | 40% (674) | +5.4% |
+| basis | +0.0% | 14% | 17% (693) | +0.0% |
+| tabel | +2.6% | 33% | 33% (693) | +0.2% |
+| afstand | +3.4% | 34% | 35% (693) | +1.8% |
+| logistisch | +8.2% | 47% | 37% (693) | +0.0% |
+| boom | +12.7% | 51% | 44% (693) | +10.4% |
 
 **Toets op tijd** (basis: 15% van alle kaarten steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans gezegd | toplijst: stegen echt | toplijst: mediaan rendement |
 |---|---|---|---|---|
-| basis | +0.0% | 13% | 19% (608) | +0.0% |
-| tabel | +2.7% | 28% | 38% (608) | +2.9% |
-| afstand | +3.3% | 31% | 39% (608) | +4.9% |
-| logistisch | +6.8% | 48% | 37% (608) | +0.0% |
-| boom | +11.4% | 51% | 43% (608) | +9.5% |
+| basis | +0.0% | 13% | 19% (634) | +0.0% |
+| tabel | +3.0% | 28% | 39% (634) | +3.0% |
+| afstand | +3.6% | 32% | 38% (634) | +2.9% |
+| logistisch | +7.3% | 47% | 36% (634) | +0.0% |
+| boom | +11.7% | 50% | 44% (634) | +9.1% |
 
-**Winnaar: boom.** In de toets stegen 40% van de toplijst minstens 20% (basis 14%).
+**Winnaar: boom.** In de toets stegen 44% van de toplijst minstens 20% (basis 14%).
 
 Controle: wat voor kaarten staan in de toplijst van de toets? (vloeibaar = minstens 40 prijspunten in 60 dagen en geen sprongen)
 
 | groep | aantal | stegen echt | mediaanprijs | prijspunten | met sprongen | prijs t.o.v. normaal | t.o.v. 60d-minimum | set ouder dan 10 jaar |
 |---|---|---|---|---|---|---|---|---|
-| alle testkaarten | 13487 | 14% | EUR 17.50 | 40 | 43% | x1.00 | x1.21 | 44% |
-| alle vloeibare | 4336 | 11% | EUR 14.00 | 48 | 0% | x1.00 | x1.09 | 31% |
-| toplijst | 674 | 40% | EUR 10.00 | 42 | 86% | x0.80 | x1.00 | 76% |
-| toplijst, vloeibaar | 72 | 39% | EUR 9.50 | 49 | 0% | x0.75 | x1.00 | 47% |
-| toplijst, dun | 602 | 40% | EUR 10.00 | 39 | 97% | x0.80 | x1.00 | 79% |
+| alle testkaarten | 13870 | 14% | EUR 16.80 | 40 | 42% | x1.00 | x1.20 | 44% |
+| alle vloeibare | 4508 | 12% | EUR 13.90 | 48 | 0% | x1.00 | x1.09 | 33% |
+| toplijst | 693 | 44% | EUR 16.00 | 37 | 78% | x0.74 | x1.00 | 73% |
+| toplijst, vloeibaar | 84 | 46% | EUR 11.25 | 48 | 0% | x0.74 | x1.00 | 42% |
+| toplijst, dun | 609 | 43% | EUR 18.00 | 35 | 89% | x0.74 | x1.00 | 78% |
 
 Toplijst van vandaag (eerste 15):
 
 | kaart | prijs | kans |
 |---|---|---|
-| Duosion (sv10.5b 119) | EUR 4.90 | 79% |
-| Hoothoot (swsh10tg TG12) | EUR 3.00 | 75% |
-| Meloetta (mep 026) | EUR 12.00 | 72% |
-| Area Zero Underdepths (sv07 174) | EUR 4.00 | 72% |
-| Vulpix (me01 138) | EUR 11.00 | 72% |
-| Charizard (swsh4 25) | EUR 9.00 | 70% |
-| Drapion V (swsh12.5gg GG49) | EUR 6.00 | 68% |
-| Veluza (sv04 192) | EUR 4.50 | 68% |
-| Darkness Energy (sm3 168) | EUR 49.37 | 66% |
-| Victini (svp 208) | EUR 4.00 | 65% |
-| Vileplume ex (ex5 100) | EUR 90.00 | 64% |
-| Mew (sm10 76) | EUR 10.00 | 64% |
-| Ho-Oh (dp3 10) | EUR 55.00 | 64% |
-| Eevee (swshp SWSH118) | EUR 3.00 | 63% |
-| Ampharos (ex10 1) | EUR 64.99 | 63% |
+| Mew (ex12 10) | EUR 220.00 | 74% |
+| Mega Lucario ex (me01 160) | EUR 4.50 | 72% |
+| Team Magma's Houndoom (ex4 10) | EUR 85.00 | 66% |
+| Pikachu & Zekrom GX (sm9 162) | EUR 100.00 | 64% |
+| Rillaboom VMAX (swsh2 193) | EUR 6.00 | 64% |
+| Darkrai (dp4 104) | EUR 320.00 | 64% |
+| Typhlosion (neo1 18) | EUR 86.95 | 61% |
+| Pidgeot (col1 30) | EUR 8.66 | 61% |
+| Duosion (sv10.5b 119) | EUR 4.90 | 61% |
+| Guzma (sm3 115) | EUR 9.99 | 60% |
+| Hitmonchan (pl1 129) | EUR 11.00 | 60% |
+| Umbreon (dp5 32) | EUR 17.50 | 60% |
+| Vaporeon EX (g1 24) | EUR 13.00 | 60% |
+| Aggron ex (ex2 95) | EUR 99.95 | 59% |
+| Feraligatr (col1 25) | EUR 8.65 | 59% |
 
 Sets met de meeste kansrijke kaarten (bij de 10% hoogste kansen van vandaag):
 
 | set | kaarten | gemiddelde kans |
 |---|---|---|
-| ex6 | 20 | 39% |
-| xyp | 19 | 41% |
-| hgss1 | 16 | 43% |
-| ecard3 | 13 | 41% |
-| ex4 | 13 | 40% |
-| ex10 | 12 | 42% |
-| ex5 | 12 | 42% |
-| smp | 12 | 42% |
-| pl3 | 12 | 41% |
-| ex2 | 11 | 42% |
+| xyp | 20 | 39% |
+| ex6 | 16 | 40% |
+| smp | 15 | 37% |
+| hgss1 | 14 | 41% |
+| ex2 | 13 | 43% |
+| ex4 | 13 | 41% |
+| pl3 | 13 | 40% |
+| ex11 | 12 | 40% |
+| ex10 | 11 | 41% |
+| ecard3 | 11 | 40% |
 
