@@ -1,16 +1,16 @@
-# Terugtest advies op Near Mint-geschiedenis (2026-12-09)
+# Terugtest advies op Near Mint-geschiedenis (2026-12-10)
 
-7432 kaarten met genoeg geschiedenis, 2540 daarvan gaven minstens één signaal. Uitkomst na 30 dagen, Verkoop gerekend op EUR 1 boven de 10e goedkoopste aanbieding (de 10e ligt nu gemiddeld x1.41 boven de goedkoopste), min commissie en verpakking; aankoop plus verzending.
+7432 kaarten met genoeg geschiedenis, 2542 daarvan gaven minstens één signaal. Uitkomst na 30 dagen, Verkoop gerekend op EUR 1 boven de 10e goedkoopste aanbieding (de 10e ligt nu gemiddeld x1.41 boven de goedkoopste), min commissie en verpakking; aankoop plus verzending.
 
 | advies | aantal | klopte | gemiddeld rendement |
 |---|---|---|---|
-| Good buy (ver onder normaal) | 245 | 82% | +59.5% |
-|   waarvan diep (35%+ onder normaal) | 140 | 84% | +66.9% |
-|   waarvan mild (20-35% onder) | 105 | 80% | +49.5% |
-|   waarvan set jonger dan 6 maanden | 3 | 33% | -8.0% |
-|   waarvan set ouder dan 6 maanden | 242 | 83% | +60.3% |
-| Sell now (ver boven normaal: zakte daarna) | 1346 | 48% | -3.3% |
-| Toeval: willekeurige kaarten gekocht | 2427 | 66% | +29.5% |
+| Good buy (ver onder normaal) | 246 | 82% | +59.2% |
+|   waarvan diep (35%+ onder normaal) | 141 | 84% | +65.9% |
+|   waarvan mild (20-35% onder) | 105 | 78% | +50.1% |
+|   waarvan set jonger dan 6 maanden | 3 | 33% | -8.3% |
+|   waarvan set ouder dan 6 maanden | 243 | 82% | +60.0% |
+| Sell now (ver boven normaal: zakte daarna) | 1355 | 48% | -3.3% |
+| Toeval: willekeurige kaarten gekocht | 2446 | 66% | +29.6% |
 
 ## Per prijsklasse (prijs op het moment van het signaal)
 
@@ -18,9 +18,9 @@ Kale verandering = de vraagprijs 30 dagen later tegen die van toen, zonder koste
 
 | prijsklasse | Good buy: aantal | klopte | kaal | na kosten | Toeval: aantal | klopte | kaal | na kosten | Sell now: aantal | klopte | kaal |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| onder EUR 10 | 0 | – | – | – | 0 | – | – | – | 339 | 48% | -6.0% |
-| EUR 10-25 | 102 | 80% | +25.1% | +57.8% | 1084 | 63% | +1.8% | +25.7% | 371 | 53% | -5.7% |
-| EUR 25-50 | 57 | 82% | +19.9% | +56.1% | 595 | 63% | +2.4% | +23.5% | 196 | 50% | -4.1% |
-| EUR 50-100 | 36 | 83% | +20.4% | +63.1% | 344 | 69% | +4.9% | +36.5% | 158 | 49% | -0.8% |
-| EUR 100-250 | 32 | 84% | +9.6% | +60.2% | 229 | 74% | +0.0% | +39.9% | 142 | 39% | +4.4% |
-| EUR 250+ | 18 | 89% | +21.6% | +71.0% | 175 | 81% | +3.4% | +46.2% | 140 | 44% | -0.4% |
+| onder EUR 10 | 0 | – | – | – | 0 | – | – | – | 340 | 48% | -5.8% |
+| EUR 10-25 | 103 | 81% | +24.9% | +59.2% | 1088 | 63% | +1.8% | +25.5% | 374 | 53% | -5.6% |
+| EUR 25-50 | 57 | 82% | +19.9% | +52.9% | 602 | 63% | +2.7% | +24.7% | 197 | 50% | -4.0% |
+| EUR 50-100 | 36 | 83% | +20.4% | +61.8% | 348 | 68% | +4.8% | +35.7% | 158 | 49% | -0.8% |
+| EUR 100-250 | 32 | 78% | +9.6% | +59.6% | 233 | 75% | -0.1% | +39.9% | 146 | 41% | +3.9% |
+| EUR 250+ | 18 | 89% | +21.6% | +73.1% | 175 | 81% | +3.4% | +47.2% | 140 | 44% | -0.4% |
