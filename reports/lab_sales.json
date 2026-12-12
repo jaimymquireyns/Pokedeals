@@ -1,52 +1,62 @@
 {
- "today": "2026-12-11",
- "moments": 148773,
+ "today": "2026-12-12",
+ "moments": 148908,
  "up10": {
   "winner": "boom",
   "proof": {
-   "n": 74597,
-   "brier": 0.14082198975369029,
-   "base": 0.22083998016006007,
-   "top_n": 3729,
-   "top_hit": 0.7044784124430142,
-   "top_p": 0.6585945790278163,
-   "top_ret": 0.2140495867768597,
-   "top_trade": 2.8549868073878626,
-   "top_trade_win": 0.9584338964869938,
-   "all_trade": 0.4450218978102191,
-   "all_trade_win": 0.732831078997815,
-   "skill": 0.18223046567427437
+   "n": 74745,
+   "brier": 0.144354996587328,
+   "base": 0.22735968961134523,
+   "top_n": 3737,
+   "top_hit": 0.7000267594327,
+   "top_p": 0.6540592039019877,
+   "top_ret": 0.20955483170466893,
+   "top_trade": 2.948780952380952,
+   "top_trade_win": 0.9630719828739631,
+   "all_trade": 0.46280000000000004,
+   "all_trade_win": 0.7297611880393338,
+   "skill": 0.17826122992064686
   },
   "top": [
    {
-    "product_id": "ex11-68",
-    "name": "Eevee \u03b4",
-    "set_id": "ex11",
-    "set_name": "Delta Species",
-    "number": "68",
-    "sales_avg30": 6.78,
-    "low": 0.99,
-    "chance": 0.665
+    "product_id": "dp6-31",
+    "name": "Jirachi",
+    "set_id": "dp6",
+    "set_name": "Legends Awakened",
+    "number": "31",
+    "sales_avg30": 3.44,
+    "low": 0.5,
+    "chance": 0.598
    },
    {
-    "product_id": "2016xy-1",
-    "name": "Vulpix",
-    "set_id": "2016xy",
-    "set_name": "McDonald's Collection 2016",
-    "number": "1",
-    "sales_avg30": 7.74,
-    "low": 0.1,
-    "chance": 0.637
+    "product_id": "2014xy-5",
+    "name": "Pikachu",
+    "set_id": "2014xy",
+    "set_name": "McDonald's Collection 2014",
+    "number": "5",
+    "sales_avg30": 9.74,
+    "low": 1.99,
+    "chance": 0.595
    },
    {
-    "product_id": "base1-46",
-    "name": "Charmander",
-    "set_id": "base1",
-    "set_name": "Base Set",
-    "number": "46",
-    "sales_avg30": 3.98,
-    "low": 0.02,
-    "chance": 0.626
+    "product_id": "bw5-6",
+    "name": "Leafeon",
+    "set_id": "bw5",
+    "set_name": "Dark Explorers",
+    "number": "6",
+    "sales_avg30": 7.27,
+    "low": 0.69,
+    "chance": 0.593
+   },
+   {
+    "product_id": "neo3-21",
+    "name": "Raichu",
+    "set_id": "neo3",
+    "set_name": "Neo Revelation",
+    "number": "21",
+    "sales_avg30": 8.68,
+    "low": 0.94,
+    "chance": 0.582
    },
    {
     "product_id": "si1-5",
@@ -56,7 +66,7 @@
     "number": "5",
     "sales_avg30": 46.36,
     "low": 25.0,
-    "chance": 0.582
+    "chance": 0.581
    },
    {
     "product_id": "ex16-19",
@@ -64,69 +74,39 @@
     "set_id": "ex16",
     "set_name": "Power Keepers",
     "number": "19",
-    "sales_avg30": 4.16,
+    "sales_avg30": 3.98,
     "low": 0.25,
     "chance": 0.579
    },
    {
-    "product_id": "xy10-77",
-    "name": "Snorlax",
-    "set_id": "xy10",
-    "set_name": "Fates Collide",
-    "number": "77",
-    "sales_avg30": 8.22,
-    "low": 1.0,
-    "chance": 0.569
-   },
-   {
-    "product_id": "ecard3-74",
-    "name": "Machop",
-    "set_id": "ecard3",
-    "set_name": "Skyridge",
-    "number": "74",
-    "sales_avg30": 4.08,
-    "low": 0.5,
-    "chance": 0.566
-   },
-   {
-    "product_id": "2014xy-5",
-    "name": "Pikachu",
-    "set_id": "2014xy",
-    "set_name": "McDonald's Collection 2014",
-    "number": "5",
-    "sales_avg30": 9.34,
-    "low": 1.99,
-    "chance": 0.564
-   },
-   {
-    "product_id": "2014xy-7",
-    "name": "Honedge",
-    "set_id": "2014xy",
-    "set_name": "McDonald's Collection 2014",
-    "number": "7",
-    "sales_avg30": 4.48,
+    "product_id": "2016xy-1",
+    "name": "Vulpix",
+    "set_id": "2016xy",
+    "set_name": "McDonald's Collection 2016",
+    "number": "1",
+    "sales_avg30": 7.74,
     "low": 0.1,
-    "chance": 0.558
+    "chance": 0.573
    },
    {
-    "product_id": "smp-SM96",
-    "name": "Heatran",
-    "set_id": "smp",
-    "set_name": "SM Black Star Promos",
-    "number": "SM96",
-    "sales_avg30": 6.52,
-    "low": 3.0,
-    "chance": 0.553
+    "product_id": "xy6-51",
+    "name": "Dragonite",
+    "set_id": "xy6",
+    "set_name": "Roaring Skies",
+    "number": "51",
+    "sales_avg30": 4.78,
+    "low": 0.5,
+    "chance": 0.57
    },
    {
-    "product_id": "bw6-84",
-    "name": "Altaria",
-    "set_id": "bw6",
-    "set_name": "Dragons Exalted",
-    "number": "84",
-    "sales_avg30": 3.38,
-    "low": 0.2,
-    "chance": 0.551
+    "product_id": "xy6-52",
+    "name": "Dragonite",
+    "set_id": "xy6",
+    "set_name": "Roaring Skies",
+    "number": "52",
+    "sales_avg30": 4.78,
+    "low": 0.5,
+    "chance": 0.57
    },
    {
     "product_id": "bw4-20",
@@ -136,37 +116,17 @@
     "number": "20",
     "sales_avg30": 5.94,
     "low": 0.02,
-    "chance": 0.551
+    "chance": 0.558
    },
    {
-    "product_id": "dp1-37",
+    "product_id": "xy10-77",
     "name": "Snorlax",
-    "set_id": "dp1",
-    "set_name": "Diamond & Pearl",
-    "number": "37",
-    "sales_avg30": 4.68,
-    "low": 0.62,
-    "chance": 0.546
-   },
-   {
-    "product_id": "lc-11",
-    "name": "Gengar",
-    "set_id": "lc",
-    "set_name": "Legendary Collection",
-    "number": "11",
-    "sales_avg30": 127.16,
-    "low": 79.12,
-    "chance": 0.539
-   },
-   {
-    "product_id": "bw5-6",
-    "name": "Leafeon",
-    "set_id": "bw5",
-    "set_name": "Dark Explorers",
-    "number": "6",
-    "sales_avg30": 7.04,
-    "low": 0.69,
-    "chance": 0.537
+    "set_id": "xy10",
+    "set_name": "Fates Collide",
+    "number": "77",
+    "sales_avg30": 8.17,
+    "low": 1.0,
+    "chance": 0.557
    },
    {
     "product_id": "si1-17",
@@ -176,27 +136,7 @@
     "number": "17",
     "sales_avg30": 83.07,
     "low": 59.99,
-    "chance": 0.533
-   },
-   {
-    "product_id": "pop6-3",
-    "name": "Manaphy",
-    "set_id": "pop6",
-    "set_name": "POP Series 6",
-    "number": "3",
-    "sales_avg30": 4.11,
-    "low": 0.5,
-    "chance": 0.529
-   },
-   {
-    "product_id": "base1-17",
-    "name": "Beedrill",
-    "set_id": "base1",
-    "set_name": "Base Set",
-    "number": "17",
-    "sales_avg30": 4.99,
-    "low": 0.1,
-    "chance": 0.526
+    "chance": 0.548
    },
    {
     "product_id": "neo4-25",
@@ -206,17 +146,57 @@
     "number": "25",
     "sales_avg30": 8.73,
     "low": 0.9,
-    "chance": 0.521
+    "chance": 0.541
    },
    {
-    "product_id": "neo3-21",
-    "name": "Raichu",
-    "set_id": "neo3",
-    "set_name": "Neo Revelation",
-    "number": "21",
-    "sales_avg30": 8.06,
-    "low": 0.94,
-    "chance": 0.516
+    "product_id": "2014xy-7",
+    "name": "Honedge",
+    "set_id": "2014xy",
+    "set_name": "McDonald's Collection 2014",
+    "number": "7",
+    "sales_avg30": 4.94,
+    "low": 0.1,
+    "chance": 0.539
+   },
+   {
+    "product_id": "bw9-78",
+    "name": "Hydreigon",
+    "set_id": "bw9",
+    "set_name": "Plasma Freeze",
+    "number": "78",
+    "sales_avg30": 5.82,
+    "low": 0.3,
+    "chance": 0.539
+   },
+   {
+    "product_id": "bw9-39",
+    "name": "Zekrom",
+    "set_id": "bw9",
+    "set_name": "Plasma Freeze",
+    "number": "39",
+    "sales_avg30": 4.68,
+    "low": 0.5,
+    "chance": 0.536
+   },
+   {
+    "product_id": "bw6-84",
+    "name": "Altaria",
+    "set_id": "bw6",
+    "set_name": "Dragons Exalted",
+    "number": "84",
+    "sales_avg30": 3.38,
+    "low": 0.2,
+    "chance": 0.523
+   },
+   {
+    "product_id": "hgss1-12",
+    "name": "Slowking",
+    "set_id": "hgss1",
+    "set_name": "HeartGold SoulSilver",
+    "number": "12",
+    "sales_avg30": 6.98,
+    "low": 1.0,
+    "chance": 0.522
    },
    {
     "product_id": "bw9-67",
@@ -226,17 +206,87 @@
     "number": "67",
     "sales_avg30": 12.94,
     "low": 1.0,
-    "chance": 0.516
+    "chance": 0.52
    },
    {
-    "product_id": "col1-8",
-    "name": "Hitmontop",
-    "set_id": "col1",
-    "set_name": "Call of Legends",
-    "number": "8",
-    "sales_avg30": 6.03,
-    "low": 0.05,
+    "product_id": "neo2-33",
+    "name": "Unown [A]",
+    "set_id": "neo2",
+    "set_name": "Neo Discovery",
+    "number": "33",
+    "sales_avg30": 6.8,
+    "low": 1.0,
+    "chance": 0.517
+   },
+   {
+    "product_id": "dp3-1",
+    "name": "Ampharos",
+    "set_id": "dp3",
+    "set_name": "Secret Wonders",
+    "number": "1",
+    "sales_avg30": 3.22,
+    "low": 0.1,
+    "chance": 0.517
+   },
+   {
+    "product_id": "dp5-6",
+    "name": "Kabutops",
+    "set_id": "dp5",
+    "set_name": "Majestic Dawn",
+    "number": "6",
+    "sales_avg30": 5.0,
+    "low": 0.2,
     "chance": 0.514
+   },
+   {
+    "product_id": "dp5-67",
+    "name": "Kabuto",
+    "set_id": "dp5",
+    "set_name": "Majestic Dawn",
+    "number": "67",
+    "sales_avg30": 5.0,
+    "low": 0.2,
+    "chance": 0.514
+   },
+   {
+    "product_id": "ecard3-138",
+    "name": "Oracle",
+    "set_id": "ecard3",
+    "set_name": "Skyridge",
+    "number": "138",
+    "sales_avg30": 6.72,
+    "low": 1.45,
+    "chance": 0.513
+   },
+   {
+    "product_id": "pop6-3",
+    "name": "Manaphy",
+    "set_id": "pop6",
+    "set_name": "POP Series 6",
+    "number": "3",
+    "sales_avg30": 4.11,
+    "low": 0.5,
+    "chance": 0.512
+   },
+   {
+    "product_id": "ex2-20",
+    "name": "Pichu",
+    "set_id": "ex2",
+    "set_name": "Sandstorm",
+    "number": "20",
+    "sales_avg30": 6.2,
+    "low": 0.4,
+    "chance": 0.506
+   },
+   {
+    "product_id": "ecard2-H26",
+    "name": "Tentacruel",
+    "set_id": "ecard2",
+    "set_name": "Aquapolis",
+    "number": "H26",
+    "sales_avg30": 7.19,
+    "low": 1.5,
+    "chance": 0.504
    },
    {
     "product_id": "ecard3-42",
@@ -246,127 +296,7 @@
     "number": "42",
     "sales_avg30": 6.22,
     "low": 0.75,
-    "chance": 0.511
-   },
-   {
-    "product_id": "dp6-14",
-    "name": "Rayquaza",
-    "set_id": "dp6",
-    "set_name": "Legends Awakened",
-    "number": "14",
-    "sales_avg30": 49.36,
-    "low": 5.0,
-    "chance": 0.509
-   },
-   {
-    "product_id": "xyp-XY37",
-    "name": "Torchic",
-    "set_id": "xyp",
-    "set_name": "XY Black Star Promos",
-    "number": "XY37",
-    "sales_avg30": 5.73,
-    "low": 0.99,
-    "chance": 0.509
-   },
-   {
-    "product_id": "2015xy-7",
-    "name": "Electrike",
-    "set_id": "2015xy",
-    "set_name": "McDonald's Collection 2015",
-    "number": "7",
-    "sales_avg30": 4.75,
-    "low": 0.6,
-    "chance": 0.506
-   },
-   {
-    "product_id": "xyp-XY36",
-    "name": "Treecko",
-    "set_id": "xyp",
-    "set_name": "XY Black Star Promos",
-    "number": "XY36",
-    "sales_avg30": 5.24,
-    "low": 1.0,
-    "chance": 0.506
-   },
-   {
-    "product_id": "ecard1-80",
-    "name": "Haunter",
-    "set_id": "ecard1",
-    "set_name": "Expedition Base Set",
-    "number": "80",
-    "sales_avg30": 7.09,
-    "low": 1.0,
     "chance": 0.504
-   },
-   {
-    "product_id": "bw9-39",
-    "name": "Zekrom",
-    "set_id": "bw9",
-    "set_name": "Plasma Freeze",
-    "number": "39",
-    "sales_avg30": 4.76,
-    "low": 0.5,
-    "chance": 0.498
-   },
-   {
-    "product_id": "col1-16",
-    "name": "Magmortar",
-    "set_id": "col1",
-    "set_name": "Call of Legends",
-    "number": "16",
-    "sales_avg30": 5.05,
-    "low": 0.38,
-    "chance": 0.497
-   },
-   {
-    "product_id": "bw7-94",
-    "name": "Scizor",
-    "set_id": "bw7",
-    "set_name": "Boundaries Crossed",
-    "number": "94",
-    "sales_avg30": 5.94,
-    "low": 0.94,
-    "chance": 0.496
-   },
-   {
-    "product_id": "hgss3-66",
-    "name": "Slowpoke",
-    "set_id": "hgss3",
-    "set_name": "Undaunted",
-    "number": "66",
-    "sales_avg30": 8.21,
-    "low": 0.09,
-    "chance": 0.495
-   },
-   {
-    "product_id": "bw8-17",
-    "name": "Infernape",
-    "set_id": "bw8",
-    "set_name": "Plasma Storm",
-    "number": "17",
-    "sales_avg30": 3.67,
-    "low": 0.2,
-    "chance": 0.495
-   },
-   {
-    "product_id": "pop7-3",
-    "name": "Latias",
-    "set_id": "pop7",
-    "set_name": "POP Series 7",
-    "number": "3",
-    "sales_avg30": 12.8,
-    "low": 1.0,
-    "chance": 0.491
-   },
-   {
-    "product_id": "hgss1-109",
-    "name": "Meganium",
-    "set_id": "hgss1",
-    "set_name": "HeartGold SoulSilver",
-    "number": "109",
-    "sales_avg30": 3.8,
-    "low": 0.6,
-    "chance": 0.491
    },
    {
     "product_id": "xy5-110",
@@ -376,508 +306,7 @@
     "number": "110",
     "sales_avg30": 3.39,
     "low": 1.0,
-    "chance": 0.49
-   },
-   {
-    "product_id": "dp5-4",
-    "name": "Dialga",
-    "set_id": "dp5",
-    "set_name": "Majestic Dawn",
-    "number": "4",
-    "sales_avg30": 9.14,
-    "low": 2.0,
-    "chance": 0.489
-   },
-   {
-    "product_id": "dp2-32",
-    "name": "Ninetales",
-    "set_id": "dp2",
-    "set_name": "Mysterious Treasures",
-    "number": "32",
-    "sales_avg30": 3.93,
-    "low": 0.2,
-    "chance": 0.488
-   },
-   {
-    "product_id": "ex7-60",
-    "name": "Houndour",
-    "set_id": "ex7",
-    "set_name": "Team Rocket Returns",
-    "number": "60",
-    "sales_avg30": 8.24,
-    "low": 1.5,
-    "chance": 0.488
-   },
-   {
-    "product_id": "ex9-14",
-    "name": "Groudon",
-    "set_id": "ex9",
-    "set_name": "Emerald",
-    "number": "14",
-    "sales_avg30": 6.96,
-    "low": 0.5,
-    "chance": 0.487
-   },
-   {
-    "product_id": "dp1-12",
-    "name": "Rhyperior",
-    "set_id": "dp1",
-    "set_name": "Diamond & Pearl",
-    "number": "12",
-    "sales_avg30": 3.75,
-    "low": 0.28,
-    "chance": 0.485
-   },
-   {
-    "product_id": "hgss1-12",
-    "name": "Slowking",
-    "set_id": "hgss1",
-    "set_name": "HeartGold SoulSilver",
-    "number": "12",
-    "sales_avg30": 6.61,
-    "low": 1.0,
-    "chance": 0.483
-   },
-   {
-    "product_id": "si1-18",
-    "name": "Primeape",
-    "set_id": "si1",
-    "set_name": "Southern Islands",
-    "number": "18",
-    "sales_avg30": 41.08,
-    "low": 25.0,
-    "chance": 0.482
-   },
-   {
-    "product_id": "pop6-14",
-    "name": "Chimchar",
-    "set_id": "pop6",
-    "set_name": "POP Series 6",
-    "number": "14",
-    "sales_avg30": 3.35,
-    "low": 0.2,
-    "chance": 0.48
-   },
-   {
-    "product_id": "base3-25",
-    "name": "Lapras",
-    "set_id": "base3",
-    "set_name": "Fossil",
-    "number": "25",
-    "sales_avg30": 8.28,
-    "low": 0.95,
-    "chance": 0.48
-   },
-   {
-    "product_id": "dp5-97",
-    "name": "Garchomp",
-    "set_id": "dp5",
-    "set_name": "Majestic Dawn",
-    "number": "97",
-    "sales_avg30": 137.15,
-    "low": 20.0,
-    "chance": 0.479
-   },
-   {
-    "product_id": "dp3-1",
-    "name": "Ampharos",
-    "set_id": "dp3",
-    "set_name": "Secret Wonders",
-    "number": "1",
-    "sales_avg30": 3.81,
-    "low": 0.1,
-    "chance": 0.475
-   },
-   {
-    "product_id": "ex13-2",
-    "name": "Cradily \u03b4",
-    "set_id": "ex13",
-    "set_name": "Holon Phantoms",
-    "number": "2",
-    "sales_avg30": 9.63,
-    "low": 3.0,
-    "chance": 0.475
-   },
-   {
-    "product_id": "ex14-64",
-    "name": "Squirtle",
-    "set_id": "ex14",
-    "set_name": "Crystal Guardians",
-    "number": "64",
-    "sales_avg30": 4.08,
-    "low": 0.1,
-    "chance": 0.475
-   },
-   {
-    "product_id": "ex6-43",
-    "name": "Parasect",
-    "set_id": "ex6",
-    "set_name": "FireRed & LeafGreen",
-    "number": "43",
-    "sales_avg30": 7.79,
-    "low": 0.79,
-    "chance": 0.471
-   }
-  ],
-  "sets": [
-   {
-    "set_id": "ecard2",
-    "set_name": "Aquapolis",
-    "cards": 32,
-    "avg_chance": 0.357
-   },
-   {
-    "set_id": "smp",
-    "set_name": "SM Black Star Promos",
-    "cards": 31,
-    "avg_chance": 0.334
-   },
-   {
-    "set_id": "ecard3",
-    "set_name": "Skyridge",
-    "cards": 28,
-    "avg_chance": 0.349
-   },
-   {
-    "set_id": "xyp",
-    "set_name": "XY Black Star Promos",
-    "cards": 22,
-    "avg_chance": 0.357
-   },
-   {
-    "set_id": "base1",
-    "set_name": "Base Set",
-    "cards": 19,
-    "avg_chance": 0.384
-   },
-   {
-    "set_id": "neo4",
-    "set_name": "Neo Destiny",
-    "cards": 17,
-    "avg_chance": 0.339
-   },
-   {
-    "set_id": "bw11",
-    "set_name": "Legendary Treasures",
-    "cards": 16,
-    "avg_chance": 0.341
-   },
-   {
-    "set_id": "si1",
-    "set_name": "Southern Islands",
-    "cards": 14,
-    "avg_chance": 0.427
-   },
-   {
-    "set_id": "lc",
-    "set_name": "Legendary Collection",
-    "cards": 12,
-    "avg_chance": 0.359
-   },
-   {
-    "set_id": "dp6",
-    "set_name": "Legends Awakened",
-    "cards": 12,
-    "avg_chance": 0.355
-   },
-   {
-    "set_id": "pl1",
-    "set_name": "Platinum",
-    "cards": 12,
-    "avg_chance": 0.347
-   },
-   {
-    "set_id": "bw9",
-    "set_name": "Plasma Freeze",
-    "cards": 11,
-    "avg_chance": 0.381
-   },
-   {
-    "set_id": "ecard1",
-    "set_name": "Expedition Base Set",
-    "cards": 11,
-    "avg_chance": 0.36
-   },
-   {
-    "set_id": "ex13",
-    "set_name": "Holon Phantoms",
-    "cards": 11,
-    "avg_chance": 0.342
-   },
-   {
-    "set_id": "col1",
-    "set_name": "Call of Legends",
-    "cards": 10,
-    "avg_chance": 0.383
-   },
-   {
-    "set_id": "ex11",
-    "set_name": "Delta Species",
-    "cards": 8,
-    "avg_chance": 0.411
-   },
-   {
-    "set_id": "dp1",
-    "set_name": "Diamond & Pearl",
-    "cards": 8,
-    "avg_chance": 0.392
-   },
-   {
-    "set_id": "2015xy",
-    "set_name": "McDonald's Collection 2015",
-    "cards": 8,
-    "avg_chance": 0.384
-   },
-   {
-    "set_id": "dp2",
-    "set_name": "Mysterious Treasures",
-    "cards": 8,
-    "avg_chance": 0.383
-   },
-   {
-    "set_id": "bw7",
-    "set_name": "Boundaries Crossed",
-    "cards": 8,
-    "avg_chance": 0.374
-   }
-  ]
- },
- "up20": {
-  "winner": "boom",
-  "proof": {
-   "n": 74597,
-   "brier": 0.09049064571611654,
-   "base": 0.12399962464978484,
-   "top_n": 3729,
-   "top_hit": 0.5585947975328507,
-   "top_p": 0.5043104493471838,
-   "top_ret": 0.2478839177750909,
-   "top_trade": 3.30494085532302,
-   "top_trade_win": 0.9702333065164923,
-   "all_trade": 0.4450218978102191,
-   "all_trade_win": 0.732831078997815,
-   "skill": 0.16710761183896428
-  },
-  "top": [
-   {
-    "product_id": "ex11-68",
-    "name": "Eevee \u03b4",
-    "set_id": "ex11",
-    "set_name": "Delta Species",
-    "number": "68",
-    "sales_avg30": 6.78,
-    "low": 0.99,
-    "chance": 0.541
-   },
-   {
-    "product_id": "base1-17",
-    "name": "Beedrill",
-    "set_id": "base1",
-    "set_name": "Base Set",
-    "number": "17",
-    "sales_avg30": 4.99,
-    "low": 0.1,
-    "chance": 0.42
-   },
-   {
-    "product_id": "ex11-77",
-    "name": "Meowth",
-    "set_id": "ex11",
-    "set_name": "Delta Species",
-    "number": "77",
-    "sales_avg30": 3.02,
-    "low": 0.02,
-    "chance": 0.41
-   },
-   {
-    "product_id": "si1-17",
-    "name": "Vileplume",
-    "set_id": "si1",
-    "set_name": "Southern Islands",
-    "number": "17",
-    "sales_avg30": 83.07,
-    "low": 59.99,
-    "chance": 0.375
-   },
-   {
-    "product_id": "dp1-37",
-    "name": "Snorlax",
-    "set_id": "dp1",
-    "set_name": "Diamond & Pearl",
-    "number": "37",
-    "sales_avg30": 4.68,
-    "low": 0.62,
-    "chance": 0.362
-   },
-   {
-    "product_id": "pop7-3",
-    "name": "Latias",
-    "set_id": "pop7",
-    "set_name": "POP Series 7",
-    "number": "3",
-    "sales_avg30": 12.8,
-    "low": 1.0,
-    "chance": 0.356
-   },
-   {
-    "product_id": "bw9-67",
-    "name": "Absol",
-    "set_id": "bw9",
-    "set_name": "Plasma Freeze",
-    "number": "67",
-    "sales_avg30": 12.94,
-    "low": 1.0,
-    "chance": 0.351
-   },
-   {
-    "product_id": "si1-9",
-    "name": "Butterfree",
-    "set_id": "si1",
-    "set_name": "Southern Islands",
-    "number": "9",
-    "sales_avg30": 61.1,
-    "low": 19.9,
-    "chance": 0.324
-   },
-   {
-    "product_id": "base2-60",
-    "name": "Pikachu",
-    "set_id": "base2",
-    "set_name": "Jungle",
-    "number": "60",
-    "sales_avg30": 3.93,
-    "low": 0.05,
-    "chance": 0.323
-   },
-   {
-    "product_id": "2016xy-1",
-    "name": "Vulpix",
-    "set_id": "2016xy",
-    "set_name": "McDonald's Collection 2016",
-    "number": "1",
-    "sales_avg30": 7.74,
-    "low": 0.1,
-    "chance": 0.32
-   },
-   {
-    "product_id": "pop6-3",
-    "name": "Manaphy",
-    "set_id": "pop6",
-    "set_name": "POP Series 6",
-    "number": "3",
-    "sales_avg30": 4.11,
-    "low": 0.5,
-    "chance": 0.309
-   },
-   {
-    "product_id": "si1-5",
-    "name": "Ivysaur",
-    "set_id": "si1",
-    "set_name": "Southern Islands",
-    "number": "5",
-    "sales_avg30": 46.36,
-    "low": 25.0,
-    "chance": 0.305
-   },
-   {
-    "product_id": "bw8-17",
-    "name": "Infernape",
-    "set_id": "bw8",
-    "set_name": "Plasma Storm",
-    "number": "17",
-    "sales_avg30": 3.67,
-    "low": 0.2,
-    "chance": 0.297
-   },
-   {
-    "product_id": "base1-46",
-    "name": "Charmander",
-    "set_id": "base1",
-    "set_name": "Base Set",
-    "number": "46",
-    "sales_avg30": 3.98,
-    "low": 0.02,
-    "chance": 0.294
-   },
-   {
-    "product_id": "bw9-39",
-    "name": "Zekrom",
-    "set_id": "bw9",
-    "set_name": "Plasma Freeze",
-    "number": "39",
-    "sales_avg30": 4.76,
-    "low": 0.5,
-    "chance": 0.292
-   },
-   {
-    "product_id": "ex2-20",
-    "name": "Pichu",
-    "set_id": "ex2",
-    "set_name": "Sandstorm",
-    "number": "20",
-    "sales_avg30": 6.07,
-    "low": 0.4,
-    "chance": 0.292
-   },
-   {
-    "product_id": "sm8-55",
-    "name": "Slowking",
-    "set_id": "sm8",
-    "set_name": "Lost Thunder",
-    "number": "55",
-    "sales_avg30": 4.81,
-    "low": 0.5,
-    "chance": 0.289
-   },
-   {
-    "product_id": "bw6-84",
-    "name": "Altaria",
-    "set_id": "bw6",
-    "set_name": "Dragons Exalted",
-    "number": "84",
-    "sales_avg30": 3.38,
-    "low": 0.2,
-    "chance": 0.286
-   },
-   {
-    "product_id": "neo4-25",
-    "name": "Light Machamp",
-    "set_id": "neo4",
-    "set_name": "Neo Destiny",
-    "number": "25",
-    "sales_avg30": 8.73,
-    "low": 0.9,
-    "chance": 0.281
-   },
-   {
-    "product_id": "neo2-17",
-    "name": "Yanma",
-    "set_id": "neo2",
-    "set_name": "Neo Discovery",
-    "number": "17",
-    "sales_avg30": 20.15,
-    "low": 4.0,
-    "chance": 0.28
-   },
-   {
-    "product_id": "neo2-36",
-    "name": "Yanma",
-    "set_id": "neo2",
-    "set_name": "Neo Discovery",
-    "number": "36",
-    "sales_avg30": 20.15,
-    "low": 4.0,
-    "chance": 0.28
-   },
-   {
-    "product_id": "bw4-20",
-    "name": "Chandelure",
-    "set_id": "bw4",
-    "set_name": "Next Destinies",
-    "number": "20",
-    "sales_avg30": 5.94,
-    "low": 0.02,
-    "chance": 0.272
+    "chance": 0.502
    },
    {
     "product_id": "2015xy-7",
@@ -887,97 +316,37 @@
     "number": "7",
     "sales_avg30": 4.75,
     "low": 0.6,
-    "chance": 0.265
+    "chance": 0.5
    },
    {
-    "product_id": "xy10-77",
-    "name": "Snorlax",
-    "set_id": "xy10",
-    "set_name": "Fates Collide",
-    "number": "77",
-    "sales_avg30": 8.22,
-    "low": 1.0,
-    "chance": 0.256
+    "product_id": "bw7-33",
+    "name": "Psyduck",
+    "set_id": "bw7",
+    "set_name": "Boundaries Crossed",
+    "number": "33",
+    "sales_avg30": 5.2,
+    "low": 0.02,
+    "chance": 0.498
    },
    {
-    "product_id": "ex16-19",
-    "name": "Ninetales",
-    "set_id": "ex16",
-    "set_name": "Power Keepers",
-    "number": "19",
-    "sales_avg30": 4.16,
-    "low": 0.25,
-    "chance": 0.253
+    "product_id": "base1-36",
+    "name": "Magmar",
+    "set_id": "base1",
+    "set_name": "Base Set",
+    "number": "36",
+    "sales_avg30": 4.52,
+    "low": 0.02,
+    "chance": 0.495
    },
    {
-    "product_id": "hgss3-17",
-    "name": "Leafeon",
-    "set_id": "hgss3",
-    "set_name": "Undaunted",
-    "number": "17",
-    "sales_avg30": 94.13,
-    "low": 59.99,
-    "chance": 0.253
-   },
-   {
-    "product_id": "2014xy-7",
-    "name": "Honedge",
-    "set_id": "2014xy",
-    "set_name": "McDonald's Collection 2014",
-    "number": "7",
-    "sales_avg30": 4.48,
-    "low": 0.1,
-    "chance": 0.249
-   },
-   {
-    "product_id": "neo3-21",
-    "name": "Raichu",
-    "set_id": "neo3",
-    "set_name": "Neo Revelation",
-    "number": "21",
-    "sales_avg30": 8.06,
-    "low": 0.94,
-    "chance": 0.248
-   },
-   {
-    "product_id": "dp1-12",
-    "name": "Rhyperior",
-    "set_id": "dp1",
-    "set_name": "Diamond & Pearl",
-    "number": "12",
-    "sales_avg30": 3.75,
-    "low": 0.28,
-    "chance": 0.247
-   },
-   {
-    "product_id": "pop6-14",
-    "name": "Chimchar",
-    "set_id": "pop6",
-    "set_name": "POP Series 6",
-    "number": "14",
-    "sales_avg30": 3.35,
-    "low": 0.2,
-    "chance": 0.244
-   },
-   {
-    "product_id": "dp6-32",
-    "name": "Kyogre",
-    "set_id": "dp6",
-    "set_name": "Legends Awakened",
-    "number": "32",
-    "sales_avg30": 3.26,
-    "low": 0.5,
-    "chance": 0.243
-   },
-   {
-    "product_id": "hgss1-12",
-    "name": "Slowking",
-    "set_id": "hgss1",
-    "set_name": "HeartGold SoulSilver",
-    "number": "12",
-    "sales_avg30": 6.61,
-    "low": 1.0,
-    "chance": 0.241
+    "product_id": "si1-18",
+    "name": "Primeape",
+    "set_id": "si1",
+    "set_name": "Southern Islands",
+    "number": "18",
+    "sales_avg30": 41.08,
+    "low": 25.0,
+    "chance": 0.493
    },
    {
     "product_id": "col1-8",
@@ -987,107 +356,157 @@
     "number": "8",
     "sales_avg30": 6.03,
     "low": 0.05,
-    "chance": 0.239
+    "chance": 0.492
    },
    {
-    "product_id": "hgss1-31",
-    "name": "Sunflora",
+    "product_id": "xy0-27",
+    "name": "Miltank",
+    "set_id": "xy0",
+    "set_name": "Kalos Starter Set",
+    "number": "27",
+    "sales_avg30": 8.28,
+    "low": 1.5,
+    "chance": 0.492
+   },
+   {
+    "product_id": "xyp-XY37",
+    "name": "Torchic",
+    "set_id": "xyp",
+    "set_name": "XY Black Star Promos",
+    "number": "XY37",
+    "sales_avg30": 5.73,
+    "low": 0.99,
+    "chance": 0.487
+   },
+   {
+    "product_id": "bw4-95",
+    "name": "Reshiram-EX",
+    "set_id": "bw4",
+    "set_name": "Next Destinies",
+    "number": "95",
+    "sales_avg30": 72.84,
+    "low": 12.9,
+    "chance": 0.486
+   },
+   {
+    "product_id": "hgss1-109",
+    "name": "Meganium",
     "set_id": "hgss1",
     "set_name": "HeartGold SoulSilver",
-    "number": "31",
-    "sales_avg30": 4.95,
-    "low": 0.5,
-    "chance": 0.238
+    "number": "109",
+    "sales_avg30": 3.89,
+    "low": 0.6,
+    "chance": 0.483
    },
    {
-    "product_id": "si1-6",
-    "name": "Raticate",
-    "set_id": "si1",
-    "set_name": "Southern Islands",
-    "number": "6",
-    "sales_avg30": 30.91,
-    "low": 17.89,
-    "chance": 0.231
-   },
-   {
-    "product_id": "2014xy-5",
+    "product_id": "ex16-57",
     "name": "Pikachu",
-    "set_id": "2014xy",
-    "set_name": "McDonald's Collection 2014",
-    "number": "5",
-    "sales_avg30": 9.34,
-    "low": 1.99,
-    "chance": 0.231
+    "set_id": "ex16",
+    "set_name": "Power Keepers",
+    "number": "57",
+    "sales_avg30": 4.71,
+    "low": 0.45,
+    "chance": 0.478
    },
    {
-    "product_id": "pop9-1",
-    "name": "Garchomp",
-    "set_id": "pop9",
-    "set_name": "POP Series 9",
-    "number": "1",
-    "sales_avg30": 21.31,
-    "low": 9.99,
-    "chance": 0.23
-   },
-   {
-    "product_id": "pop1-5",
-    "name": "Swampert",
-    "set_id": "pop1",
-    "set_name": "POP Series 1",
-    "number": "5",
-    "sales_avg30": 9.59,
-    "low": 1.0,
-    "chance": 0.228
-   },
-   {
-    "product_id": "ex9-14",
-    "name": "Groudon",
-    "set_id": "ex9",
-    "set_name": "Emerald",
-    "number": "14",
-    "sales_avg30": 6.96,
+    "product_id": "sm8-55",
+    "name": "Slowking",
+    "set_id": "sm8",
+    "set_name": "Lost Thunder",
+    "number": "55",
+    "sales_avg30": 4.81,
     "low": 0.5,
-    "chance": 0.228
+    "chance": 0.475
    },
    {
-    "product_id": "lc-58",
-    "name": "Omastar",
-    "set_id": "lc",
-    "set_name": "Legendary Collection",
-    "number": "58",
-    "sales_avg30": 4.16,
-    "low": 0.1,
-    "chance": 0.228
+    "product_id": "hgss3-4",
+    "name": "Gliscor",
+    "set_id": "hgss3",
+    "set_name": "Undaunted",
+    "number": "4",
+    "sales_avg30": 3.73,
+    "low": 0.5,
+    "chance": 0.473
    },
    {
-    "product_id": "base1-40",
-    "name": "Raticate",
-    "set_id": "base1",
-    "set_name": "Base Set",
-    "number": "40",
-    "sales_avg30": 5.43,
-    "low": 0.02,
-    "chance": 0.226
+    "product_id": "ecard1-121",
+    "name": "Meowth",
+    "set_id": "ecard1",
+    "set_name": "Expedition Base Set",
+    "number": "121",
+    "sales_avg30": 3.79,
+    "low": 0.2,
+    "chance": 0.473
    },
    {
-    "product_id": "ex13-51",
-    "name": "Raichu",
-    "set_id": "ex13",
-    "set_name": "Holon Phantoms",
-    "number": "51",
-    "sales_avg30": 3.53,
+    "product_id": "ex16-103",
+    "name": "Grass Energy",
+    "set_id": "ex16",
+    "set_name": "Power Keepers",
+    "number": "103",
+    "sales_avg30": 3.85,
     "low": 0.48,
-    "chance": 0.225
+    "chance": 0.472
    },
    {
-    "product_id": "bw7-94",
-    "name": "Scizor",
-    "set_id": "bw7",
-    "set_name": "Boundaries Crossed",
-    "number": "94",
-    "sales_avg30": 5.94,
-    "low": 0.94,
-    "chance": 0.224
+    "product_id": "bw11-3",
+    "name": "Shuckle",
+    "set_id": "bw11",
+    "set_name": "Legendary Treasures",
+    "number": "3",
+    "sales_avg30": 3.73,
+    "low": 2.2,
+    "chance": 0.472
+   },
+   {
+    "product_id": "xy1-143",
+    "name": "Emolga EX",
+    "set_id": "xy1",
+    "set_name": "XY",
+    "number": "143",
+    "sales_avg30": 7.26,
+    "low": 1.9,
+    "chance": 0.471
+   },
+   {
+    "product_id": "xy1-46",
+    "name": "Emolga EX",
+    "set_id": "xy1",
+    "set_name": "XY",
+    "number": "46",
+    "sales_avg30": 7.26,
+    "low": 1.9,
+    "chance": 0.471
+   },
+   {
+    "product_id": "hgss4-7",
+    "name": "Porygon-Z",
+    "set_id": "hgss4",
+    "set_name": "Triumphant",
+    "number": "7",
+    "sales_avg30": 3.08,
+    "low": 0.5,
+    "chance": 0.471
+   },
+   {
+    "product_id": "ecard2-88",
+    "name": "Kangaskhan",
+    "set_id": "ecard2",
+    "set_name": "Aquapolis",
+    "number": "88",
+    "sales_avg30": 4.68,
+    "low": 0.49,
+    "chance": 0.47
+   },
+   {
+    "product_id": "ecard1-78",
+    "name": "Gloom",
+    "set_id": "ecard1",
+    "set_name": "Expedition Base Set",
+    "number": "78",
+    "sales_avg30": 3.25,
+    "low": 0.3,
+    "chance": 0.469
    },
    {
     "product_id": "dp6-14",
@@ -1095,39 +514,570 @@
     "set_id": "dp6",
     "set_name": "Legends Awakened",
     "number": "14",
-    "sales_avg30": 49.36,
+    "sales_avg30": 48.79,
     "low": 5.0,
-    "chance": 0.224
+    "chance": 0.469
+   }
+  ],
+  "sets": [
+   {
+    "set_id": "ecard2",
+    "set_name": "Aquapolis",
+    "cards": 40,
+    "avg_chance": 0.357
    },
    {
-    "product_id": "ex4-20",
-    "name": "Team Magma's Lairon",
-    "set_id": "ex4",
-    "set_name": "Team Magma vs Team Aqua",
-    "number": "20",
-    "sales_avg30": 6.07,
-    "low": 0.4,
-    "chance": 0.223
+    "set_id": "ecard3",
+    "set_name": "Skyridge",
+    "cards": 32,
+    "avg_chance": 0.357
    },
    {
-    "product_id": "dp2-32",
+    "set_id": "smp",
+    "set_name": "SM Black Star Promos",
+    "cards": 31,
+    "avg_chance": 0.347
+   },
+   {
+    "set_id": "xyp",
+    "set_name": "XY Black Star Promos",
+    "cards": 22,
+    "avg_chance": 0.355
+   },
+   {
+    "set_id": "base1",
+    "set_name": "Base Set",
+    "cards": 19,
+    "avg_chance": 0.383
+   },
+   {
+    "set_id": "si1",
+    "set_name": "Southern Islands",
+    "cards": 14,
+    "avg_chance": 0.434
+   },
+   {
+    "set_id": "ecard1",
+    "set_name": "Expedition Base Set",
+    "cards": 14,
+    "avg_chance": 0.346
+   },
+   {
+    "set_id": "lc",
+    "set_name": "Legendary Collection",
+    "cards": 13,
+    "avg_chance": 0.345
+   },
+   {
+    "set_id": "bw11",
+    "set_name": "Legendary Treasures",
+    "cards": 12,
+    "avg_chance": 0.352
+   },
+   {
+    "set_id": "dp6",
+    "set_name": "Legends Awakened",
+    "cards": 11,
+    "avg_chance": 0.385
+   },
+   {
+    "set_id": "neo3",
+    "set_name": "Neo Revelation",
+    "cards": 11,
+    "avg_chance": 0.37
+   },
+   {
+    "set_id": "neo4",
+    "set_name": "Neo Destiny",
+    "cards": 11,
+    "avg_chance": 0.37
+   },
+   {
+    "set_id": "pl1",
+    "set_name": "Platinum",
+    "cards": 10,
+    "avg_chance": 0.378
+   },
+   {
+    "set_id": "ex13",
+    "set_name": "Holon Phantoms",
+    "cards": 10,
+    "avg_chance": 0.365
+   },
+   {
+    "set_id": "bw9",
+    "set_name": "Plasma Freeze",
+    "cards": 9,
+    "avg_chance": 0.422
+   },
+   {
+    "set_id": "bw7",
+    "set_name": "Boundaries Crossed",
+    "cards": 9,
+    "avg_chance": 0.389
+   },
+   {
+    "set_id": "sm8",
+    "set_name": "Lost Thunder",
+    "cards": 9,
+    "avg_chance": 0.376
+   },
+   {
+    "set_id": "2015xy",
+    "set_name": "McDonald's Collection 2015",
+    "cards": 9,
+    "avg_chance": 0.374
+   },
+   {
+    "set_id": "col1",
+    "set_name": "Call of Legends",
+    "cards": 9,
+    "avg_chance": 0.369
+   },
+   {
+    "set_id": "dp5",
+    "set_name": "Majestic Dawn",
+    "cards": 8,
+    "avg_chance": 0.412
+   }
+  ]
+ },
+ "up20": {
+  "winner": "boom",
+  "proof": {
+   "n": 74745,
+   "brier": 0.09286302444331417,
+   "base": 0.12659040738510938,
+   "top_n": 3737,
+   "top_hit": 0.533047899384533,
+   "top_p": 0.4966388932742034,
+   "top_ret": 0.22264150943396244,
+   "top_trade": 3.209617834394904,
+   "top_trade_win": 0.9721701899919721,
+   "all_trade": 0.46280000000000004,
+   "all_trade_win": 0.7297611880393338,
+   "skill": 0.16010892803621923
+  },
+  "top": [
+   {
+    "product_id": "si1-17",
+    "name": "Vileplume",
+    "set_id": "si1",
+    "set_name": "Southern Islands",
+    "number": "17",
+    "sales_avg30": 83.07,
+    "low": 59.99,
+    "chance": 0.329
+   },
+   {
+    "product_id": "neo1-6",
+    "name": "Heracross",
+    "set_id": "neo1",
+    "set_name": "Neo Genesis",
+    "number": "6",
+    "sales_avg30": 46.95,
+    "low": 3.9,
+    "chance": 0.321
+   },
+   {
+    "product_id": "si1-9",
+    "name": "Butterfree",
+    "set_id": "si1",
+    "set_name": "Southern Islands",
+    "number": "9",
+    "sales_avg30": 61.1,
+    "low": 19.9,
+    "chance": 0.314
+   },
+   {
+    "product_id": "base1-79",
+    "name": "Super Energy Removal",
+    "set_id": "base1",
+    "set_name": "Base Set",
+    "number": "79",
+    "sales_avg30": 4.02,
+    "low": 0.02,
+    "chance": 0.305
+   },
+   {
+    "product_id": "bw9-39",
+    "name": "Zekrom",
+    "set_id": "bw9",
+    "set_name": "Plasma Freeze",
+    "number": "39",
+    "sales_avg30": 4.68,
+    "low": 0.5,
+    "chance": 0.303
+   },
+   {
+    "product_id": "si1-5",
+    "name": "Ivysaur",
+    "set_id": "si1",
+    "set_name": "Southern Islands",
+    "number": "5",
+    "sales_avg30": 46.36,
+    "low": 25.0,
+    "chance": 0.302
+   },
+   {
+    "product_id": "bw6-84",
+    "name": "Altaria",
+    "set_id": "bw6",
+    "set_name": "Dragons Exalted",
+    "number": "84",
+    "sales_avg30": 3.38,
+    "low": 0.2,
+    "chance": 0.297
+   },
+   {
+    "product_id": "2015xy-7",
+    "name": "Electrike",
+    "set_id": "2015xy",
+    "set_name": "McDonald's Collection 2015",
+    "number": "7",
+    "sales_avg30": 4.75,
+    "low": 0.6,
+    "chance": 0.294
+   },
+   {
+    "product_id": "2016xy-1",
+    "name": "Vulpix",
+    "set_id": "2016xy",
+    "set_name": "McDonald's Collection 2016",
+    "number": "1",
+    "sales_avg30": 7.74,
+    "low": 0.1,
+    "chance": 0.293
+   },
+   {
+    "product_id": "ex16-19",
     "name": "Ninetales",
-    "set_id": "dp2",
-    "set_name": "Mysterious Treasures",
-    "number": "32",
-    "sales_avg30": 3.93,
-    "low": 0.2,
-    "chance": 0.223
+    "set_id": "ex16",
+    "set_name": "Power Keepers",
+    "number": "19",
+    "sales_avg30": 3.98,
+    "low": 0.25,
+    "chance": 0.292
    },
    {
-    "product_id": "ex10-23",
-    "name": "Elekid",
-    "set_id": "ex10",
-    "set_name": "Unseen Forces",
-    "number": "23",
-    "sales_avg30": 5.41,
+    "product_id": "2014xy-5",
+    "name": "Pikachu",
+    "set_id": "2014xy",
+    "set_name": "McDonald's Collection 2014",
+    "number": "5",
+    "sales_avg30": 9.74,
+    "low": 1.99,
+    "chance": 0.291
+   },
+   {
+    "product_id": "ecard1-78",
+    "name": "Gloom",
+    "set_id": "ecard1",
+    "set_name": "Expedition Base Set",
+    "number": "78",
+    "sales_avg30": 3.25,
+    "low": 0.3,
+    "chance": 0.29
+   },
+   {
+    "product_id": "xy6-51",
+    "name": "Dragonite",
+    "set_id": "xy6",
+    "set_name": "Roaring Skies",
+    "number": "51",
+    "sales_avg30": 4.78,
+    "low": 0.5,
+    "chance": 0.289
+   },
+   {
+    "product_id": "xy6-52",
+    "name": "Dragonite",
+    "set_id": "xy6",
+    "set_name": "Roaring Skies",
+    "number": "52",
+    "sales_avg30": 4.78,
+    "low": 0.5,
+    "chance": 0.289
+   },
+   {
+    "product_id": "bw9-67",
+    "name": "Absol",
+    "set_id": "bw9",
+    "set_name": "Plasma Freeze",
+    "number": "67",
+    "sales_avg30": 12.94,
+    "low": 1.0,
+    "chance": 0.289
+   },
+   {
+    "product_id": "base1-17",
+    "name": "Beedrill",
+    "set_id": "base1",
+    "set_name": "Base Set",
+    "number": "17",
+    "sales_avg30": 4.99,
+    "low": 0.1,
+    "chance": 0.283
+   },
+   {
+    "product_id": "base2-60",
+    "name": "Pikachu",
+    "set_id": "base2",
+    "set_name": "Jungle",
+    "number": "60",
+    "sales_avg30": 4.1,
+    "low": 0.05,
+    "chance": 0.278
+   },
+   {
+    "product_id": "pop6-3",
+    "name": "Manaphy",
+    "set_id": "pop6",
+    "set_name": "POP Series 6",
+    "number": "3",
+    "sales_avg30": 4.11,
+    "low": 0.5,
+    "chance": 0.277
+   },
+   {
+    "product_id": "hgss3-17",
+    "name": "Leafeon",
+    "set_id": "hgss3",
+    "set_name": "Undaunted",
+    "number": "17",
+    "sales_avg30": 94.13,
+    "low": 59.99,
+    "chance": 0.268
+   },
+   {
+    "product_id": "sm8-55",
+    "name": "Slowking",
+    "set_id": "sm8",
+    "set_name": "Lost Thunder",
+    "number": "55",
+    "sales_avg30": 4.81,
+    "low": 0.5,
+    "chance": 0.266
+   },
+   {
+    "product_id": "dp6-31",
+    "name": "Jirachi",
+    "set_id": "dp6",
+    "set_name": "Legends Awakened",
+    "number": "31",
+    "sales_avg30": 3.44,
+    "low": 0.5,
+    "chance": 0.259
+   },
+   {
+    "product_id": "dp5-11",
+    "name": "Palkia",
+    "set_id": "dp5",
+    "set_name": "Majestic Dawn",
+    "number": "11",
+    "sales_avg30": 17.2,
+    "low": 0.7,
+    "chance": 0.257
+   },
+   {
+    "product_id": "sm9-99",
+    "name": "Jirachi",
+    "set_id": "sm9",
+    "set_name": "Team Up",
+    "number": "99",
+    "sales_avg30": 3.24,
+    "low": 0.5,
+    "chance": 0.255
+   },
+   {
+    "product_id": "bw4-20",
+    "name": "Chandelure",
+    "set_id": "bw4",
+    "set_name": "Next Destinies",
+    "number": "20",
+    "sales_avg30": 5.94,
+    "low": 0.02,
+    "chance": 0.255
+   },
+   {
+    "product_id": "dp5-6",
+    "name": "Kabutops",
+    "set_id": "dp5",
+    "set_name": "Majestic Dawn",
+    "number": "6",
+    "sales_avg30": 5.0,
     "low": 0.2,
-    "chance": 0.223
+    "chance": 0.253
+   },
+   {
+    "product_id": "dp5-67",
+    "name": "Kabuto",
+    "set_id": "dp5",
+    "set_name": "Majestic Dawn",
+    "number": "67",
+    "sales_avg30": 5.0,
+    "low": 0.2,
+    "chance": 0.253
+   },
+   {
+    "product_id": "pop9-1",
+    "name": "Garchomp",
+    "set_id": "pop9",
+    "set_name": "POP Series 9",
+    "number": "1",
+    "sales_avg30": 22.6,
+    "low": 9.99,
+    "chance": 0.253
+   },
+   {
+    "product_id": "neo4-25",
+    "name": "Light Machamp",
+    "set_id": "neo4",
+    "set_name": "Neo Destiny",
+    "number": "25",
+    "sales_avg30": 8.73,
+    "low": 0.9,
+    "chance": 0.251
+   },
+   {
+    "product_id": "hgss1-31",
+    "name": "Sunflora",
+    "set_id": "hgss1",
+    "set_name": "HeartGold SoulSilver",
+    "number": "31",
+    "sales_avg30": 4.79,
+    "low": 0.5,
+    "chance": 0.251
+   },
+   {
+    "product_id": "smp-SM218",
+    "name": "Buzzwole",
+    "set_id": "smp",
+    "set_name": "SM Black Star Promos",
+    "number": "SM218",
+    "sales_avg30": 12.84,
+    "low": 3.0,
+    "chance": 0.249
+   },
+   {
+    "product_id": "pop7-3",
+    "name": "Latias",
+    "set_id": "pop7",
+    "set_name": "POP Series 7",
+    "number": "3",
+    "sales_avg30": 12.83,
+    "low": 1.0,
+    "chance": 0.248
+   },
+   {
+    "product_id": "dp6-14",
+    "name": "Rayquaza",
+    "set_id": "dp6",
+    "set_name": "Legends Awakened",
+    "number": "14",
+    "sales_avg30": 48.79,
+    "low": 5.0,
+    "chance": 0.248
+   },
+   {
+    "product_id": "base1-75",
+    "name": "Lass",
+    "set_id": "base1",
+    "set_name": "Base Set",
+    "number": "75",
+    "sales_avg30": 4.79,
+    "low": 0.12,
+    "chance": 0.247
+   },
+   {
+    "product_id": "neo1-15",
+    "name": "Steelix",
+    "set_id": "neo1",
+    "set_name": "Neo Genesis",
+    "number": "15",
+    "sales_avg30": 20.09,
+    "low": 3.0,
+    "chance": 0.244
+   },
+   {
+    "product_id": "2014xy-7",
+    "name": "Honedge",
+    "set_id": "2014xy",
+    "set_name": "McDonald's Collection 2014",
+    "number": "7",
+    "sales_avg30": 4.94,
+    "low": 0.1,
+    "chance": 0.243
+   },
+   {
+    "product_id": "ex2-20",
+    "name": "Pichu",
+    "set_id": "ex2",
+    "set_name": "Sandstorm",
+    "number": "20",
+    "sales_avg30": 6.2,
+    "low": 0.4,
+    "chance": 0.242
+   },
+   {
+    "product_id": "ex11-68",
+    "name": "Eevee \u03b4",
+    "set_id": "ex11",
+    "set_name": "Delta Species",
+    "number": "68",
+    "sales_avg30": 6.84,
+    "low": 0.99,
+    "chance": 0.241
+   },
+   {
+    "product_id": "dp3-1",
+    "name": "Ampharos",
+    "set_id": "dp3",
+    "set_name": "Secret Wonders",
+    "number": "1",
+    "sales_avg30": 3.22,
+    "low": 0.1,
+    "chance": 0.238
+   },
+   {
+    "product_id": "ex13-51",
+    "name": "Raichu",
+    "set_id": "ex13",
+    "set_name": "Holon Phantoms",
+    "number": "51",
+    "sales_avg30": 3.5,
+    "low": 0.48,
+    "chance": 0.237
+   },
+   {
+    "product_id": "sm7-81",
+    "name": "Groudon",
+    "set_id": "sm7",
+    "set_name": "Celestial Storm",
+    "number": "81",
+    "sales_avg30": 12.02,
+    "low": 1.5,
+    "chance": 0.234
+   },
+   {
+    "product_id": "pop6-14",
+    "name": "Chimchar",
+    "set_id": "pop6",
+    "set_name": "POP Series 6",
+    "number": "14",
+    "sales_avg30": 3.35,
+    "low": 0.2,
+    "chance": 0.233
+   },
+   {
+    "product_id": "bw7-33",
+    "name": "Psyduck",
+    "set_id": "bw7",
+    "set_name": "Boundaries Crossed",
+    "number": "33",
+    "sales_avg30": 5.2,
+    "low": 0.02,
+    "chance": 0.232
    },
    {
     "product_id": "pop4-11",
@@ -1137,41 +1087,103 @@
     "number": "11",
     "sales_avg30": 30.69,
     "low": 2.89,
-    "chance": 0.222
+    "chance": 0.232
    },
    {
-    "product_id": "hgss1-109",
-    "name": "Meganium",
-    "set_id": "hgss1",
-    "set_name": "HeartGold SoulSilver",
-    "number": "109",
-    "sales_avg30": 3.8,
-    "low": 0.6,
-    "chance": 0.221
+    "product_id": "dp1-37",
+    "name": "Snorlax",
+    "set_id": "dp1",
+    "set_name": "Diamond & Pearl",
+    "number": "37",
+    "sales_avg30": 4.78,
+    "low": 0.62,
+    "chance": 0.231
    },
    {
-    "product_id": "col1-16",
-    "name": "Magmortar",
-    "set_id": "col1",
-    "set_name": "Call of Legends",
-    "number": "16",
-    "sales_avg30": 5.05,
-    "low": 0.38,
-    "chance": 0.22
+    "product_id": "si1-6",
+    "name": "Raticate",
+    "set_id": "si1",
+    "set_name": "Southern Islands",
+    "number": "6",
+    "sales_avg30": 30.91,
+    "low": 17.89,
+    "chance": 0.23
+   },
+   {
+    "product_id": "sm8-54",
+    "name": "Slowpoke",
+    "set_id": "sm8",
+    "set_name": "Lost Thunder",
+    "number": "54",
+    "sales_avg30": 3.27,
+    "low": 0.05,
+    "chance": 0.23
+   },
+   {
+    "product_id": "dp6-32",
+    "name": "Kyogre",
+    "set_id": "dp6",
+    "set_name": "Legends Awakened",
+    "number": "32",
+    "sales_avg30": 3.26,
+    "low": 0.5,
+    "chance": 0.23
+   },
+   {
+    "product_id": "ex11-77",
+    "name": "Meowth",
+    "set_id": "ex11",
+    "set_name": "Delta Species",
+    "number": "77",
+    "sales_avg30": 3.13,
+    "low": 0.02,
+    "chance": 0.229
+   },
+   {
+    "product_id": "lc-11",
+    "name": "Gengar",
+    "set_id": "lc",
+    "set_name": "Legendary Collection",
+    "number": "11",
+    "sales_avg30": 127.16,
+    "low": 79.12,
+    "chance": 0.229
+   },
+   {
+    "product_id": "base1-36",
+    "name": "Magmar",
+    "set_id": "base1",
+    "set_name": "Base Set",
+    "number": "36",
+    "sales_avg30": 4.52,
+    "low": 0.02,
+    "chance": 0.227
    }
   ],
   "sets": [
    {
-    "set_id": "neo2",
-    "set_name": "Neo Discovery",
-    "cards": 23,
-    "avg_chance": 0.158
-   },
-   {
     "set_id": "smp",
     "set_name": "SM Black Star Promos",
+    "cards": 26,
+    "avg_chance": 0.151
+   },
+   {
+    "set_id": "ecard1",
+    "set_name": "Expedition Base Set",
+    "cards": 22,
+    "avg_chance": 0.149
+   },
+   {
+    "set_id": "xyp",
+    "set_name": "XY Black Star Promos",
     "cards": 21,
-    "avg_chance": 0.135
+    "avg_chance": 0.146
+   },
+   {
+    "set_id": "base1",
+    "set_name": "Base Set",
+    "cards": 20,
+    "avg_chance": 0.178
    },
    {
     "set_id": "si1",
@@ -1180,106 +1192,94 @@
     "avg_chance": 0.205
    },
    {
-    "set_id": "base1",
-    "set_name": "Base Set",
+    "set_id": "neo2",
+    "set_name": "Neo Discovery",
     "cards": 18,
-    "avg_chance": 0.188
-   },
-   {
-    "set_id": "ecard2",
-    "set_name": "Aquapolis",
-    "cards": 18,
-    "avg_chance": 0.148
-   },
-   {
-    "set_id": "ecard3",
-    "set_name": "Skyridge",
-    "cards": 18,
-    "avg_chance": 0.142
-   },
-   {
-    "set_id": "xyp",
-    "set_name": "XY Black Star Promos",
-    "cards": 17,
-    "avg_chance": 0.145
-   },
-   {
-    "set_id": "ecard1",
-    "set_name": "Expedition Base Set",
-    "cards": 16,
-    "avg_chance": 0.147
-   },
-   {
-    "set_id": "bw9",
-    "set_name": "Plasma Freeze",
-    "cards": 12,
-    "avg_chance": 0.176
-   },
-   {
-    "set_id": "col1",
-    "set_name": "Call of Legends",
-    "cards": 12,
-    "avg_chance": 0.162
-   },
-   {
-    "set_id": "dp6",
-    "set_name": "Legends Awakened",
-    "cards": 12,
-    "avg_chance": 0.155
-   },
-   {
-    "set_id": "hgss1",
-    "set_name": "HeartGold SoulSilver",
-    "cards": 12,
-    "avg_chance": 0.153
+    "avg_chance": 0.157
    },
    {
     "set_id": "lc",
     "set_name": "Legendary Collection",
-    "cards": 12,
-    "avg_chance": 0.151
+    "cards": 16,
+    "avg_chance": 0.152
    },
    {
-    "set_id": "ex14",
-    "set_name": "Crystal Guardians",
-    "cards": 12,
-    "avg_chance": 0.143
-   },
-   {
-    "set_id": "dp1",
-    "set_name": "Diamond & Pearl",
-    "cards": 11,
-    "avg_chance": 0.18
+    "set_id": "ecard2",
+    "set_name": "Aquapolis",
+    "cards": 16,
+    "avg_chance": 0.146
    },
    {
     "set_id": "ex13",
     "set_name": "Holon Phantoms",
-    "cards": 11,
+    "cards": 13,
+    "avg_chance": 0.159
+   },
+   {
+    "set_id": "col1",
+    "set_name": "Call of Legends",
+    "cards": 13,
     "avg_chance": 0.155
    },
    {
     "set_id": "bw7",
     "set_name": "Boundaries Crossed",
+    "cards": 13,
+    "avg_chance": 0.153
+   },
+   {
+    "set_id": "ecard3",
+    "set_name": "Skyridge",
+    "cards": 13,
+    "avg_chance": 0.141
+   },
+   {
+    "set_id": "bw9",
+    "set_name": "Plasma Freeze",
     "cards": 11,
-    "avg_chance": 0.149
+    "avg_chance": 0.188
+   },
+   {
+    "set_id": "bw5",
+    "set_name": "Dark Explorers",
+    "cards": 11,
+    "avg_chance": 0.147
+   },
+   {
+    "set_id": "dp6",
+    "set_name": "Legends Awakened",
+    "cards": 10,
+    "avg_chance": 0.171
    },
    {
     "set_id": "neo1",
     "set_name": "Neo Genesis",
-    "cards": 11,
-    "avg_chance": 0.137
+    "cards": 10,
+    "avg_chance": 0.163
    },
    {
-    "set_id": "sm8",
-    "set_name": "Lost Thunder",
-    "cards": 9,
-    "avg_chance": 0.176
+    "set_id": "hgss1",
+    "set_name": "HeartGold SoulSilver",
+    "cards": 10,
+    "avg_chance": 0.161
    },
    {
-    "set_id": "2014xy",
-    "set_name": "McDonald's Collection 2014",
-    "cards": 9,
-    "avg_chance": 0.166
+    "set_id": "pl1",
+    "set_name": "Platinum",
+    "cards": 10,
+    "avg_chance": 0.155
+   },
+   {
+    "set_id": "bw11",
+    "set_name": "Legendary Treasures",
+    "cards": 10,
+    "avg_chance": 0.151
+   },
+   {
+    "set_id": "neo3",
+    "set_name": "Neo Revelation",
+    "cards": 10,
+    "avg_chance": 0.144
    }
   ]
  }
