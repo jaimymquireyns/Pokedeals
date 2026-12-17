@@ -1,4 +1,4 @@
-# Testlab op echte verkopen (2026-12-16)
+# Testlab op echte verkopen (2026-12-17)
 
 Cardmarket-verkoopgemiddelden van 20577 kaarten, van 2026-09-21 t/m 2026-12-16. Testmomenten met een uitkomst na 30 dagen: 149029 (6220 kaarten, 57 data, 2026-09-21 t/m 2026-11-16). Vandaag te beoordelen: 58 kaarten.
 
@@ -36,31 +36,31 @@ Toplijst van vandaag (eerste 15):
 
 | kaart | verkoopgemiddelde 30d | goedkoopste | kans |
 |---|---|---|---|
-| Skarmory (Neo Genesis 13) | EUR 15.93 | EUR 3.00 | 24% |
-| Lapras GX (Sun & Moon 35) | EUR 3.83 | EUR 0.50 | 23% |
+| Lapras GX (Sun & Moon 35) | EUR 3.85 | EUR 0.50 | 22% |
+| Skarmory (Neo Genesis 13) | EUR 15.88 | EUR 3.00 | 22% |
 | Raichu (Team Magma vs Team Aqua 13) | EUR 17.71 | EUR 1.50 | 18% |
-| Light Toxtricity (SWSH Black Star Promos SWSH137) | EUR 4.27 | EUR 1.00 | 17% |
+| Pikachu VMAX (SWSH Black Star Promos SWSH286) | EUR 5.06 | EUR 2.98 | 17% |
 | Solrock (Sandstorm 13) | EUR 17.71 | EUR 1.50 | 17% |
-| Pikachu VMAX (SWSH Black Star Promos SWSH286) | EUR 5.02 | EUR 2.50 | 15% |
-| Venusaur VMAX (SWSH Black Star Promos SWSH102) | EUR 19.38 | EUR 10.00 | 14% |
-| Mew (Crown Zenith Galarian Gallery GG10) | EUR 57.99 | EUR 37.90 | 13% |
-| Umbreon VMAX (Evolving Skies 95) | EUR 20.08 | EUR 9.00 | 13% |
-| Reshiram & Charizard GX (SM Black Star Promos SM247) | EUR 123.48 | EUR 20.00 | 13% |
-| Charizard (Lost Origin Trainer Gallery TG03) | EUR 26.09 | EUR 12.00 | 13% |
+| Venusaur VMAX (SWSH Black Star Promos SWSH102) | EUR 19.46 | EUR 10.00 | 14% |
+| Umbreon VMAX (Evolving Skies 95) | EUR 20.28 | EUR 9.00 | 14% |
+| Charizard (Lost Origin Trainer Gallery TG03) | EUR 26.11 | EUR 12.00 | 13% |
+| Mew (Crown Zenith Galarian Gallery GG10) | EUR 57.79 | EUR 37.90 | 12% |
+| _____'s Pikachu (Celebrations Classic Collection CC008) | EUR 40.19 | EUR 14.00 | 12% |
 | Alcremie (Shining Fates Shiny Vault SV058) | EUR 3.85 | EUR 2.49 | 11% |
-| Rayquaza (Vivid Voltage 138) | EUR 33.93 | EUR 14.00 | 10% |
-| Mawile GX (Unified Minds 141) | EUR 3.16 | EUR 0.75 | 10% |
-| Pikachu V (SWSH Black Star Promos SWSH285) | EUR 4.47 | EUR 1.00 | 10% |
+| Light Toxtricity (SWSH Black Star Promos SWSH137) | EUR 4.23 | EUR 1.00 | 11% |
+| Pikachu V (SWSH Black Star Promos SWSH285) | EUR 4.53 | EUR 1.00 | 11% |
+| Reshiram & Charizard GX (SM Black Star Promos SM247) | EUR 121.12 | EUR 20.00 | 11% |
+| Blissey (Mysterious Treasures 5) | EUR 10.38 | EUR 0.49 | 11% |
 
 Sets met de meeste kansrijke kaarten:
 
 | set | kaarten | gemiddelde kans |
 |---|---|---|
-| Neo Genesis | 1 | 24% |
-| Sun & Moon | 1 | 23% |
+| Sun & Moon | 1 | 22% |
+| Neo Genesis | 1 | 22% |
 | Team Magma vs Team Aqua | 1 | 18% |
-| Sandstorm | 1 | 17% |
 | SWSH Black Star Promos | 1 | 17% |
+| Sandstorm | 1 | 17% |
 
 ## Kans dat de verkoopprijs +20% stijgt in 30 dagen
 
