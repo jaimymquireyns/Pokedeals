@@ -1,6 +1,6 @@
-# Testlab op echte verkopen (2026-12-17)
+# Testlab op echte verkopen (2026-12-18)
 
-Cardmarket-verkoopgemiddelden van 20577 kaarten, van 2026-09-21 t/m 2026-12-16. Testmomenten met een uitkomst na 30 dagen: 149029 (6220 kaarten, 57 data, 2026-09-21 t/m 2026-11-16). Vandaag te beoordelen: 58 kaarten.
+Cardmarket-verkoopgemiddelden van 20577 kaarten, van 2026-09-21 t/m 2026-12-17. Testmomenten met een uitkomst na 30 dagen: 149030 (6220 kaarten, 58 data, 2026-09-21 t/m 2026-11-17). Vandaag te beoordelen: 58 kaarten.
 
 Uitkomst: steeg het verkoopgemiddelde van 30 dagen (echte verkopen, niet te sturen met een vraagprijs). Handel = kopen tegen de goedkoopste aanbieding plus verzending, na 30 dagen verkopen tegen het verkoopgemiddelde min commissie en verpakking.
 
@@ -14,7 +14,7 @@ Uitkomst: steeg het verkoopgemiddelde van 30 dagen (echte verkopen, niet te stur
 | verkopen | +4.4% | 41% | 47% (3739) | +8.3% | +353.8% | 97% |
 | aanbod | +3.6% | 32% | 31% (3739) | +4.1% | +60.1% | 77% |
 | logistisch | +11.5% | 58% | 51% (3739) | +10.9% | +322.8% | 93% |
-| boom | +18.0% | 66% | 71% (3739) | +21.5% | +300.0% | 96% |
+| boom | +17.9% | 66% | 71% (3739) | +21.3% | +295.0% | 96% |
 
 Ter vergelijking, alle testkaarten: handel mediaan +46.3%, met winst 73%.
 
@@ -36,31 +36,31 @@ Toplijst van vandaag (eerste 15):
 
 | kaart | verkoopgemiddelde 30d | goedkoopste | kans |
 |---|---|---|---|
-| Lapras GX (Sun & Moon 35) | EUR 3.85 | EUR 0.50 | 22% |
-| Skarmory (Neo Genesis 13) | EUR 15.88 | EUR 3.00 | 22% |
-| Raichu (Team Magma vs Team Aqua 13) | EUR 17.71 | EUR 1.50 | 18% |
-| Pikachu VMAX (SWSH Black Star Promos SWSH286) | EUR 5.06 | EUR 2.98 | 17% |
+| Lapras GX (Sun & Moon 35) | EUR 3.85 | EUR 0.50 | 24% |
+| Skarmory (Neo Genesis 13) | EUR 15.47 | EUR 3.00 | 22% |
+| Pikachu VMAX (SWSH Black Star Promos SWSH286) | EUR 5.07 | EUR 2.80 | 20% |
 | Solrock (Sandstorm 13) | EUR 17.71 | EUR 1.50 | 17% |
-| Venusaur VMAX (SWSH Black Star Promos SWSH102) | EUR 19.46 | EUR 10.00 | 14% |
-| Umbreon VMAX (Evolving Skies 95) | EUR 20.28 | EUR 9.00 | 14% |
-| Charizard (Lost Origin Trainer Gallery TG03) | EUR 26.11 | EUR 12.00 | 13% |
-| Mew (Crown Zenith Galarian Gallery GG10) | EUR 57.79 | EUR 37.90 | 12% |
-| _____'s Pikachu (Celebrations Classic Collection CC008) | EUR 40.19 | EUR 14.00 | 12% |
+| Raichu (Team Magma vs Team Aqua 13) | EUR 17.71 | EUR 1.50 | 17% |
+| Umbreon VMAX (Evolving Skies 95) | EUR 20.10 | EUR 9.00 | 13% |
+| Venusaur VMAX (SWSH Black Star Promos SWSH102) | EUR 19.46 | EUR 10.00 | 13% |
+| Light Toxtricity (SWSH Black Star Promos SWSH137) | EUR 4.25 | EUR 1.00 | 13% |
 | Alcremie (Shining Fates Shiny Vault SV058) | EUR 3.85 | EUR 2.49 | 11% |
-| Light Toxtricity (SWSH Black Star Promos SWSH137) | EUR 4.23 | EUR 1.00 | 11% |
-| Pikachu V (SWSH Black Star Promos SWSH285) | EUR 4.53 | EUR 1.00 | 11% |
-| Reshiram & Charizard GX (SM Black Star Promos SM247) | EUR 121.12 | EUR 20.00 | 11% |
-| Blissey (Mysterious Treasures 5) | EUR 10.38 | EUR 0.49 | 11% |
+| Rayquaza (Vivid Voltage 138) | EUR 33.15 | EUR 14.00 | 11% |
+| Pikachu V (SWSH Black Star Promos SWSH285) | EUR 4.52 | EUR 1.00 | 11% |
+| Mew (Crown Zenith Galarian Gallery GG10) | EUR 57.88 | EUR 37.90 | 11% |
+| Charizard (Lost Origin Trainer Gallery TG03) | EUR 26.19 | EUR 12.00 | 11% |
+| Lugia V (SWSH Black Star Promos SWSH301) | EUR 8.58 | EUR 0.50 | 11% |
+| _____'s Pikachu (Celebrations Classic Collection CC008) | EUR 39.71 | EUR 14.00 | 10% |
 
 Sets met de meeste kansrijke kaarten:
 
 | set | kaarten | gemiddelde kans |
 |---|---|---|
-| Sun & Moon | 1 | 22% |
+| Sun & Moon | 1 | 24% |
 | Neo Genesis | 1 | 22% |
-| Team Magma vs Team Aqua | 1 | 18% |
-| SWSH Black Star Promos | 1 | 17% |
+| SWSH Black Star Promos | 1 | 20% |
 | Sandstorm | 1 | 17% |
+| Team Magma vs Team Aqua | 1 | 17% |
 
 ## Kans dat de verkoopprijs +20% stijgt in 30 dagen
 
@@ -72,7 +72,7 @@ Sets met de meeste kansrijke kaarten:
 | verkopen | +2.6% | 26% | 30% (3739) | +8.3% | +353.8% | 97% |
 | aanbod | +1.7% | 19% | 18% (3739) | +4.1% | +60.1% | 77% |
 | logistisch | +8.8% | 39% | 38% (3739) | +11.1% | +352.5% | 95% |
-| boom | +16.1% | 50% | 55% (3739) | +23.1% | +329.8% | 97% |
+| boom | +16.1% | 50% | 54% (3739) | +22.7% | +324.2% | 96% |
 
 Ter vergelijking, alle testkaarten: handel mediaan +46.3%, met winst 73%.
 
