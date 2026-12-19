@@ -1,6 +1,6 @@
-# Testlab op echte verkopen (2026-12-18)
+# Testlab op echte verkopen (2026-12-19)
 
-Cardmarket-verkoopgemiddelden van 20577 kaarten, van 2026-09-21 t/m 2026-12-17. Testmomenten met een uitkomst na 30 dagen: 149030 (6220 kaarten, 58 data, 2026-09-21 t/m 2026-11-17). Vandaag te beoordelen: 58 kaarten.
+Cardmarket-verkoopgemiddelden van 20577 kaarten, van 2026-09-21 t/m 2026-12-18. Testmomenten met een uitkomst na 30 dagen: 149087 (6220 kaarten, 59 data, 2026-09-21 t/m 2026-11-18). Vandaag te beoordelen: 59 kaarten.
 
 Uitkomst: steeg het verkoopgemiddelde van 30 dagen (echte verkopen, niet te sturen met een vraagprijs). Handel = kopen tegen de goedkoopste aanbieding plus verzending, na 30 dagen verkopen tegen het verkoopgemiddelde min commissie en verpakking.
 
@@ -10,57 +10,57 @@ Uitkomst: steeg het verkoopgemiddelde van 30 dagen (echte verkopen, niet te stur
 
 | methode | vaardigheid | toplijst: kans | stegen echt | mediaan stijging | handel: mediaan | handel: met winst |
 |---|---|---|---|---|---|---|
-| basis | +0.0% | 23% | 23% (3739) | -0.9% | +55.3% | 74% |
-| verkopen | +4.4% | 41% | 47% (3739) | +8.3% | +353.8% | 97% |
-| aanbod | +3.6% | 32% | 31% (3739) | +4.1% | +60.1% | 77% |
-| logistisch | +11.5% | 58% | 51% (3739) | +10.9% | +322.8% | 93% |
-| boom | +17.9% | 66% | 71% (3739) | +21.3% | +295.0% | 96% |
+| basis | +0.0% | 23% | 23% (3740) | -0.9% | +55.3% | 74% |
+| verkopen | +4.4% | 41% | 47% (3740) | +8.3% | +353.8% | 97% |
+| aanbod | +3.6% | 32% | 31% (3740) | +4.1% | +60.1% | 77% |
+| logistisch | +11.5% | 58% | 51% (3740) | +10.9% | +322.9% | 93% |
+| boom | +17.9% | 66% | 70% (3740) | +21.2% | +293.8% | 96% |
 
 Ter vergelijking, alle testkaarten: handel mediaan +46.3%, met winst 73%.
 
-**Toets op tijd** (basis: 17% steeg zoveel)
+**Toets op tijd** (basis: 16% steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans | stegen echt | mediaan stijging | handel: mediaan | handel: met winst |
 |---|---|---|---|---|---|---|
-| basis | +0.0% | 26% | 17% (2615) | -4.1% | +55.3% | 70% |
-| verkopen | -1.3% | 51% | 28% (2615) | +3.1% | +287.4% | 97% |
-| aanbod | +0.5% | 38% | 26% (2615) | +2.0% | +77.1% | 79% |
-| logistisch | -3.4% | 68% | 25% (2615) | +2.8% | +378.6% | 96% |
-| boom | +3.9% | 63% | 32% (2615) | +4.2% | +283.9% | 97% |
+| basis | +0.0% | 26% | 17% (2332) | -4.2% | +56.5% | 70% |
+| verkopen | -1.0% | 49% | 27% (2332) | +2.9% | +282.5% | 97% |
+| aanbod | +0.6% | 37% | 26% (2332) | +1.9% | +78.6% | 79% |
+| logistisch | -3.0% | 66% | 26% (2332) | +2.8% | +364.7% | 96% |
+| boom | +2.8% | 63% | 33% (2332) | +4.6% | +283.1% | 97% |
 
-Ter vergelijking, alle testkaarten: handel mediaan +45.5%, met winst 74%.
+Ter vergelijking, alle testkaarten: handel mediaan +45.6%, met winst 74%.
 
-**Winnaar: boom.** Toplijst in de toets: 71% steeg minstens 10% (basis 23%); handel met winst 96%.
+**Winnaar: boom.** Toplijst in de toets: 70% steeg minstens 10% (basis 23%); handel met winst 96%.
 
 Toplijst van vandaag (eerste 15):
 
 | kaart | verkoopgemiddelde 30d | goedkoopste | kans |
 |---|---|---|---|
-| Lapras GX (Sun & Moon 35) | EUR 3.85 | EUR 0.50 | 24% |
-| Skarmory (Neo Genesis 13) | EUR 15.47 | EUR 3.00 | 22% |
-| Pikachu VMAX (SWSH Black Star Promos SWSH286) | EUR 5.07 | EUR 2.80 | 20% |
-| Solrock (Sandstorm 13) | EUR 17.71 | EUR 1.50 | 17% |
-| Raichu (Team Magma vs Team Aqua 13) | EUR 17.71 | EUR 1.50 | 17% |
+| Skarmory (Neo Genesis 13) | EUR 17.42 | EUR 3.49 | 34% |
+| Lapras GX (Sun & Moon 35) | EUR 3.86 | EUR 0.50 | 25% |
+| Pikachu VMAX (SWSH Black Star Promos SWSH286) | EUR 5.08 | EUR 2.98 | 20% |
+| Raichu (Team Magma vs Team Aqua 13) | EUR 17.71 | EUR 1.50 | 19% |
+| Solrock (Sandstorm 13) | EUR 17.71 | EUR 1.50 | 18% |
+| Mega Froslass ex (Ascended Heroes 265) | EUR 6.53 | EUR 3.50 | 15% |
+| Venusaur VMAX (SWSH Black Star Promos SWSH102) | EUR 19.84 | EUR 14.70 | 14% |
 | Umbreon VMAX (Evolving Skies 95) | EUR 20.10 | EUR 9.00 | 13% |
-| Venusaur VMAX (SWSH Black Star Promos SWSH102) | EUR 19.46 | EUR 10.00 | 13% |
-| Light Toxtricity (SWSH Black Star Promos SWSH137) | EUR 4.25 | EUR 1.00 | 13% |
-| Alcremie (Shining Fates Shiny Vault SV058) | EUR 3.85 | EUR 2.49 | 11% |
-| Rayquaza (Vivid Voltage 138) | EUR 33.15 | EUR 14.00 | 11% |
-| Pikachu V (SWSH Black Star Promos SWSH285) | EUR 4.52 | EUR 1.00 | 11% |
-| Mew (Crown Zenith Galarian Gallery GG10) | EUR 57.88 | EUR 37.90 | 11% |
-| Charizard (Lost Origin Trainer Gallery TG03) | EUR 26.19 | EUR 12.00 | 11% |
-| Lugia V (SWSH Black Star Promos SWSH301) | EUR 8.58 | EUR 0.50 | 11% |
-| _____'s Pikachu (Celebrations Classic Collection CC008) | EUR 39.71 | EUR 14.00 | 10% |
+| Charizard (Lost Origin Trainer Gallery TG03) | EUR 26.75 | EUR 12.00 | 12% |
+| Flareon V (SWSH Black Star Promos SWSH179) | EUR 85.57 | EUR 47.00 | 12% |
+| Light Toxtricity (SWSH Black Star Promos SWSH137) | EUR 4.20 | EUR 1.00 | 12% |
+| Rayquaza (Vivid Voltage 138) | EUR 33.03 | EUR 14.00 | 11% |
+| Pikachu V (SWSH Black Star Promos SWSH285) | EUR 4.55 | EUR 1.00 | 11% |
+| Vaporeon VMAX (SWSH Black Star Promos SWSH182) | EUR 87.61 | EUR 35.00 | 11% |
+| Mawile GX (Unified Minds 141) | EUR 3.19 | EUR 0.75 | 11% |
 
 Sets met de meeste kansrijke kaarten:
 
 | set | kaarten | gemiddelde kans |
 |---|---|---|
-| Sun & Moon | 1 | 24% |
-| Neo Genesis | 1 | 22% |
+| Neo Genesis | 1 | 34% |
+| Sun & Moon | 1 | 25% |
 | SWSH Black Star Promos | 1 | 20% |
-| Sandstorm | 1 | 17% |
-| Team Magma vs Team Aqua | 1 | 17% |
+| Team Magma vs Team Aqua | 1 | 19% |
+| Sandstorm | 1 | 18% |
 
 ## Kans dat de verkoopprijs +20% stijgt in 30 dagen
 
@@ -68,11 +68,11 @@ Sets met de meeste kansrijke kaarten:
 
 | methode | vaardigheid | toplijst: kans | stegen echt | mediaan stijging | handel: mediaan | handel: met winst |
 |---|---|---|---|---|---|---|
-| basis | +0.0% | 13% | 13% (3739) | -0.9% | +55.3% | 74% |
-| verkopen | +2.6% | 26% | 30% (3739) | +8.3% | +353.8% | 97% |
-| aanbod | +1.7% | 19% | 18% (3739) | +4.1% | +60.1% | 77% |
-| logistisch | +8.8% | 39% | 38% (3739) | +11.1% | +352.5% | 95% |
-| boom | +16.1% | 50% | 54% (3739) | +22.7% | +324.2% | 96% |
+| basis | +0.0% | 13% | 13% (3740) | -0.9% | +55.3% | 74% |
+| verkopen | +2.6% | 26% | 30% (3740) | +8.3% | +353.8% | 97% |
+| aanbod | +1.7% | 19% | 18% (3740) | +4.1% | +60.1% | 77% |
+| logistisch | +8.8% | 39% | 38% (3740) | +11.1% | +352.5% | 95% |
+| boom | +16.2% | 50% | 54% (3740) | +22.7% | +323.9% | 97% |
 
 Ter vergelijking, alle testkaarten: handel mediaan +46.3%, met winst 73%.
 
@@ -80,13 +80,13 @@ Ter vergelijking, alle testkaarten: handel mediaan +46.3%, met winst 73%.
 
 | methode | vaardigheid | toplijst: kans | stegen echt | mediaan stijging | handel: mediaan | handel: met winst |
 |---|---|---|---|---|---|---|
-| basis | +0.0% | 16% | 8% (2615) | -4.1% | +55.3% | 70% |
-| verkopen | -6.0% | 36% | 10% (2615) | +3.1% | +287.4% | 97% |
-| aanbod | -2.1% | 23% | 12% (2615) | +2.0% | +77.1% | 79% |
-| logistisch | -13.4% | 51% | 11% (2615) | +2.5% | +452.2% | 98% |
-| boom | -1.8% | 46% | 14% (2615) | +3.2% | +313.1% | 98% |
+| basis | +0.0% | 15% | 8% (2332) | -4.2% | +56.5% | 70% |
+| verkopen | -5.3% | 34% | 9% (2332) | +2.9% | +282.5% | 97% |
+| aanbod | -1.9% | 23% | 12% (2332) | +1.9% | +78.6% | 79% |
+| logistisch | -12.1% | 49% | 11% (2332) | +2.4% | +439.2% | 98% |
+| boom | -3.2% | 46% | 15% (2332) | +3.6% | +311.2% | 98% |
 
-Ter vergelijking, alle testkaarten: handel mediaan +45.5%, met winst 74%.
+Ter vergelijking, alle testkaarten: handel mediaan +45.6%, met winst 74%.
 
 **Geen winnaar:** geen methode is beter dan voor elke kaart hetzelfde percentage. Geen toplijst.
 
