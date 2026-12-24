@@ -1,21 +1,21 @@
 {
- "today": "2026-12-22",
- "moments": 149146,
+ "today": "2026-12-24",
+ "moments": 149204,
  "up10": {
   "winner": "boom",
   "proof": {
-   "n": 74838,
-   "brier": 0.14425876825248585,
-   "base": 0.22722413747026912,
-   "top_n": 3741,
-   "top_hit": 0.7032878909382518,
-   "top_p": 0.6543362136765555,
-   "top_ret": 0.2131752817722503,
-   "top_trade": 3.000304789550072,
-   "top_trade_win": 0.962576851109329,
+   "n": 74860,
+   "brier": 0.14425950534961965,
+   "base": 0.22719743521239646,
+   "top_n": 3743,
+   "top_hit": 0.705049425594443,
+   "top_p": 0.6529509372675985,
+   "top_ret": 0.21284773060029272,
+   "top_trade": 2.943197755960729,
+   "top_trade_win": 0.9612610205717339,
    "all_trade": 0.46280000000000004,
-   "all_trade_win": 0.7298832144097919,
-   "skill": 0.17846318158606878
+   "all_trade_win": 0.7299358803099119,
+   "skill": 0.17839063473163985
   },
   "top": [
    {
@@ -24,29 +24,9 @@
     "set_id": "neo1",
     "set_name": "Neo Genesis",
     "number": "13",
-    "sales_avg30": 18.05,
-    "low": 3.95,
-    "chance": 0.38
-   },
-   {
-    "product_id": "sm1-35",
-    "name": "Lapras GX",
-    "set_id": "sm1",
-    "set_name": "Sun & Moon",
-    "number": "35",
-    "sales_avg30": 3.87,
-    "low": 0.5,
-    "chance": 0.236
-   },
-   {
-    "product_id": "swshp-SWSH286",
-    "name": "Pikachu VMAX",
-    "set_id": "swshp",
-    "set_name": "SWSH Black Star Promos",
-    "number": "SWSH286",
-    "sales_avg30": 5.15,
-    "low": 2.8,
-    "chance": 0.222
+    "sales_avg30": 17.18,
+    "low": 3.49,
+    "chance": 0.384
    },
    {
     "product_id": "ex4-13",
@@ -56,7 +36,17 @@
     "number": "13",
     "sales_avg30": 17.71,
     "low": 1.5,
-    "chance": 0.177
+    "chance": 0.218
+   },
+   {
+    "product_id": "swshp-SWSH286",
+    "name": "Pikachu VMAX",
+    "set_id": "swshp",
+    "set_name": "SWSH Black Star Promos",
+    "number": "SWSH286",
+    "sales_avg30": 5.11,
+    "low": 3.0,
+    "chance": 0.213
    },
    {
     "product_id": "ex2-13",
@@ -66,27 +56,27 @@
     "number": "13",
     "sales_avg30": 17.71,
     "low": 1.5,
-    "chance": 0.176
+    "chance": 0.205
    },
    {
-    "product_id": "swsh4-138",
-    "name": "Rayquaza",
-    "set_id": "swsh4",
-    "set_name": "Vivid Voltage",
-    "number": "138",
-    "sales_avg30": 33.7,
-    "low": 14.0,
-    "chance": 0.144
+    "product_id": "sm1-35",
+    "name": "Lapras GX",
+    "set_id": "sm1",
+    "set_name": "Sun & Moon",
+    "number": "35",
+    "sales_avg30": 3.96,
+    "low": 0.5,
+    "chance": 0.203
    },
    {
-    "product_id": "swsh12.5gg-GG43",
-    "name": "Zeraora VSTAR",
-    "set_id": "swsh12.5gg",
-    "set_name": "Crown Zenith Galarian Gallery",
-    "number": "GG43",
-    "sales_avg30": 26.58,
-    "low": 9.9,
-    "chance": 0.141
+    "product_id": "swshp-SWSH179",
+    "name": "Flareon V",
+    "set_id": "swshp",
+    "set_name": "SWSH Black Star Promos",
+    "number": "SWSH179",
+    "sales_avg30": 85.05,
+    "low": 47.0,
+    "chance": 0.195
    },
    {
     "product_id": "swshp-SWSH144",
@@ -94,9 +84,29 @@
     "set_id": "swshp",
     "set_name": "SWSH Black Star Promos",
     "number": "SWSH144",
-    "sales_avg30": 23.46,
-    "low": 13.0,
-    "chance": 0.135
+    "sales_avg30": 23.31,
+    "low": 13.49,
+    "chance": 0.181
+   },
+   {
+    "product_id": "swsh4-138",
+    "name": "Rayquaza",
+    "set_id": "swsh4",
+    "set_name": "Vivid Voltage",
+    "number": "138",
+    "sales_avg30": 33.83,
+    "low": 14.0,
+    "chance": 0.15
+   },
+   {
+    "product_id": "swsh12.5gg-GG43",
+    "name": "Zeraora VSTAR",
+    "set_id": "swsh12.5gg",
+    "set_name": "Crown Zenith Galarian Gallery",
+    "number": "GG43",
+    "sales_avg30": 25.99,
+    "low": 9.9,
+    "chance": 0.149
    },
    {
     "product_id": "swsh7-95",
@@ -104,29 +114,39 @@
     "set_id": "swsh7",
     "set_name": "Evolving Skies",
     "number": "95",
-    "sales_avg30": 20.28,
+    "sales_avg30": 20.4,
     "low": 9.0,
-    "chance": 0.13
+    "chance": 0.14
    },
    {
-    "product_id": "swshp-SWSH182",
-    "name": "Vaporeon VMAX",
+    "product_id": "swshp-SWSH137",
+    "name": "Light Toxtricity",
     "set_id": "swshp",
     "set_name": "SWSH Black Star Promos",
-    "number": "SWSH182",
-    "sales_avg30": 86.27,
-    "low": 35.0,
-    "chance": 0.125
-   },
-   {
-    "product_id": "swshp-SWSH285",
-    "name": "Pikachu V",
-    "set_id": "swshp",
-    "set_name": "SWSH Black Star Promos",
-    "number": "SWSH285",
-    "sales_avg30": 4.55,
+    "number": "SWSH137",
+    "sales_avg30": 4.19,
     "low": 1.0,
-    "chance": 0.124
+    "chance": 0.133
+   },
+   {
+    "product_id": "swsh12.5gg-GG10",
+    "name": "Mew",
+    "set_id": "swsh12.5gg",
+    "set_name": "Crown Zenith Galarian Gallery",
+    "number": "GG10",
+    "sales_avg30": 58.03,
+    "low": 35.0,
+    "chance": 0.126
+   },
+   {
+    "product_id": "sm11-141",
+    "name": "Mawile GX",
+    "set_id": "sm11",
+    "set_name": "Unified Minds",
+    "number": "141",
+    "sales_avg30": 3.19,
+    "low": 0.75,
+    "chance": 0.126
    },
    {
     "product_id": "swsh4.5sv-SV058",
@@ -139,56 +159,6 @@
     "chance": 0.124
    },
    {
-    "product_id": "me02.5-265",
-    "name": "Mega Froslass ex",
-    "set_id": "me02.5",
-    "set_name": "Ascended Heroes",
-    "number": "265",
-    "sales_avg30": 6.54,
-    "low": 3.6,
-    "chance": 0.121
-   },
-   {
-    "product_id": "swsh12.5gg-GG10",
-    "name": "Mew",
-    "set_id": "swsh12.5gg",
-    "set_name": "Crown Zenith Galarian Gallery",
-    "number": "GG10",
-    "sales_avg30": 57.74,
-    "low": 35.0,
-    "chance": 0.121
-   },
-   {
-    "product_id": "swshp-SWSH137",
-    "name": "Light Toxtricity",
-    "set_id": "swshp",
-    "set_name": "SWSH Black Star Promos",
-    "number": "SWSH137",
-    "sales_avg30": 4.19,
-    "low": 1.0,
-    "chance": 0.121
-   },
-   {
-    "product_id": "sm11-141",
-    "name": "Mawile GX",
-    "set_id": "sm11",
-    "set_name": "Unified Minds",
-    "number": "141",
-    "sales_avg30": 3.19,
-    "low": 0.75,
-    "chance": 0.12
-   },
-   {
-    "product_id": "swsh7-167",
-    "name": "Leafeon V",
-    "set_id": "swsh7",
-    "set_name": "Evolving Skies",
-    "number": "167",
-    "sales_avg30": 124.18,
-    "low": 42.89,
-    "chance": 0.114
-   },
-   {
     "product_id": "sm115-66",
     "name": "Moltres & Zapdos & Articuno GX",
     "set_id": "sm115",
@@ -196,7 +166,17 @@
     "number": "66",
     "sales_avg30": 34.33,
     "low": 13.99,
-    "chance": 0.108
+    "chance": 0.113
+   },
+   {
+    "product_id": "me02.5-265",
+    "name": "Mega Froslass ex",
+    "set_id": "me02.5",
+    "set_name": "Ascended Heroes",
+    "number": "265",
+    "sales_avg30": 6.53,
+    "low": 3.78,
+    "chance": 0.109
    },
    {
     "product_id": "swsh5-167",
@@ -206,17 +186,7 @@
     "number": "167",
     "sales_avg30": 11.51,
     "low": 4.99,
-    "chance": 0.106
-   },
-   {
-    "product_id": "swsh7-8",
-    "name": "Leafeon VMAX",
-    "set_id": "swsh7",
-    "set_name": "Evolving Skies",
-    "number": "8",
-    "sales_avg30": 7.11,
-    "low": 2.55,
-    "chance": 0.098
+    "chance": 0.109
    },
    {
     "product_id": "swsh11tg-TG03",
@@ -224,9 +194,9 @@
     "set_id": "swsh11tg",
     "set_name": "Lost Origin Trainer Gallery",
     "number": "TG03",
-    "sales_avg30": 26.44,
-    "low": 14.9,
-    "chance": 0.096
+    "sales_avg30": 26.18,
+    "low": 14.89,
+    "chance": 0.109
    },
    {
     "product_id": "dp2-5",
@@ -236,27 +206,57 @@
     "number": "5",
     "sales_avg30": 10.73,
     "low": 0.49,
-    "chance": 0.093
+    "chance": 0.108
    },
    {
-    "product_id": "swshp-SWSH179",
-    "name": "Flareon V",
+    "product_id": "swsh7-8",
+    "name": "Leafeon VMAX",
+    "set_id": "swsh7",
+    "set_name": "Evolving Skies",
+    "number": "8",
+    "sales_avg30": 7.12,
+    "low": 2.55,
+    "chance": 0.106
+   },
+   {
+    "product_id": "swshp-SWSH301",
+    "name": "Lugia V",
     "set_id": "swshp",
     "set_name": "SWSH Black Star Promos",
-    "number": "SWSH179",
-    "sales_avg30": 107.79,
-    "low": 47.0,
-    "chance": 0.092
+    "number": "SWSH301",
+    "sales_avg30": 8.23,
+    "low": 0.5,
+    "chance": 0.105
    },
    {
-    "product_id": "sv08-230",
-    "name": "Cyrano",
-    "set_id": "sv08",
-    "set_name": "Surging Sparks",
-    "number": "230",
-    "sales_avg30": 5.05,
-    "low": 2.0,
-    "chance": 0.092
+    "product_id": "swshp-SWSH285",
+    "name": "Pikachu V",
+    "set_id": "swshp",
+    "set_name": "SWSH Black Star Promos",
+    "number": "SWSH285",
+    "sales_avg30": 4.48,
+    "low": 1.0,
+    "chance": 0.105
+   },
+   {
+    "product_id": "smp-SM247",
+    "name": "Reshiram & Charizard GX",
+    "set_id": "smp",
+    "set_name": "SM Black Star Promos",
+    "number": "SM247",
+    "sales_avg30": 113.22,
+    "low": 20.0,
+    "chance": 0.102
+   },
+   {
+    "product_id": "swshp-SWSH182",
+    "name": "Vaporeon VMAX",
+    "set_id": "swshp",
+    "set_name": "SWSH Black Star Promos",
+    "number": "SWSH182",
+    "sales_avg30": 86.8,
+    "low": 35.0,
+    "chance": 0.101
    },
    {
     "product_id": "sm3.5-27",
@@ -266,17 +266,7 @@
     "number": "27",
     "sales_avg30": 9.51,
     "low": 3.0,
-    "chance": 0.09
-   },
-   {
-    "product_id": "swshp-SWSH301",
-    "name": "Lugia V",
-    "set_id": "swshp",
-    "set_name": "SWSH Black Star Promos",
-    "number": "SWSH301",
-    "sales_avg30": 8.25,
-    "low": 0.5,
-    "chance": 0.089
+    "chance": 0.094
    },
    {
     "product_id": "swshp-SWSH102",
@@ -284,9 +274,19 @@
     "set_id": "swshp",
     "set_name": "SWSH Black Star Promos",
     "number": "SWSH102",
-    "sales_avg30": 19.86,
-    "low": 13.94,
-    "chance": 0.088
+    "sales_avg30": 19.92,
+    "low": 10.0,
+    "chance": 0.092
+   },
+   {
+    "product_id": "swsh7-167",
+    "name": "Leafeon V",
+    "set_id": "swsh7",
+    "set_name": "Evolving Skies",
+    "number": "167",
+    "sales_avg30": 123.92,
+    "low": 40.0,
+    "chance": 0.091
    },
    {
     "product_id": "swshp-SWSH260",
@@ -294,19 +294,19 @@
     "set_id": "swshp",
     "set_name": "SWSH Black Star Promos",
     "number": "SWSH260",
-    "sales_avg30": 45.04,
+    "sales_avg30": 44.92,
     "low": 31.0,
-    "chance": 0.082
+    "chance": 0.087
    },
    {
-    "product_id": "cel25cc-CC015",
-    "name": "Umbreon \u2606",
-    "set_id": "cel25cc",
-    "set_name": "Celebrations Classic Collection",
-    "number": "CC015",
-    "sales_avg30": 136.77,
-    "low": 64.97,
-    "chance": 0.081
+    "product_id": "sv08-230",
+    "name": "Cyrano",
+    "set_id": "sv08",
+    "set_name": "Surging Sparks",
+    "number": "230",
+    "sales_avg30": 5.06,
+    "low": 2.0,
+    "chance": 0.086
    },
    {
     "product_id": "swsh12.5-160",
@@ -314,9 +314,9 @@
     "set_id": "swsh12.5",
     "set_name": "Crown Zenith",
     "number": "160",
-    "sales_avg30": 43.75,
-    "low": 24.0,
-    "chance": 0.078
+    "sales_avg30": 43.37,
+    "low": 25.0,
+    "chance": 0.079
    },
    {
     "product_id": "sv03.5-180",
@@ -324,29 +324,9 @@
     "set_id": "sv03.5",
     "set_name": "151",
     "number": "180",
-    "sales_avg30": 14.83,
+    "sales_avg30": 14.93,
     "low": 6.0,
     "chance": 0.076
-   },
-   {
-    "product_id": "smp-SM247",
-    "name": "Reshiram & Charizard GX",
-    "set_id": "smp",
-    "set_name": "SM Black Star Promos",
-    "number": "SM247",
-    "sales_avg30": 121.33,
-    "low": 20.0,
-    "chance": 0.075
-   },
-   {
-    "product_id": "sv04-192",
-    "name": "Veluza",
-    "set_id": "sv04",
-    "set_name": "Paradox Rift",
-    "number": "192",
-    "sales_avg30": 6.54,
-    "low": 3.15,
-    "chance": 0.074
    },
    {
     "product_id": "cel25cc-CC008",
@@ -354,9 +334,29 @@
     "set_id": "cel25cc",
     "set_name": "Celebrations Classic Collection",
     "number": "CC008",
-    "sales_avg30": 39.86,
+    "sales_avg30": 40.52,
     "low": 14.0,
-    "chance": 0.074
+    "chance": 0.069
+   },
+   {
+    "product_id": "sv03.5-166",
+    "name": "Bulbasaur",
+    "set_id": "sv03.5",
+    "set_name": "151",
+    "number": "166",
+    "sales_avg30": 57.84,
+    "low": 35.0,
+    "chance": 0.069
+   },
+   {
+    "product_id": "sv04-192",
+    "name": "Veluza",
+    "set_id": "sv04",
+    "set_name": "Paradox Rift",
+    "number": "192",
+    "sales_avg30": 6.59,
+    "low": 3.2,
+    "chance": 0.068
    },
    {
     "product_id": "sm9-113",
@@ -366,47 +366,7 @@
     "number": "113",
     "sales_avg30": 90.98,
     "low": 8.0,
-    "chance": 0.07
-   },
-   {
-    "product_id": "sv04-185",
-    "name": "Toedscruel",
-    "set_id": "sv04",
-    "set_name": "Paradox Rift",
-    "number": "185",
-    "sales_avg30": 6.09,
-    "low": 1.5,
-    "chance": 0.064
-   },
-   {
-    "product_id": "me02.5-270",
-    "name": "Mega Scrafty ex",
-    "set_id": "me02.5",
-    "set_name": "Ascended Heroes",
-    "number": "270",
-    "sales_avg30": 3.02,
-    "low": 1.29,
-    "chance": 0.06
-   },
-   {
-    "product_id": "sv08-248",
-    "name": "Alolan Exeggutor ex",
-    "set_id": "sv08",
-    "set_name": "Surging Sparks",
-    "number": "248",
-    "sales_avg30": 12.24,
-    "low": 5.0,
-    "chance": 0.06
-   },
-   {
-    "product_id": "sv03.5-166",
-    "name": "Bulbasaur",
-    "set_id": "sv03.5",
-    "set_name": "151",
-    "number": "166",
-    "sales_avg30": 58.95,
-    "low": 35.0,
-    "chance": 0.059
+    "chance": 0.067
    },
    {
     "product_id": "sv10.5w-112",
@@ -414,19 +374,9 @@
     "set_id": "sv10.5w",
     "set_name": "White Flare",
     "number": "112",
-    "sales_avg30": 8.86,
+    "sales_avg30": 8.91,
     "low": 3.98,
-    "chance": 0.055
-   },
-   {
-    "product_id": "swsh10tg-TG03",
-    "name": "Kingdra",
-    "set_id": "swsh10tg",
-    "set_name": "Astral Radiance Trainer Gallery",
-    "number": "TG03",
-    "sales_avg30": 11.65,
-    "low": 1.2,
-    "chance": 0.054
+    "chance": 0.064
    },
    {
     "product_id": "sv10-202",
@@ -434,19 +384,49 @@
     "set_id": "sv10",
     "set_name": "Destined Rivals",
     "number": "202",
-    "sales_avg30": 4.77,
+    "sales_avg30": 4.69,
     "low": 1.72,
-    "chance": 0.053
+    "chance": 0.061
    },
    {
-    "product_id": "30th-c-001",
-    "name": "Charizard",
-    "set_id": "30th-c",
-    "set_name": "30th Classic Collection",
-    "number": "001",
-    "sales_avg30": 154.42,
-    "low": 130.0,
-    "chance": 0.052
+    "product_id": "sv04.5-233",
+    "name": "Gardevoir ex",
+    "set_id": "sv04.5",
+    "set_name": "Paldean Fates",
+    "number": "233",
+    "sales_avg30": 131.31,
+    "low": 69.0,
+    "chance": 0.058
+   },
+   {
+    "product_id": "swsh10tg-TG03",
+    "name": "Kingdra",
+    "set_id": "swsh10tg",
+    "set_name": "Astral Radiance Trainer Gallery",
+    "number": "TG03",
+    "sales_avg30": 11.52,
+    "low": 1.2,
+    "chance": 0.056
+   },
+   {
+    "product_id": "me02.5-270",
+    "name": "Mega Scrafty ex",
+    "set_id": "me02.5",
+    "set_name": "Ascended Heroes",
+    "number": "270",
+    "sales_avg30": 3.01,
+    "low": 1.28,
+    "chance": 0.054
+   },
+   {
+    "product_id": "cel25cc-CC015",
+    "name": "Umbreon \u2606",
+    "set_id": "cel25cc",
+    "set_name": "Celebrations Classic Collection",
+    "number": "CC015",
+    "sales_avg30": 134.42,
+    "low": 64.97,
+    "chance": 0.054
    },
    {
     "product_id": "sv04-189",
@@ -454,18 +434,38 @@
     "set_id": "sv04",
     "set_name": "Paradox Rift",
     "number": "189",
-    "sales_avg30": 15.49,
+    "sales_avg30": 15.74,
     "low": 3.0,
     "chance": 0.052
    },
    {
-    "product_id": "sv03.5-202",
-    "name": "Zapdos ex",
-    "set_id": "sv03.5",
-    "set_name": "151",
-    "number": "202",
-    "sales_avg30": 100.78,
-    "low": 55.0,
+    "product_id": "sv08-248",
+    "name": "Alolan Exeggutor ex",
+    "set_id": "sv08",
+    "set_name": "Surging Sparks",
+    "number": "248",
+    "sales_avg30": 12.22,
+    "low": 5.0,
+    "chance": 0.052
+   },
+   {
+    "product_id": "sv06-173",
+    "name": "Infernape",
+    "set_id": "sv06",
+    "set_name": "Twilight Masquerade",
+    "number": "173",
+    "sales_avg30": 11.64,
+    "low": 8.0,
+    "chance": 0.051
+   },
+   {
+    "product_id": "sv09-167",
+    "name": "N's Reshiram",
+    "set_id": "sv09",
+    "set_name": "Journey Together",
+    "number": "167",
+    "sales_avg30": 19.44,
+    "low": 14.5,
     "chance": 0.05
    },
    {
@@ -474,9 +474,39 @@
     "set_id": "pl3",
     "set_name": "Supreme Victors",
     "number": "20",
-    "sales_avg30": 108.79,
+    "sales_avg30": 108.58,
     "low": 7.0,
     "chance": 0.05
+   },
+   {
+    "product_id": "sv04-185",
+    "name": "Toedscruel",
+    "set_id": "sv04",
+    "set_name": "Paradox Rift",
+    "number": "185",
+    "sales_avg30": 6.12,
+    "low": 1.5,
+    "chance": 0.049
+   },
+   {
+    "product_id": "sv03.5-202",
+    "name": "Zapdos ex",
+    "set_id": "sv03.5",
+    "set_name": "151",
+    "number": "202",
+    "sales_avg30": 100.01,
+    "low": 55.0,
+    "chance": 0.044
+   },
+   {
+    "product_id": "sv10.5w-109",
+    "name": "Ducklett",
+    "set_id": "sv10.5w",
+    "set_name": "White Flare",
+    "number": "109",
+    "sales_avg30": 18.58,
+    "low": 7.0,
+    "chance": 0.042
    },
    {
     "product_id": "me01-133",
@@ -484,39 +514,9 @@
     "set_id": "me01",
     "set_name": "Mega Evolution",
     "number": "133",
-    "sales_avg30": 19.9,
+    "sales_avg30": 19.77,
     "low": 10.0,
-    "chance": 0.047
-   },
-   {
-    "product_id": "sv09-167",
-    "name": "N's Reshiram",
-    "set_id": "sv09",
-    "set_name": "Journey Together",
-    "number": "167",
-    "sales_avg30": 19.47,
-    "low": 14.5,
-    "chance": 0.047
-   },
-   {
-    "product_id": "sv06-173",
-    "name": "Infernape",
-    "set_id": "sv06",
-    "set_name": "Twilight Masquerade",
-    "number": "173",
-    "sales_avg30": 11.79,
-    "low": 1.5,
-    "chance": 0.046
-   },
-   {
-    "product_id": "30th-c-029",
-    "name": "Lugia",
-    "set_id": "30th-c",
-    "set_name": "30th Classic Collection",
-    "number": "029",
-    "sales_avg30": 157.19,
-    "low": 112.8,
-    "chance": 0.04
+    "chance": 0.037
    }
   ],
   "sets": [
@@ -524,31 +524,31 @@
     "set_id": "neo1",
     "set_name": "Neo Genesis",
     "cards": 1,
-    "avg_chance": 0.38
-   },
-   {
-    "set_id": "sm1",
-    "set_name": "Sun & Moon",
-    "cards": 1,
-    "avg_chance": 0.236
-   },
-   {
-    "set_id": "swshp",
-    "set_name": "SWSH Black Star Promos",
-    "cards": 1,
-    "avg_chance": 0.222
+    "avg_chance": 0.384
    },
    {
     "set_id": "ex4",
     "set_name": "Team Magma vs Team Aqua",
     "cards": 1,
-    "avg_chance": 0.177
+    "avg_chance": 0.218
+   },
+   {
+    "set_id": "swshp",
+    "set_name": "SWSH Black Star Promos",
+    "cards": 1,
+    "avg_chance": 0.213
    },
    {
     "set_id": "ex2",
     "set_name": "Sandstorm",
     "cards": 1,
-    "avg_chance": 0.176
+    "avg_chance": 0.205
+   },
+   {
+    "set_id": "sm1",
+    "set_name": "Sun & Moon",
+    "cards": 1,
+    "avg_chance": 0.203
    }
   ]
  },
