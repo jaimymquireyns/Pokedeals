@@ -1,49 +1,25 @@
 {
- "today": "2026-12-26",
+ "today": "2026-12-27",
  "up10": {
   "winner": "boom",
   "proof": {
-   "n": 17202,
-   "brier": 0.14422788211893045,
-   "base": 0.20573189164050693,
-   "top_n": 860,
-   "top_hit": 0.5290697674418605,
-   "top_p": 0.5599313916489272,
-   "top_ret": 0.11650624137429288,
-   "skill": 0.11770163775472786
+   "n": 17287,
+   "brier": 0.14684832862070615,
+   "base": 0.20842251402788223,
+   "top_n": 864,
+   "top_hit": 0.5138888888888888,
+   "top_p": 0.5761329968565213,
+   "top_ret": 0.11111111111111116,
+   "skill": 0.10994074199929349
   },
   "top": [
    {
-    "product_id": "g1-17",
-    "name": "Blastoise EX",
-    "set_id": "g1",
-    "number": "17",
-    "price": 8.98,
-    "chance": 0.709
-   },
-   {
-    "product_id": "bw7-50",
-    "name": "Pikachu",
-    "set_id": "bw7",
-    "number": "50",
-    "price": 15.0,
-    "chance": 0.705
-   },
-   {
-    "product_id": "ecard1-30",
-    "name": "Venusaur",
-    "set_id": "ecard1",
-    "number": "30",
-    "price": 200.0,
-    "chance": 0.7
-   },
-   {
-    "product_id": "me01-133",
-    "name": "Bulbasaur",
-    "set_id": "me01",
-    "number": "133",
-    "price": 15.0,
-    "chance": 0.684
+    "product_id": "dp6-4",
+    "name": "Giratina",
+    "set_id": "dp6",
+    "number": "4",
+    "price": 30.0,
+    "chance": 0.719
    },
    {
     "product_id": "g1-RC9",
@@ -51,39 +27,15 @@
     "set_id": "g1",
     "number": "RC9",
     "price": 4.5,
-    "chance": 0.68
+    "chance": 0.715
    },
    {
-    "product_id": "sm5-101",
-    "name": "Palkia GX",
-    "set_id": "sm5",
-    "number": "101",
-    "price": 3.0,
-    "chance": 0.676
-   },
-   {
-    "product_id": "bwp-BW45",
-    "name": "Mewtwo-EX",
-    "set_id": "bwp",
-    "number": "BW45",
-    "price": 15.0,
-    "chance": 0.675
-   },
-   {
-    "product_id": "bwp-BW23",
-    "name": "Reshiram",
-    "set_id": "bwp",
-    "number": "BW23",
-    "price": 18.0,
-    "chance": 0.673
-   },
-   {
-    "product_id": "bw8-78",
-    "name": "Lucario",
-    "set_id": "bw8",
-    "number": "78",
-    "price": 10.0,
-    "chance": 0.671
+    "product_id": "base5-3",
+    "name": "Dark Blastoise",
+    "set_id": "base5",
+    "number": "3",
+    "price": 125.0,
+    "chance": 0.702
    },
    {
     "product_id": "ex11-63",
@@ -91,319 +43,15 @@
     "set_id": "ex11",
     "number": "63",
     "price": 30.0,
-    "chance": 0.669
+    "chance": 0.7
    },
    {
-    "product_id": "30th-c-014",
-    "name": "Pikachu",
-    "set_id": "30th-c",
-    "number": "014",
-    "price": 7.99,
-    "chance": 0.653
-   },
-   {
-    "product_id": "bw1-26",
-    "name": "Reshiram",
-    "set_id": "bw1",
-    "number": "26",
-    "price": 5.0,
-    "chance": 0.653
-   },
-   {
-    "product_id": "sm9-159",
-    "name": "Celebi & Venusaur GX",
-    "set_id": "sm9",
-    "number": "159",
-    "price": 75.0,
-    "chance": 0.646
-   },
-   {
-    "product_id": "ex4-10",
-    "name": "Team Magma's Houndoom",
-    "set_id": "ex4",
-    "number": "10",
-    "price": 85.0,
-    "chance": 0.644
-   },
-   {
-    "product_id": "dpp-DP18",
-    "name": "Palkia",
-    "set_id": "dpp",
-    "number": "DP18",
-    "price": 70.0,
-    "chance": 0.637
-   },
-   {
-    "product_id": "neo4-6",
-    "name": "Dark Gengar",
-    "set_id": "neo4",
-    "number": "6",
-    "price": 549.9,
-    "chance": 0.635
-   },
-   {
-    "product_id": "ecard3-100",
-    "name": "Snorlax",
-    "set_id": "ecard3",
-    "number": "100",
-    "price": 59.99,
-    "chance": 0.629
-   },
-   {
-    "product_id": "neo2-23",
-    "name": "Houndoom",
-    "set_id": "neo2",
-    "number": "23",
-    "price": 7.5,
-    "chance": 0.617
-   },
-   {
-    "product_id": "pop2-16",
-    "name": "Pikachu",
-    "set_id": "pop2",
-    "number": "16",
-    "price": 40.0,
-    "chance": 0.616
-   },
-   {
-    "product_id": "smp-SM57",
-    "name": "Ho-Oh GX",
-    "set_id": "smp",
-    "number": "SM57",
-    "price": 10.8,
-    "chance": 0.613
-   },
-   {
-    "product_id": "neo4-111",
-    "name": "Shining Raichu",
-    "set_id": "neo4",
-    "number": "111",
-    "price": 549.0,
-    "chance": 0.609
-   },
-   {
-    "product_id": "ex2-98",
-    "name": "Raichu ex",
-    "set_id": "ex2",
-    "number": "98",
-    "price": 299.95,
-    "chance": 0.607
-   },
-   {
-    "product_id": "dp5-10",
-    "name": "Moltres",
-    "set_id": "dp5",
-    "number": "10",
-    "price": 30.0,
-    "chance": 0.604
-   },
-   {
-    "product_id": "pl1-8",
-    "name": "Gardevoir",
-    "set_id": "pl1",
-    "number": "8",
-    "price": 4.13,
-    "chance": 0.604
-   },
-   {
-    "product_id": "sv04-189",
-    "name": "Mantyke",
-    "set_id": "sv04",
-    "number": "189",
-    "price": 15.0,
-    "chance": 0.601
-   },
-   {
-    "product_id": "pop4-2",
-    "name": "Deoxys \u03b4",
-    "set_id": "pop4",
-    "number": "2",
-    "price": 400.0,
-    "chance": 0.597
-   },
-   {
-    "product_id": "dp2-15",
-    "name": "Raichu",
-    "set_id": "dp2",
-    "number": "15",
-    "price": 15.0,
-    "chance": 0.591
-   },
-   {
-    "product_id": "ecard1-29",
-    "name": "Tyranitar",
-    "set_id": "ecard1",
-    "number": "29",
-    "price": 550.0,
-    "chance": 0.589
-   },
-   {
-    "product_id": "dp5-5",
-    "name": "Glaceon",
-    "set_id": "dp5",
-    "number": "5",
-    "price": 80.0,
-    "chance": 0.587
-   },
-   {
-    "product_id": "ex2-99",
-    "name": "Typhlosion ex",
-    "set_id": "ex2",
-    "number": "99",
-    "price": 200.0,
-    "chance": 0.582
-   },
-   {
-    "product_id": "hgss1-4",
-    "name": "Gyarados",
-    "set_id": "hgss1",
-    "number": "4",
-    "price": 109.32,
-    "chance": 0.579
-   },
-   {
-    "product_id": "smp-SM201",
-    "name": "Reshiram & Charizard GX",
-    "set_id": "smp",
-    "number": "SM201",
-    "price": 110.0,
-    "chance": 0.567
-   },
-   {
-    "product_id": "bw11-28",
-    "name": "Reshiram",
-    "set_id": "bw11",
-    "number": "28",
-    "price": 30.0,
-    "chance": 0.566
-   },
-   {
-    "product_id": "g1-RC28",
-    "name": "Flareon EX",
-    "set_id": "g1",
-    "number": "RC28",
-    "price": 123.08,
-    "chance": 0.559
-   },
-   {
-    "product_id": "smp-SM113",
-    "name": "Ash's Pikachu",
-    "set_id": "smp",
-    "number": "SM113",
-    "price": 27.07,
-    "chance": 0.554
-   },
-   {
-    "product_id": "ex6-54",
-    "name": "Bulbasaur",
-    "set_id": "ex6",
-    "number": "54",
-    "price": 8.74,
-    "chance": 0.554
-   },
-   {
-    "product_id": "base3-18",
-    "name": "Ditto",
-    "set_id": "base3",
-    "number": "18",
-    "price": 12.0,
-    "chance": 0.554
-   },
-   {
-    "product_id": "bw8-77",
-    "name": "Lucario",
-    "set_id": "bw8",
-    "number": "77",
-    "price": 5.0,
-    "chance": 0.551
-   },
-   {
-    "product_id": "dp4-18",
-    "name": "Houndoom",
-    "set_id": "dp4",
-    "number": "18",
+    "product_id": "sm5-101",
+    "name": "Palkia GX",
+    "set_id": "sm5",
+    "number": "101",
     "price": 3.0,
-    "chance": 0.547
-   },
-   {
-    "product_id": "dp5-7",
-    "name": "Leafeon",
-    "set_id": "dp5",
-    "number": "7",
-    "price": 49.99,
-    "chance": 0.546
-   },
-   {
-    "product_id": "ecard1-55",
-    "name": "Mew",
-    "set_id": "ecard1",
-    "number": "55",
-    "price": 150.0,
-    "chance": 0.545
-   },
-   {
-    "product_id": "hgss4-95",
-    "name": "Machamp",
-    "set_id": "hgss4",
-    "number": "95",
-    "price": 89.99,
-    "chance": 0.544
-   },
-   {
-    "product_id": "ecard3-2",
-    "name": "Alakazam",
-    "set_id": "ecard3",
-    "number": "2",
-    "price": 122.2,
-    "chance": 0.543
-   },
-   {
-    "product_id": "bw11-102",
-    "name": "Lugia-EX",
-    "set_id": "bw11",
-    "number": "102",
-    "price": 73.85,
-    "chance": 0.543
-   },
-   {
-    "product_id": "neo2-12",
-    "name": "Tyranitar",
-    "set_id": "neo2",
-    "number": "12",
-    "price": 125.0,
-    "chance": 0.542
-   },
-   {
-    "product_id": "ex11-39",
-    "name": "Ditto",
-    "set_id": "ex11",
-    "number": "39",
-    "price": 46.7,
-    "chance": 0.541
-   },
-   {
-    "product_id": "ex9-4",
-    "name": "Gardevoir",
-    "set_id": "ex9",
-    "number": "4",
-    "price": 27.0,
-    "chance": 0.539
-   },
-   {
-    "product_id": "hgss2-90",
-    "name": "Entei & Raikou LEGEND",
-    "set_id": "hgss2",
-    "number": "90",
-    "price": 45.0,
-    "chance": 0.537
-   },
-   {
-    "product_id": "hgss2-63",
-    "name": "Squirtle",
-    "set_id": "hgss2",
-    "number": "63",
-    "price": 5.0,
-    "chance": 0.534
+    "chance": 0.694
    },
    {
     "product_id": "dp4-3",
@@ -411,131 +59,499 @@
     "set_id": "dp4",
     "number": "3",
     "price": 124.95,
-    "chance": 0.532
+    "chance": 0.692
+   },
+   {
+    "product_id": "bw7-50",
+    "name": "Pikachu",
+    "set_id": "bw7",
+    "number": "50",
+    "price": 15.0,
+    "chance": 0.684
+   },
+   {
+    "product_id": "sm9-159",
+    "name": "Celebi & Venusaur GX",
+    "set_id": "sm9",
+    "number": "159",
+    "price": 75.0,
+    "chance": 0.668
+   },
+   {
+    "product_id": "dp5-10",
+    "name": "Moltres",
+    "set_id": "dp5",
+    "number": "10",
+    "price": 30.0,
+    "chance": 0.645
+   },
+   {
+    "product_id": "hgss2-90",
+    "name": "Entei & Raikou LEGEND",
+    "set_id": "hgss2",
+    "number": "90",
+    "price": 45.0,
+    "chance": 0.642
+   },
+   {
+    "product_id": "neo4-6",
+    "name": "Dark Gengar",
+    "set_id": "neo4",
+    "number": "6",
+    "price": 549.9,
+    "chance": 0.639
+   },
+   {
+    "product_id": "ecard1-30",
+    "name": "Venusaur",
+    "set_id": "ecard1",
+    "number": "30",
+    "price": 200.0,
+    "chance": 0.639
+   },
+   {
+    "product_id": "bw8-78",
+    "name": "Lucario",
+    "set_id": "bw8",
+    "number": "78",
+    "price": 10.0,
+    "chance": 0.636
+   },
+   {
+    "product_id": "smp-SM57",
+    "name": "Ho-Oh GX",
+    "set_id": "smp",
+    "number": "SM57",
+    "price": 10.8,
+    "chance": 0.624
+   },
+   {
+    "product_id": "neo2-23",
+    "name": "Houndoom",
+    "set_id": "neo2",
+    "number": "23",
+    "price": 7.5,
+    "chance": 0.608
+   },
+   {
+    "product_id": "ecard3-100",
+    "name": "Snorlax",
+    "set_id": "ecard3",
+    "number": "100",
+    "price": 59.99,
+    "chance": 0.607
+   },
+   {
+    "product_id": "ex2-98",
+    "name": "Raichu ex",
+    "set_id": "ex2",
+    "number": "98",
+    "price": 299.95,
+    "chance": 0.598
+   },
+   {
+    "product_id": "dp2-15",
+    "name": "Raichu",
+    "set_id": "dp2",
+    "number": "15",
+    "price": 15.0,
+    "chance": 0.597
+   },
+   {
+    "product_id": "hgss1-4",
+    "name": "Gyarados",
+    "set_id": "hgss1",
+    "number": "4",
+    "price": 109.32,
+    "chance": 0.594
+   },
+   {
+    "product_id": "base3-4",
+    "name": "Dragonite",
+    "set_id": "base3",
+    "number": "4",
+    "price": 110.0,
+    "chance": 0.593
+   },
+   {
+    "product_id": "neo1-18",
+    "name": "Typhlosion",
+    "set_id": "neo1",
+    "number": "18",
+    "price": 86.95,
+    "chance": 0.591
+   },
+   {
+    "product_id": "neo4-111",
+    "name": "Shining Raichu",
+    "set_id": "neo4",
+    "number": "111",
+    "price": 549.0,
+    "chance": 0.586
+   },
+   {
+    "product_id": "30th-c-014",
+    "name": "Pikachu",
+    "set_id": "30th-c",
+    "number": "014",
+    "price": 7.99,
+    "chance": 0.586
+   },
+   {
+    "product_id": "dp4-18",
+    "name": "Houndoom",
+    "set_id": "dp4",
+    "number": "18",
+    "price": 3.0,
+    "chance": 0.568
+   },
+   {
+    "product_id": "ex2-99",
+    "name": "Typhlosion ex",
+    "set_id": "ex2",
+    "number": "99",
+    "price": 200.0,
+    "chance": 0.561
+   },
+   {
+    "product_id": "bw5-61",
+    "name": "Umbreon",
+    "set_id": "bw5",
+    "number": "61",
+    "price": 10.0,
+    "chance": 0.554
+   },
+   {
+    "product_id": "pl1-6",
+    "name": "Dialga",
+    "set_id": "pl1",
+    "number": "6",
+    "price": 19.9,
+    "chance": 0.552
+   },
+   {
+    "product_id": "ex11-8",
+    "name": "Latias \u03b4",
+    "set_id": "ex11",
+    "number": "8",
+    "price": 84.99,
+    "chance": 0.552
+   },
+   {
+    "product_id": "smp-SM168",
+    "name": "Pikachu & Zekrom GX",
+    "set_id": "smp",
+    "number": "SM168",
+    "price": 200.0,
+    "chance": 0.55
+   },
+   {
+    "product_id": "neo2-12",
+    "name": "Tyranitar",
+    "set_id": "neo2",
+    "number": "12",
+    "price": 125.0,
+    "chance": 0.543
+   },
+   {
+    "product_id": "pl1-8",
+    "name": "Gardevoir",
+    "set_id": "pl1",
+    "number": "8",
+    "price": 4.13,
+    "chance": 0.542
+   },
+   {
+    "product_id": "g1-RC28",
+    "name": "Flareon EX",
+    "set_id": "g1",
+    "number": "RC28",
+    "price": 123.05,
+    "chance": 0.541
+   },
+   {
+    "product_id": "neo3-21",
+    "name": "Raichu",
+    "set_id": "neo3",
+    "number": "21",
+    "price": 11.0,
+    "chance": 0.539
+   },
+   {
+    "product_id": "neo3-27",
+    "name": "Suicune",
+    "set_id": "neo3",
+    "number": "27",
+    "price": 17.9,
+    "chance": 0.538
+   },
+   {
+    "product_id": "dp5-7",
+    "name": "Leafeon",
+    "set_id": "dp5",
+    "number": "7",
+    "price": 49.99,
+    "chance": 0.533
+   },
+   {
+    "product_id": "col1-33",
+    "name": "Snorlax",
+    "set_id": "col1",
+    "number": "33",
+    "price": 30.77,
+    "chance": 0.531
+   },
+   {
+    "product_id": "dpp-DP53",
+    "name": "Arceus",
+    "set_id": "dpp",
+    "number": "DP53",
+    "price": 37.77,
+    "chance": 0.531
+   },
+   {
+    "product_id": "hgss4-95",
+    "name": "Machamp",
+    "set_id": "hgss4",
+    "number": "95",
+    "price": 89.99,
+    "chance": 0.529
+   },
+   {
+    "product_id": "bw8-77",
+    "name": "Lucario",
+    "set_id": "bw8",
+    "number": "77",
+    "price": 5.0,
+    "chance": 0.526
+   },
+   {
+    "product_id": "ex4-10",
+    "name": "Team Magma's Houndoom",
+    "set_id": "ex4",
+    "number": "10",
+    "price": 85.0,
+    "chance": 0.524
+   },
+   {
+    "product_id": "mep-106",
+    "name": "Ditto",
+    "set_id": "mep",
+    "number": "106",
+    "price": 5.0,
+    "chance": 0.524
+   },
+   {
+    "product_id": "ecard1-55",
+    "name": "Mew",
+    "set_id": "ecard1",
+    "number": "55",
+    "price": 150.0,
+    "chance": 0.521
+   },
+   {
+    "product_id": "bw11-102",
+    "name": "Lugia-EX",
+    "set_id": "bw11",
+    "number": "102",
+    "price": 73.85,
+    "chance": 0.52
+   },
+   {
+    "product_id": "ex2-25",
+    "name": "Vaporeon",
+    "set_id": "ex2",
+    "number": "25",
+    "price": 14.95,
+    "chance": 0.518
+   },
+   {
+    "product_id": "pl4-17",
+    "name": "Gengar",
+    "set_id": "pl4",
+    "number": "17",
+    "price": 36.92,
+    "chance": 0.515
+   },
+   {
+    "product_id": "ex6-54",
+    "name": "Bulbasaur",
+    "set_id": "ex6",
+    "number": "54",
+    "price": 8.3,
+    "chance": 0.515
+   },
+   {
+    "product_id": "ex15-99",
+    "name": "Tyranitar ex \u03b4",
+    "set_id": "ex15",
+    "number": "99",
+    "price": 350.0,
+    "chance": 0.514
+   },
+   {
+    "product_id": "pl1-125",
+    "name": "Palkia G LV.X",
+    "set_id": "pl1",
+    "number": "125",
+    "price": 175.0,
+    "chance": 0.514
+   },
+   {
+    "product_id": "base3-10",
+    "name": "Lapras",
+    "set_id": "base3",
+    "number": "10",
+    "price": 20.0,
+    "chance": 0.513
+   },
+   {
+    "product_id": "ex14-28",
+    "name": "Venusaur",
+    "set_id": "ex14",
+    "number": "28",
+    "price": 10.0,
+    "chance": 0.512
    }
   ],
   "sets": [
    {
     "set_id": "ecard1",
     "cards": 11,
-    "avg_chance": 0.518
-   },
-   {
-    "set_id": "smp",
-    "cards": 8,
-    "avg_chance": 0.507
-   },
-   {
-    "set_id": "dp5",
-    "cards": 7,
-    "avg_chance": 0.504
+    "avg_chance": 0.496
    },
    {
     "set_id": "ex11",
-    "cards": 5,
-    "avg_chance": 0.524
+    "cards": 7,
+    "avg_chance": 0.513
    },
    {
-    "set_id": "g1",
-    "cards": 4,
-    "avg_chance": 0.618
+    "set_id": "smp",
+    "cards": 6,
+    "avg_chance": 0.508
+   },
+   {
+    "set_id": "dp5",
+    "cards": 5,
+    "avg_chance": 0.506
    },
    {
     "set_id": "dp4",
     "cards": 4,
-    "avg_chance": 0.507
+    "avg_chance": 0.551
+   },
+   {
+    "set_id": "ex2",
+    "cards": 4,
+    "avg_chance": 0.527
    },
    {
     "set_id": "pl4",
     "cards": 4,
-    "avg_chance": 0.48
+    "avg_chance": 0.484
+   },
+   {
+    "set_id": "g1",
+    "cards": 3,
+    "avg_chance": 0.588
+   },
+   {
+    "set_id": "neo4",
+    "cards": 3,
+    "avg_chance": 0.559
    },
    {
     "set_id": "bw8",
     "cards": 3,
-    "avg_chance": 0.572
+    "avg_chance": 0.547
    },
    {
     "set_id": "pl1",
     "cards": 3,
-    "avg_chance": 0.543
-   },
-   {
-    "set_id": "sm9",
-    "cards": 3,
-    "avg_chance": 0.534
-   },
-   {
-    "set_id": "dpp",
-    "cards": 3,
-    "avg_chance": 0.529
+    "avg_chance": 0.536
    },
    {
     "set_id": "base3",
     "cards": 3,
-    "avg_chance": 0.52
+    "avg_chance": 0.532
    },
    {
-    "set_id": "pop4",
+    "set_id": "hgss1",
     "cards": 3,
-    "avg_chance": 0.517
+    "avg_chance": 0.506
+   },
+   {
+    "set_id": "mep",
+    "cards": 3,
+    "avg_chance": 0.502
    },
    {
     "set_id": "pl3",
     "cards": 3,
-    "avg_chance": 0.503
+    "avg_chance": 0.499
    },
    {
-    "set_id": "hgss4",
+    "set_id": "ex3",
     "cards": 3,
-    "avg_chance": 0.491
+    "avg_chance": 0.47
    },
    {
-    "set_id": "ex15",
+    "set_id": "bw11",
     "cards": 3,
-    "avg_chance": 0.486
+    "avg_chance": 0.464
+   },
+   {
+    "set_id": "ex7",
+    "cards": 3,
+    "avg_chance": 0.463
    },
    {
     "set_id": "lc",
     "cards": 3,
-    "avg_chance": 0.456
+    "avg_chance": 0.457
    },
    {
-    "set_id": "bwp",
-    "cards": 2,
-    "avg_chance": 0.674
-   },
-   {
-    "set_id": "neo4",
-    "cards": 2,
-    "avg_chance": 0.622
-   },
-   {
-    "set_id": "bw7",
-    "cards": 2,
-    "avg_chance": 0.614
+    "set_id": "pl2",
+    "cards": 3,
+    "avg_chance": 0.444
    }
   ]
  },
  "up20": {
   "winner": "boom",
   "proof": {
-   "n": 17202,
-   "brier": 0.10114603550602361,
-   "base": 0.13294965701662598,
-   "top_n": 860,
-   "top_hit": 0.4290697674418605,
-   "top_p": 0.4733177308534426,
-   "top_ret": 0.11650624137429288,
-   "skill": 0.12278570988172544
+   "n": 17287,
+   "brier": 0.10399948386835671,
+   "base": 0.1362295366460346,
+   "top_n": 864,
+   "top_hit": 0.45023148148148145,
+   "top_p": 0.4782304704021914,
+   "top_ret": 0.12857871696125867,
+   "skill": 0.11620642071758913
   },
   "top": [
+   {
+    "product_id": "dp6-4",
+    "name": "Giratina",
+    "set_id": "dp6",
+    "number": "4",
+    "price": 30.0,
+    "chance": 0.671
+   },
    {
     "product_id": "sm5-101",
     "name": "Palkia GX",
     "set_id": "sm5",
     "number": "101",
     "price": 3.0,
+    "chance": 0.67
+   },
+   {
+    "product_id": "bw7-50",
+    "name": "Pikachu",
+    "set_id": "bw7",
+    "number": "50",
+    "price": 15.0,
     "chance": 0.651
    },
    {
@@ -544,39 +560,7 @@
     "set_id": "ex11",
     "number": "63",
     "price": 30.0,
-    "chance": 0.623
-   },
-   {
-    "product_id": "hgss1-4",
-    "name": "Gyarados",
-    "set_id": "hgss1",
-    "number": "4",
-    "price": 109.32,
-    "chance": 0.622
-   },
-   {
-    "product_id": "bw7-50",
-    "name": "Pikachu",
-    "set_id": "bw7",
-    "number": "50",
-    "price": 15.0,
-    "chance": 0.591
-   },
-   {
-    "product_id": "g1-17",
-    "name": "Blastoise EX",
-    "set_id": "g1",
-    "number": "17",
-    "price": 8.98,
-    "chance": 0.588
-   },
-   {
-    "product_id": "sm9-159",
-    "name": "Celebi & Venusaur GX",
-    "set_id": "sm9",
-    "number": "159",
-    "price": 75.0,
-    "chance": 0.586
+    "chance": 0.645
    },
    {
     "product_id": "g1-RC9",
@@ -584,6 +568,30 @@
     "set_id": "g1",
     "number": "RC9",
     "price": 4.5,
+    "chance": 0.631
+   },
+   {
+    "product_id": "dp4-3",
+    "name": "Darkrai",
+    "set_id": "dp4",
+    "number": "3",
+    "price": 124.95,
+    "chance": 0.622
+   },
+   {
+    "product_id": "ex4-10",
+    "name": "Team Magma's Houndoom",
+    "set_id": "ex4",
+    "number": "10",
+    "price": 85.0,
+    "chance": 0.592
+   },
+   {
+    "product_id": "mep-105",
+    "name": "Mew",
+    "set_id": "mep",
+    "number": "105",
+    "price": 3.5,
     "chance": 0.584
    },
    {
@@ -592,7 +600,7 @@
     "set_id": "dp5",
     "number": "10",
     "price": 30.0,
-    "chance": 0.561
+    "chance": 0.583
    },
    {
     "product_id": "hgss2-90",
@@ -600,119 +608,23 @@
     "set_id": "hgss2",
     "number": "90",
     "price": 45.0,
-    "chance": 0.56
+    "chance": 0.577
    },
    {
-    "product_id": "bw1-26",
-    "name": "Reshiram",
-    "set_id": "bw1",
-    "number": "26",
+    "product_id": "sm9-159",
+    "name": "Celebi & Venusaur GX",
+    "set_id": "sm9",
+    "number": "159",
+    "price": 75.0,
+    "chance": 0.577
+   },
+   {
+    "product_id": "mep-106",
+    "name": "Ditto",
+    "set_id": "mep",
+    "number": "106",
     "price": 5.0,
-    "chance": 0.557
-   },
-   {
-    "product_id": "bwp-BW45",
-    "name": "Mewtwo-EX",
-    "set_id": "bwp",
-    "number": "BW45",
-    "price": 15.0,
-    "chance": 0.551
-   },
-   {
-    "product_id": "pop2-16",
-    "name": "Pikachu",
-    "set_id": "pop2",
-    "number": "16",
-    "price": 40.0,
-    "chance": 0.55
-   },
-   {
-    "product_id": "me01-133",
-    "name": "Bulbasaur",
-    "set_id": "me01",
-    "number": "133",
-    "price": 15.0,
-    "chance": 0.531
-   },
-   {
-    "product_id": "dp5-5",
-    "name": "Glaceon",
-    "set_id": "dp5",
-    "number": "5",
-    "price": 80.0,
-    "chance": 0.531
-   },
-   {
-    "product_id": "pl1-8",
-    "name": "Gardevoir",
-    "set_id": "pl1",
-    "number": "8",
-    "price": 4.13,
-    "chance": 0.531
-   },
-   {
-    "product_id": "ex4-10",
-    "name": "Team Magma's Houndoom",
-    "set_id": "ex4",
-    "number": "10",
-    "price": 85.0,
-    "chance": 0.518
-   },
-   {
-    "product_id": "smp-SM57",
-    "name": "Ho-Oh GX",
-    "set_id": "smp",
-    "number": "SM57",
-    "price": 10.8,
-    "chance": 0.514
-   },
-   {
-    "product_id": "ex2-99",
-    "name": "Typhlosion ex",
-    "set_id": "ex2",
-    "number": "99",
-    "price": 200.0,
-    "chance": 0.51
-   },
-   {
-    "product_id": "ecard3-100",
-    "name": "Snorlax",
-    "set_id": "ecard3",
-    "number": "100",
-    "price": 59.99,
-    "chance": 0.506
-   },
-   {
-    "product_id": "ex7-107",
-    "name": "Mudkip \u2606",
-    "set_id": "ex7",
-    "number": "107",
-    "price": 10000.0,
-    "chance": 0.505
-   },
-   {
-    "product_id": "pop4-2",
-    "name": "Deoxys \u03b4",
-    "set_id": "pop4",
-    "number": "2",
-    "price": 400.0,
-    "chance": 0.505
-   },
-   {
-    "product_id": "neo4-111",
-    "name": "Shining Raichu",
-    "set_id": "neo4",
-    "number": "111",
-    "price": 549.0,
-    "chance": 0.505
-   },
-   {
-    "product_id": "smp-SM201",
-    "name": "Reshiram & Charizard GX",
-    "set_id": "smp",
-    "number": "SM201",
-    "price": 110.0,
-    "chance": 0.503
+    "chance": 0.568
    },
    {
     "product_id": "bw5-61",
@@ -720,15 +632,23 @@
     "set_id": "bw5",
     "number": "61",
     "price": 10.0,
-    "chance": 0.499
+    "chance": 0.555
    },
    {
-    "product_id": "hgss2-63",
-    "name": "Squirtle",
-    "set_id": "hgss2",
-    "number": "63",
-    "price": 5.0,
-    "chance": 0.497
+    "product_id": "ecard3-100",
+    "name": "Snorlax",
+    "set_id": "ecard3",
+    "number": "100",
+    "price": 59.99,
+    "chance": 0.554
+   },
+   {
+    "product_id": "hgss1-4",
+    "name": "Gyarados",
+    "set_id": "hgss1",
+    "number": "4",
+    "price": 109.32,
+    "chance": 0.552
    },
    {
     "product_id": "dp4-18",
@@ -736,39 +656,31 @@
     "set_id": "dp4",
     "number": "18",
     "price": 3.0,
-    "chance": 0.495
+    "chance": 0.551
    },
    {
-    "product_id": "ex2-98",
-    "name": "Raichu ex",
-    "set_id": "ex2",
-    "number": "98",
-    "price": 299.95,
-    "chance": 0.49
+    "product_id": "base3-4",
+    "name": "Dragonite",
+    "set_id": "base3",
+    "number": "4",
+    "price": 110.0,
+    "chance": 0.544
    },
    {
-    "product_id": "ecard3-H30",
-    "name": "Umbreon",
-    "set_id": "ecard3",
-    "number": "H30",
-    "price": 1599.0,
-    "chance": 0.489
+    "product_id": "neo4-111",
+    "name": "Shining Raichu",
+    "set_id": "neo4",
+    "number": "111",
+    "price": 549.0,
+    "chance": 0.543
    },
    {
-    "product_id": "ex3-93",
-    "name": "Latias ex",
-    "set_id": "ex3",
-    "number": "93",
-    "price": 440.0,
-    "chance": 0.485
-   },
-   {
-    "product_id": "col1-20",
-    "name": "Rayquaza",
-    "set_id": "col1",
-    "number": "20",
-    "price": 825.0,
-    "chance": 0.477
+    "product_id": "pl1-8",
+    "name": "Gardevoir",
+    "set_id": "pl1",
+    "number": "8",
+    "price": 4.13,
+    "chance": 0.542
    },
    {
     "product_id": "neo2-23",
@@ -776,79 +688,23 @@
     "set_id": "neo2",
     "number": "23",
     "price": 7.5,
-    "chance": 0.476
+    "chance": 0.525
    },
    {
-    "product_id": "dp4-3",
-    "name": "Darkrai",
-    "set_id": "dp4",
-    "number": "3",
-    "price": 124.95,
-    "chance": 0.474
+    "product_id": "ecard3-H30",
+    "name": "Umbreon",
+    "set_id": "ecard3",
+    "number": "H30",
+    "price": 1599.0,
+    "chance": 0.519
    },
    {
-    "product_id": "ecard1-30",
-    "name": "Venusaur",
-    "set_id": "ecard1",
-    "number": "30",
-    "price": 200.0,
-    "chance": 0.474
-   },
-   {
-    "product_id": "bwp-BW23",
-    "name": "Reshiram",
-    "set_id": "bwp",
-    "number": "BW23",
-    "price": 18.0,
-    "chance": 0.471
-   },
-   {
-    "product_id": "ecard1-29",
-    "name": "Tyranitar",
-    "set_id": "ecard1",
-    "number": "29",
-    "price": 550.0,
-    "chance": 0.467
-   },
-   {
-    "product_id": "ex11-39",
-    "name": "Ditto",
-    "set_id": "ex11",
-    "number": "39",
-    "price": 46.7,
-    "chance": 0.458
-   },
-   {
-    "product_id": "base3-18",
-    "name": "Ditto",
-    "set_id": "base3",
-    "number": "18",
-    "price": 12.0,
-    "chance": 0.457
-   },
-   {
-    "product_id": "g1-RC28",
-    "name": "Flareon EX",
-    "set_id": "g1",
-    "number": "RC28",
-    "price": 123.08,
-    "chance": 0.457
-   },
-   {
-    "product_id": "dp5-7",
-    "name": "Leafeon",
-    "set_id": "dp5",
-    "number": "7",
-    "price": 49.99,
-    "chance": 0.455
-   },
-   {
-    "product_id": "bw11-102",
-    "name": "Lugia-EX",
-    "set_id": "bw11",
-    "number": "102",
-    "price": 73.85,
-    "chance": 0.453
+    "product_id": "col1-33",
+    "name": "Snorlax",
+    "set_id": "col1",
+    "number": "33",
+    "price": 30.77,
+    "chance": 0.515
    },
    {
     "product_id": "bw8-77",
@@ -856,15 +712,55 @@
     "set_id": "bw8",
     "number": "77",
     "price": 5.0,
-    "chance": 0.452
+    "chance": 0.515
+   },
+   {
+    "product_id": "bw7-109",
+    "name": "Snorlax",
+    "set_id": "bw7",
+    "number": "109",
+    "price": 7.0,
+    "chance": 0.508
    },
    {
     "product_id": "ex6-54",
     "name": "Bulbasaur",
     "set_id": "ex6",
     "number": "54",
-    "price": 8.74,
-    "chance": 0.452
+    "price": 8.3,
+    "chance": 0.508
+   },
+   {
+    "product_id": "ex2-99",
+    "name": "Typhlosion ex",
+    "set_id": "ex2",
+    "number": "99",
+    "price": 200.0,
+    "chance": 0.504
+   },
+   {
+    "product_id": "ex7-107",
+    "name": "Mudkip \u2606",
+    "set_id": "ex7",
+    "number": "107",
+    "price": 10000.0,
+    "chance": 0.497
+   },
+   {
+    "product_id": "bw11-102",
+    "name": "Lugia-EX",
+    "set_id": "bw11",
+    "number": "102",
+    "price": 73.85,
+    "chance": 0.492
+   },
+   {
+    "product_id": "neo1-18",
+    "name": "Typhlosion",
+    "set_id": "neo1",
+    "number": "18",
+    "price": 86.95,
+    "chance": 0.49
    },
    {
     "product_id": "hgss4-95",
@@ -872,15 +768,71 @@
     "set_id": "hgss4",
     "number": "95",
     "price": 89.99,
-    "chance": 0.451
+    "chance": 0.49
+   },
+   {
+    "product_id": "base5-3",
+    "name": "Dark Blastoise",
+    "set_id": "base5",
+    "number": "3",
+    "price": 125.0,
+    "chance": 0.49
+   },
+   {
+    "product_id": "ecard1-30",
+    "name": "Venusaur",
+    "set_id": "ecard1",
+    "number": "30",
+    "price": 200.0,
+    "chance": 0.487
+   },
+   {
+    "product_id": "bw8-78",
+    "name": "Lucario",
+    "set_id": "bw8",
+    "number": "78",
+    "price": 10.0,
+    "chance": 0.486
+   },
+   {
+    "product_id": "dp5-7",
+    "name": "Leafeon",
+    "set_id": "dp5",
+    "number": "7",
+    "price": 49.99,
+    "chance": 0.482
    },
    {
     "product_id": "pl4-17",
     "name": "Gengar",
     "set_id": "pl4",
     "number": "17",
-    "price": 36.93,
-    "chance": 0.449
+    "price": 36.92,
+    "chance": 0.476
+   },
+   {
+    "product_id": "ex11-39",
+    "name": "Ditto",
+    "set_id": "ex11",
+    "number": "39",
+    "price": 46.7,
+    "chance": 0.474
+   },
+   {
+    "product_id": "ecard2-14",
+    "name": "Houndoom",
+    "set_id": "ecard2",
+    "number": "14",
+    "price": 48.95,
+    "chance": 0.466
+   },
+   {
+    "product_id": "ex3-93",
+    "name": "Latias ex",
+    "set_id": "ex3",
+    "number": "93",
+    "price": 440.0,
+    "chance": 0.465
    },
    {
     "product_id": "pl1-6",
@@ -888,31 +840,55 @@
     "set_id": "pl1",
     "number": "6",
     "price": 19.9,
-    "chance": 0.447
+    "chance": 0.46
    },
    {
-    "product_id": "sm9-170",
-    "name": "Latias & Latios GX",
-    "set_id": "sm9",
-    "number": "170",
-    "price": 3540.0,
-    "chance": 0.446
+    "product_id": "ex2-98",
+    "name": "Raichu ex",
+    "set_id": "ex2",
+    "number": "98",
+    "price": 299.95,
+    "chance": 0.459
    },
    {
-    "product_id": "ex7-15",
-    "name": "Dark Dragonite",
-    "set_id": "ex7",
-    "number": "15",
-    "price": 42.5,
-    "chance": 0.444
+    "product_id": "smp-SM100",
+    "name": "Lucario GX",
+    "set_id": "smp",
+    "number": "SM100",
+    "price": 10.77,
+    "chance": 0.452
    },
    {
-    "product_id": "ex11-8",
-    "name": "Latias \u03b4",
-    "set_id": "ex11",
-    "number": "8",
-    "price": 84.99,
-    "chance": 0.44
+    "product_id": "smp-SM57",
+    "name": "Ho-Oh GX",
+    "set_id": "smp",
+    "number": "SM57",
+    "price": 10.8,
+    "chance": 0.451
+   },
+   {
+    "product_id": "ex5-93",
+    "name": "Groudon ex",
+    "set_id": "ex5",
+    "number": "93",
+    "price": 450.0,
+    "chance": 0.451
+   },
+   {
+    "product_id": "dp5-5",
+    "name": "Glaceon",
+    "set_id": "dp5",
+    "number": "5",
+    "price": 80.0,
+    "chance": 0.449
+   },
+   {
+    "product_id": "hgss3-41",
+    "name": "Vaporeon",
+    "set_id": "hgss3",
+    "number": "41",
+    "price": 3.66,
+    "chance": 0.445
    },
    {
     "product_id": "neo2-12",
@@ -920,117 +896,141 @@
     "set_id": "neo2",
     "number": "12",
     "price": 125.0,
-    "chance": 0.439
+    "chance": 0.441
    },
    {
-    "product_id": "dpp-DP53",
-    "name": "Arceus",
-    "set_id": "dpp",
-    "number": "DP53",
-    "price": 37.77,
-    "chance": 0.439
+    "product_id": "ex11-5",
+    "name": "Flareon \u03b4",
+    "set_id": "ex11",
+    "number": "5",
+    "price": 120.0,
+    "chance": 0.435
+   },
+   {
+    "product_id": "bw1-26",
+    "name": "Reshiram",
+    "set_id": "bw1",
+    "number": "26",
+    "price": 5.0,
+    "chance": 0.434
+   },
+   {
+    "product_id": "ex7-5",
+    "name": "Dark Houndoom",
+    "set_id": "ex7",
+    "number": "5",
+    "price": 93.95,
+    "chance": 0.434
+   },
+   {
+    "product_id": "ex7-15",
+    "name": "Dark Dragonite",
+    "set_id": "ex7",
+    "number": "15",
+    "price": 42.5,
+    "chance": 0.432
    }
   ],
   "sets": [
    {
     "set_id": "ex11",
-    "cards": 8,
-    "avg_chance": 0.429
+    "cards": 7,
+    "avg_chance": 0.453
    },
    {
     "set_id": "dp5",
-    "cards": 5,
-    "avg_chance": 0.466
-   },
-   {
-    "set_id": "smp",
-    "cards": 5,
-    "avg_chance": 0.443
+    "cards": 6,
+    "avg_chance": 0.448
    },
    {
     "set_id": "dp4",
     "cards": 5,
-    "avg_chance": 0.43
+    "avg_chance": 0.473
    },
    {
     "set_id": "ecard1",
     "cards": 5,
-    "avg_chance": 0.399
-   },
-   {
-    "set_id": "pl4",
-    "cards": 5,
-    "avg_chance": 0.384
-   },
-   {
-    "set_id": "dp3",
-    "cards": 5,
-    "avg_chance": 0.383
+    "avg_chance": 0.4
    },
    {
     "set_id": "g1",
     "cards": 4,
-    "avg_chance": 0.506
+    "avg_chance": 0.46
    },
    {
     "set_id": "ex7",
     "cards": 4,
-    "avg_chance": 0.434
+    "avg_chance": 0.443
    },
    {
-    "set_id": "ex2",
+    "set_id": "smp",
     "cards": 4,
-    "avg_chance": 0.433
+    "avg_chance": 0.417
    },
    {
-    "set_id": "pl3",
+    "set_id": "pl4",
     "cards": 4,
-    "avg_chance": 0.396
-   },
-   {
-    "set_id": "dpp",
-    "cards": 4,
-    "avg_chance": 0.395
-   },
-   {
-    "set_id": "bwp",
-    "cards": 3,
-    "avg_chance": 0.458
+    "avg_chance": 0.399
    },
    {
     "set_id": "pl1",
     "cards": 3,
-    "avg_chance": 0.45
+    "avg_chance": 0.464
    },
    {
     "set_id": "hgss1",
     "cards": 3,
-    "avg_chance": 0.448
+    "avg_chance": 0.452
    },
    {
-    "set_id": "pop4",
+    "set_id": "ex2",
     "cards": 3,
-    "avg_chance": 0.431
+    "avg_chance": 0.449
    },
    {
-    "set_id": "neo4",
+    "set_id": "bw11",
     "cards": 3,
-    "avg_chance": 0.407
+    "avg_chance": 0.425
+   },
+   {
+    "set_id": "ex6",
+    "cards": 3,
+    "avg_chance": 0.421
    },
    {
     "set_id": "ex3",
     "cards": 3,
-    "avg_chance": 0.406
+    "avg_chance": 0.401
+   },
+   {
+    "set_id": "ecard2",
+    "cards": 3,
+    "avg_chance": 0.399
    },
    {
     "set_id": "hgss3",
     "cards": 3,
-    "avg_chance": 0.384
+    "avg_chance": 0.396
    },
    {
-    "set_id": "ex14",
+    "set_id": "pl3",
     "cards": 3,
-    "avg_chance": 0.383
+    "avg_chance": 0.394
+   },
+   {
+    "set_id": "lc",
+    "cards": 3,
+    "avg_chance": 0.376
+   },
+   {
+    "set_id": "dp3",
+    "cards": 3,
+    "avg_chance": 0.371
+   },
+   {
+    "set_id": "bw7",
+    "cards": 2,
+    "avg_chance": 0.58
    }
   ]
  }
