@@ -1,6 +1,6 @@
-# Testlab op echte verkopen (2026-12-27)
+# Testlab op echte verkopen (2026-12-28)
 
-Cardmarket-verkoopgemiddelden van 20577 kaarten, van 2026-09-21 t/m 2026-12-26. Testmomenten met een uitkomst na 30 dagen: 149321 (6220 kaarten, 67 data, 2026-09-21 t/m 2026-11-26). Vandaag te beoordelen: 60 kaarten.
+Cardmarket-verkoopgemiddelden van 20577 kaarten, van 2026-09-21 t/m 2026-12-27. Testmomenten met een uitkomst na 30 dagen: 149322 (6220 kaarten, 68 data, 2026-09-21 t/m 2026-11-27). Vandaag te beoordelen: 60 kaarten.
 
 Uitkomst: steeg het verkoopgemiddelde van 30 dagen (echte verkopen, niet te sturen met een vraagprijs). Handel = kopen tegen de goedkoopste aanbieding plus verzending, na 30 dagen verkopen tegen het verkoopgemiddelde min commissie en verpakking.
 
@@ -13,8 +13,8 @@ Uitkomst: steeg het verkoopgemiddelde van 30 dagen (echte verkopen, niet te stur
 | basis | +0.0% | 23% | 23% (3745) | -0.9% | +55.0% | 74% |
 | verkopen | +4.4% | 41% | 47% (3745) | +8.3% | +353.9% | 97% |
 | aanbod | +3.6% | 32% | 31% (3745) | +4.1% | +59.8% | 77% |
-| logistisch | +11.5% | 58% | 51% (3745) | +10.9% | +322.5% | 93% |
-| boom | +17.9% | 65% | 70% (3745) | +21.2% | +300.2% | 96% |
+| logistisch | +11.5% | 58% | 51% (3745) | +10.9% | +322.0% | 93% |
+| boom | +17.9% | 66% | 71% (3745) | +21.2% | +299.7% | 96% |
 
 Ter vergelijking, alle testkaarten: handel mediaan +46.3%, met winst 73%.
 
@@ -36,31 +36,32 @@ Toplijst van vandaag (eerste 15):
 
 | kaart | verkoopgemiddelde 30d | goedkoopste | kans |
 |---|---|---|---|
-| Mega Venusaur ex (Mega Evolution 155) | EUR 9.63 | EUR 4.70 | 32% |
-| Skarmory (Neo Genesis 13) | EUR 16.98 | EUR 3.49 | 32% |
-| Bulbasaur (151 166) | EUR 60.55 | EUR 35.00 | 32% |
-| Gardevoir ex (Paldean Fates 233) | EUR 130.88 | EUR 69.00 | 32% |
+| Mega Venusaur ex (Mega Evolution 155) | EUR 9.68 | EUR 4.70 | 32% |
+| Skarmory (Neo Genesis 13) | EUR 19.74 | EUR 3.49 | 32% |
+| Bulbasaur (151 166) | EUR 60.48 | EUR 35.00 | 32% |
+| Gardevoir ex (Paldean Fates 233) | EUR 130.04 | EUR 69.00 | 32% |
+| N's Plan (Black Bolt 170) | EUR 41.80 | EUR 25.00 | 32% |
 | Single Strike Urshifu VMAX (Battle Styles 167) | EUR 11.51 | EUR 4.99 | 32% |
-| Umbreon VMAX (Evolving Skies 95) | EUR 21.34 | EUR 10.00 | 32% |
-| Greninja ☆ (SWSH Black Star Promos SWSH144) | EUR 23.52 | EUR 13.49 | 32% |
-| Flareon V (SWSH Black Star Promos SWSH179) | EUR 106.38 | EUR 47.00 | 32% |
+| Umbreon VMAX (Evolving Skies 95) | EUR 21.60 | EUR 10.00 | 32% |
+| Greninja ☆ (SWSH Black Star Promos SWSH144) | EUR 23.58 | EUR 12.00 | 32% |
+| Flareon V (SWSH Black Star Promos SWSH179) | EUR 107.52 | EUR 47.00 | 32% |
+| Lugia V (SWSH Black Star Promos SWSH301) | EUR 7.65 | EUR 0.50 | 32% |
 | Mewtwo (Evolutions 51) | EUR 3.02 | EUR 0.20 | 32% |
 | Alcremie (Shining Fates Shiny Vault SV058) | EUR 3.96 | EUR 2.60 | 24% |
-| Umbreon ☆ (Celebrations Classic Collection CC015) | EUR 131.52 | EUR 64.97 | 18% |
+| _____'s Pikachu (Celebrations Classic Collection CC008) | EUR 41.78 | EUR 14.00 | 18% |
+| Umbreon ☆ (Celebrations Classic Collection CC015) | EUR 130.98 | EUR 64.97 | 18% |
 | Blissey (Mysterious Treasures 5) | EUR 10.73 | EUR 0.49 | 18% |
-| Solrock (Sandstorm 13) | EUR 17.09 | EUR 1.50 | 18% |
-| Raichu (Team Magma vs Team Aqua 13) | EUR 17.09 | EUR 1.50 | 18% |
-| Mega Froslass ex (Ascended Heroes 265) | EUR 6.51 | EUR 3.69 | 18% |
 
 Sets met de meeste kansrijke kaarten:
 
 | set | kaarten | gemiddelde kans |
 |---|---|---|
-| SWSH Black Star Promos | 2 | 32% |
+| SWSH Black Star Promos | 3 | 32% |
 | Mega Evolution | 1 | 32% |
 | Neo Genesis | 1 | 32% |
 | 151 | 1 | 32% |
 | Paldean Fates | 1 | 32% |
+| Black Bolt | 1 | 32% |
 | Battle Styles | 1 | 32% |
 | Evolving Skies | 1 | 32% |
 | Evolutions | 1 | 32% |
@@ -75,7 +76,7 @@ Sets met de meeste kansrijke kaarten:
 | verkopen | +2.5% | 26% | 30% (3745) | +8.3% | +353.9% | 97% |
 | aanbod | +1.7% | 19% | 18% (3745) | +4.1% | +59.8% | 77% |
 | logistisch | +8.8% | 39% | 38% (3745) | +11.1% | +352.5% | 95% |
-| boom | +16.2% | 50% | 55% (3745) | +23.1% | +319.5% | 97% |
+| boom | +16.0% | 50% | 54% (3745) | +22.9% | +319.3% | 97% |
 
 Ter vergelijking, alle testkaarten: handel mediaan +46.3%, met winst 73%.
 
