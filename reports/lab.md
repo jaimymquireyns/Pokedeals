@@ -1,6 +1,6 @@
-# Testlab kansen (2026-12-31)
+# Testlab kansen (2027-01-01)
 
-36709 testmomenten van 5334 kaarten, op 101 data (2026-08-13 t/m 2026-11-26). Vandaag te beoordelen: 1354 kaarten.
+38986 testmomenten van 5513 kaarten, op 101 data (2026-08-14 t/m 2026-11-27). Vandaag te beoordelen: 5473 kaarten.
 
 Toplijst = de 5% kaarten met de hoogste kans. 'Stegen echt' is hoeveel daarvan na 30 dagen echt minstens zoveel hoger stonden. Vaardigheid boven 0 = de methode weet iets dat 'voor elke kaart hetzelfde percentage' niet weet.
 
@@ -10,68 +10,68 @@ Toplijst = de 5% kaarten met de hoogste kans. 'Stegen echt' is hoeveel daarvan n
 
 | methode | vaardigheid | toplijst: kans gezegd | toplijst: stegen echt | toplijst: mediaan rendement |
 |---|---|---|---|---|
-| basis | +0.0% | 21% | 25% (919) | +0.0% |
-| tabel | +3.2% | 39% | 45% (919) | +3.9% |
-| afstand | +3.5% | 39% | 45% (919) | +3.7% |
-| logistisch | +7.6% | 52% | 49% (919) | +8.5% |
-| boom | +11.9% | 57% | 53% (919) | +12.5% |
+| basis | +0.0% | 20% | 23% (975) | +0.0% |
+| tabel | +2.9% | 41% | 42% (975) | +1.2% |
+| afstand | +3.0% | 42% | 40% (975) | +0.1% |
+| logistisch | +6.9% | 52% | 43% (975) | +0.0% |
+| boom | +11.7% | 57% | 54% (975) | +14.1% |
 
 **Toets op tijd** (basis: 20% van alle kaarten steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans gezegd | toplijst: stegen echt | toplijst: mediaan rendement |
 |---|---|---|---|---|
-| basis | +0.0% | 21% | 24% (776) | +0.0% |
-| tabel | +3.6% | 39% | 43% (776) | +0.2% |
-| afstand | +3.6% | 44% | 41% (776) | +0.0% |
-| logistisch | +5.7% | 56% | 42% (776) | +0.0% |
-| boom | +8.5% | 63% | 50% (776) | +9.7% |
+| basis | +0.0% | 22% | 24% (909) | +0.0% |
+| tabel | +3.7% | 40% | 43% (909) | +0.2% |
+| afstand | +3.6% | 45% | 40% (909) | +0.0% |
+| logistisch | +5.3% | 57% | 41% (909) | +0.0% |
+| boom | +8.0% | 63% | 49% (909) | +9.3% |
 
-**Winnaar: boom.** In de toets stegen 53% van de toplijst minstens 10% (basis 21%).
+**Winnaar: boom.** In de toets stegen 54% van de toplijst minstens 10% (basis 21%).
 
 Controle: wat voor kaarten staan in de toplijst van de toets? (vloeibaar = minstens 40 prijspunten in 60 dagen en geen sprongen)
 
 | groep | aantal | stegen echt | mediaanprijs | prijspunten | met sprongen | prijs t.o.v. normaal | t.o.v. 60d-minimum | set ouder dan 10 jaar |
 |---|---|---|---|---|---|---|---|---|
-| alle testkaarten | 18382 | 21% | EUR 17.99 | 40 | 39% | x1.00 | x1.18 | 45% |
-| alle vloeibare | 6135 | 19% | EUR 17.50 | 48 | 0% | x1.00 | x1.09 | 31% |
-| toplijst | 919 | 53% | EUR 10.00 | 43 | 54% | x0.77 | x1.00 | 55% |
-| toplijst, vloeibaar | 283 | 54% | EUR 10.64 | 47 | 0% | x0.82 | x1.00 | 43% |
-| toplijst, dun | 636 | 53% | EUR 10.00 | 37 | 77% | x0.75 | x1.00 | 60% |
+| alle testkaarten | 19500 | 21% | EUR 17.00 | 40 | 37% | x1.00 | x1.17 | 46% |
+| alle vloeibare | 6638 | 20% | EUR 16.99 | 48 | 0% | x1.00 | x1.09 | 33% |
+| toplijst | 975 | 54% | EUR 13.00 | 40 | 61% | x0.77 | x1.00 | 63% |
+| toplijst, vloeibaar | 218 | 59% | EUR 12.00 | 48 | 0% | x0.81 | x1.00 | 41% |
+| toplijst, dun | 757 | 53% | EUR 14.00 | 36 | 78% | x0.76 | x1.00 | 69% |
 
 Toplijst van vandaag (eerste 15):
 
 | kaart | prijs | kans |
 |---|---|---|
-| Mewtwo GX (sm3.5 39) | EUR 6.92 | 81% |
-| Blastoise & Piplup GX (sm12 38) | EUR 40.00 | 77% |
-| Raikou (smp SM150) | EUR 19.99 | 76% |
-| Ditto (mep 106) | EUR 5.00 | 68% |
-| Raichu ex (ex2 98) | EUR 249.95 | 68% |
-| Raichu (pl4 27) | EUR 9.95 | 68% |
-| Bulbasaur (ex14 45) | EUR 3.50 | 68% |
-| Raichu (g1 RC9) | EUR 4.50 | 66% |
-| Gyarados (hgss1 123) | EUR 300.00 | 66% |
-| Jolteon EX (g1 28) | EUR 20.00 | 66% |
-| Ditto (ex11 63) | EUR 30.00 | 66% |
-| Ho-oh (neo3 7) | EUR 215.00 | 65% |
-| Dark Blastoise (base5 20) | EUR 24.99 | 65% |
-| Giratina (dp6 4) | EUR 30.00 | 65% |
-| Dark Blastoise (base5 3) | EUR 125.00 | 65% |
+| Pikachu VMAX (swshp SWSH286) | EUR 3.00 | 77% |
+| Mewtwo GX (sm3.5 39) | EUR 6.92 | 76% |
+| Blastoise & Piplup GX (sm12 38) | EUR 40.00 | 76% |
+| Raichu ex (ex2 98) | EUR 249.95 | 74% |
+| Raikou (smp SM150) | EUR 19.99 | 74% |
+| Raichu (pl4 27) | EUR 9.95 | 73% |
+| Gengar (ecard3 10) | EUR 378.00 | 72% |
+| Giratina (dp6 4) | EUR 30.00 | 70% |
+| Ho-oh (neo3 7) | EUR 215.00 | 69% |
+| Raichu (base1 14) | EUR 53.55 | 69% |
+| Pikachu (pop9 15) | EUR 18.00 | 69% |
+| Dark Blastoise (base5 20) | EUR 24.99 | 69% |
+| Ditto (ex11 63) | EUR 30.00 | 68% |
+| Palkia (dpp DP18) | EUR 60.00 | 68% |
+| Latias δ (ex11 8) | EUR 74.98 | 67% |
 
 Sets met de meeste kansrijke kaarten (bij de 10% hoogste kansen van vandaag):
 
 | set | kaarten | gemiddelde kans |
 |---|---|---|
-| ex11 | 7 | 50% |
-| ecard1 | 6 | 46% |
-| ex14 | 5 | 60% |
-| smp | 5 | 56% |
-| ex2 | 5 | 55% |
-| dp5 | 5 | 47% |
-| pl4 | 4 | 54% |
-| ex7 | 4 | 48% |
-| g1 | 3 | 62% |
-| mep | 3 | 58% |
+| xyp | 16 | 42% |
+| ecard1 | 14 | 45% |
+| ecard2 | 13 | 44% |
+| hgss1 | 13 | 44% |
+| gym2 | 12 | 43% |
+| ex2 | 11 | 50% |
+| smp | 11 | 45% |
+| ex7 | 11 | 41% |
+| ex11 | 10 | 50% |
+| ex14 | 10 | 49% |
 
 ## Kans op +20% in 30 dagen
 
@@ -79,66 +79,66 @@ Sets met de meeste kansrijke kaarten (bij de 10% hoogste kansen van vandaag):
 
 | methode | vaardigheid | toplijst: kans gezegd | toplijst: stegen echt | toplijst: mediaan rendement |
 |---|---|---|---|---|
-| basis | +0.0% | 13% | 15% (919) | +0.0% |
-| tabel | +3.2% | 32% | 36% (919) | +3.9% |
-| afstand | +4.2% | 32% | 38% (919) | +5.0% |
-| logistisch | +8.8% | 44% | 43% (919) | +8.2% |
-| boom | +13.6% | 49% | 46% (919) | +14.3% |
+| basis | +0.0% | 13% | 13% (975) | +0.0% |
+| tabel | +3.0% | 33% | 35% (975) | +1.2% |
+| afstand | +3.6% | 34% | 36% (975) | +0.3% |
+| logistisch | +7.3% | 45% | 36% (975) | +0.0% |
+| boom | +12.7% | 48% | 45% (975) | +11.7% |
 
-**Toets op tijd** (basis: 13% van alle kaarten steeg zoveel)
+**Toets op tijd** (basis: 12% van alle kaarten steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans gezegd | toplijst: stegen echt | toplijst: mediaan rendement |
 |---|---|---|---|---|
-| basis | +0.0% | 14% | 16% (776) | +0.0% |
-| tabel | +3.8% | 31% | 35% (776) | +0.2% |
-| afstand | +4.6% | 36% | 35% (776) | +0.0% |
-| logistisch | +5.7% | 50% | 36% (776) | +0.0% |
-| boom | +9.3% | 54% | 44% (776) | +9.4% |
+| basis | +0.0% | 14% | 15% (909) | +0.0% |
+| tabel | +3.8% | 32% | 36% (909) | +0.2% |
+| afstand | +4.4% | 38% | 34% (909) | +0.0% |
+| logistisch | +4.8% | 51% | 35% (909) | +0.0% |
+| boom | +7.9% | 53% | 43% (909) | +9.4% |
 
-**Winnaar: boom.** In de toets stegen 46% van de toplijst minstens 20% (basis 14%).
+**Winnaar: boom.** In de toets stegen 45% van de toplijst minstens 20% (basis 14%).
 
 Controle: wat voor kaarten staan in de toplijst van de toets? (vloeibaar = minstens 40 prijspunten in 60 dagen en geen sprongen)
 
 | groep | aantal | stegen echt | mediaanprijs | prijspunten | met sprongen | prijs t.o.v. normaal | t.o.v. 60d-minimum | set ouder dan 10 jaar |
 |---|---|---|---|---|---|---|---|---|
-| alle testkaarten | 18382 | 14% | EUR 17.99 | 40 | 39% | x1.00 | x1.18 | 45% |
-| alle vloeibare | 6135 | 11% | EUR 17.50 | 48 | 0% | x1.00 | x1.09 | 31% |
-| toplijst | 919 | 46% | EUR 11.95 | 43 | 69% | x0.74 | x1.00 | 61% |
-| toplijst, vloeibaar | 201 | 46% | EUR 9.95 | 47 | 0% | x0.75 | x1.00 | 42% |
-| toplijst, dun | 718 | 46% | EUR 12.00 | 39 | 89% | x0.72 | x1.00 | 67% |
+| alle testkaarten | 19500 | 14% | EUR 17.00 | 40 | 37% | x1.00 | x1.17 | 46% |
+| alle vloeibare | 6638 | 12% | EUR 16.99 | 48 | 0% | x1.00 | x1.09 | 33% |
+| toplijst | 975 | 45% | EUR 12.50 | 38 | 76% | x0.75 | x1.00 | 69% |
+| toplijst, vloeibaar | 125 | 55% | EUR 10.00 | 48 | 0% | x0.75 | x1.00 | 41% |
+| toplijst, dun | 850 | 44% | EUR 14.00 | 37 | 87% | x0.75 | x1.00 | 73% |
 
 Toplijst van vandaag (eerste 15):
 
 | kaart | prijs | kans |
 |---|---|---|
-| Ditto (mep 106) | EUR 5.00 | 74% |
 | Mewtwo GX (sm3.5 39) | EUR 6.92 | 73% |
-| Blastoise & Piplup GX (sm12 38) | EUR 40.00 | 70% |
+| Pikachu VMAX (swshp SWSH286) | EUR 3.00 | 72% |
 | Raikou (smp SM150) | EUR 19.99 | 69% |
-| Gyarados (hgss1 123) | EUR 300.00 | 66% |
-| Giratina (dp6 4) | EUR 30.00 | 63% |
-| Ditto (ex11 63) | EUR 30.00 | 62% |
-| Raichu (pl4 27) | EUR 9.95 | 62% |
-| Raichu (g1 RC9) | EUR 4.50 | 61% |
-| Jolteon EX (g1 28) | EUR 20.00 | 60% |
-| Charizard δ (ex14 4) | EUR 132.00 | 60% |
-| Vaporeon (hgss3 41) | EUR 3.66 | 60% |
-| Kyogre ex (ex14 95) | EUR 250.00 | 60% |
+| Blastoise & Piplup GX (sm12 38) | EUR 40.00 | 68% |
+| Raichu (pl4 27) | EUR 9.95 | 67% |
+| Ditto (mep 106) | EUR 5.00 | 66% |
+| Gyarados (hgss1 123) | EUR 300.00 | 62% |
+| Charizard (pl4 1) | EUR 50.00 | 61% |
+| Ditto (ex11 63) | EUR 30.00 | 61% |
+| Giratina (dp6 4) | EUR 30.00 | 61% |
+| Charmander (ex14 48) | EUR 3.08 | 60% |
 | Reshiram (bw11 28) | EUR 20.00 | 60% |
-| Mudkip ☆ (ex7 107) | EUR 10000.00 | 59% |
+| Gardevoir (pl1 8) | EUR 4.13 | 60% |
+| Feraligatr (hgssp HGSS07) | EUR 20.00 | 58% |
+| Giratina (pl1 27) | EUR 4.00 | 57% |
 
 Sets met de meeste kansrijke kaarten (bij de 10% hoogste kansen van vandaag):
 
 | set | kaarten | gemiddelde kans |
 |---|---|---|
-| ex11 | 8 | 44% |
-| ex14 | 6 | 50% |
-| smp | 5 | 44% |
-| pl4 | 4 | 51% |
-| hgss1 | 4 | 47% |
-| pl1 | 4 | 44% |
-| ex7 | 4 | 44% |
-| ex2 | 4 | 43% |
-| dp5 | 4 | 42% |
-| dp4 | 4 | 42% |
+| xyp | 19 | 34% |
+| ex14 | 13 | 40% |
+| smp | 13 | 38% |
+| pl4 | 12 | 40% |
+| ex11 | 11 | 39% |
+| hgss1 | 11 | 38% |
+| gym2 | 11 | 33% |
+| dp5 | 10 | 37% |
+| ex7 | 10 | 35% |
+| ecard3 | 10 | 34% |
 

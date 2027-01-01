@@ -1,97 +1,97 @@
-# Testlab op echte verkopen (2026-12-31)
+# Testlab op echte verkopen (2027-01-01)
 
-Cardmarket-verkoopgemiddelden van 20577 kaarten, van 2026-09-21 t/m 2026-12-30. Testmomenten met een uitkomst na 30 dagen: 149437 (6220 kaarten, 71 data, 2026-09-21 t/m 2026-11-30). Vandaag te beoordelen: 61 kaarten.
+Cardmarket-verkoopgemiddelden van 20577 kaarten, van 2026-09-21 t/m 2026-12-31. Testmomenten met een uitkomst na 30 dagen: 149501 (6234 kaarten, 72 data, 2026-09-21 t/m 2026-12-01). Vandaag te beoordelen: 6143 kaarten.
 
 Uitkomst: steeg het verkoopgemiddelde van 30 dagen (echte verkopen, niet te sturen met een vraagprijs). Handel = kopen tegen de goedkoopste aanbieding plus verzending, na 30 dagen verkopen tegen het verkoopgemiddelde min commissie en verpakking.
 
 ## Kans dat de verkoopprijs +10% stijgt in 30 dagen
 
-**Toets op kaarten** (basis: 23% steeg zoveel)
+**Toets op kaarten** (basis: 22% steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans | stegen echt | mediaan stijging | handel: mediaan | handel: met winst |
 |---|---|---|---|---|---|---|
-| basis | +0.0% | 23% | 23% (3747) | -0.9% | +54.7% | 74% |
-| verkopen | +4.4% | 41% | 47% (3747) | +8.3% | +355.2% | 97% |
-| aanbod | +3.6% | 32% | 31% (3747) | +4.1% | +59.8% | 77% |
-| logistisch | +11.5% | 58% | 51% (3747) | +10.9% | +322.5% | 93% |
-| boom | +17.9% | 66% | 71% (3747) | +21.7% | +303.4% | 96% |
+| basis | +0.0% | 23% | 23% (3742) | -0.7% | +54.7% | 74% |
+| verkopen | +4.1% | 45% | 42% (3742) | +6.2% | +311.6% | 96% |
+| aanbod | +3.5% | 33% | 33% (3742) | +3.6% | +80.6% | 79% |
+| logistisch | +11.3% | 59% | 49% (3742) | +9.0% | +308.7% | 90% |
+| boom | +18.0% | 66% | 70% (3742) | +20.6% | +283.3% | 96% |
 
-Ter vergelijking, alle testkaarten: handel mediaan +46.3%, met winst 73%.
+Ter vergelijking, alle testkaarten: handel mediaan +45.2%, met winst 74%.
 
-**Toets op tijd** (basis: 15% steeg zoveel)
+**Toets op tijd** (basis: 16% steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans | stegen echt | mediaan stijging | handel: mediaan | handel: met winst |
 |---|---|---|---|---|---|---|
-| basis | +0.0% | 24% | 16% (1483) | -4.2% | +60.7% | 73% |
-| verkopen | -0.5% | 46% | 23% (1483) | +2.4% | +254.9% | 95% |
-| aanbod | +0.9% | 35% | 25% (1483) | +1.8% | +86.1% | 81% |
-| logistisch | -2.3% | 62% | 24% (1483) | +2.5% | +329.8% | 95% |
-| boom | -4.3% | 66% | 34% (1483) | +4.6% | +287.0% | 97% |
+| basis | +0.0% | 24% | 16% (1199) | -4.5% | +59.4% | 72% |
+| verkopen | -0.2% | 45% | 23% (1199) | +2.4% | +253.3% | 95% |
+| aanbod | +1.1% | 34% | 25% (1199) | +1.9% | +87.5% | 81% |
+| logistisch | -1.3% | 60% | 26% (1199) | +2.5% | +318.9% | 94% |
+| boom | -3.4% | 65% | 37% (1199) | +5.1% | +285.2% | 96% |
 
-Ter vergelijking, alle testkaarten: handel mediaan +45.9%, met winst 74%.
+Ter vergelijking, alle testkaarten: handel mediaan +45.8%, met winst 74%.
 
-**Winnaar: aanbod.** Toplijst in de toets: 31% steeg minstens 10% (basis 23%); handel met winst 77%.
+**Winnaar: aanbod.** Toplijst in de toets: 33% steeg minstens 10% (basis 22%); handel met winst 79%.
 
 Toplijst van vandaag (eerste 15):
 
 | kaart | verkoopgemiddelde 30d | goedkoopste | kans |
 |---|---|---|---|
-| Mega Venusaur ex (Mega Evolution 155) | EUR 9.72 | EUR 4.70 | 32% |
-| Mega Gengar ex (Ascended Heroes 269) | EUR 33.13 | EUR 18.00 | 32% |
-| Bulbasaur (151 166) | EUR 61.15 | EUR 35.00 | 32% |
-| Mantyke (Paradox Rift 189) | EUR 16.31 | EUR 3.00 | 32% |
-| Cyrano (Surging Sparks 230) | EUR 5.01 | EUR 1.95 | 32% |
-| Vanillish (White Flare 112) | EUR 9.11 | EUR 3.98 | 32% |
-| Single Strike Urshifu VMAX (Battle Styles 167) | EUR 11.51 | EUR 4.99 | 32% |
-| Umbreon VMAX (Evolving Skies 95) | EUR 21.95 | EUR 10.00 | 32% |
-| Greninja ☆ (SWSH Black Star Promos SWSH144) | EUR 23.69 | EUR 13.00 | 32% |
-| Flareon V (SWSH Black Star Promos SWSH179) | EUR 109.01 | EUR 52.00 | 32% |
-| Pikachu V (SWSH Black Star Promos SWSH198) | EUR 3.04 | EUR 1.00 | 32% |
-| Mewtwo (Evolutions 51) | EUR 3.22 | EUR 0.20 | 32% |
-| Charizard V (SWSH Black Star Promos SWSH260) | EUR 45.52 | EUR 32.00 | 23% |
-| _____'s Pikachu (Celebrations Classic Collection CC008) | EUR 42.73 | EUR 14.00 | 18% |
-| Umbreon ☆ (Celebrations Classic Collection CC015) | EUR 130.80 | EUR 64.97 | 18% |
+| Klang (McDonald's Collection 2012 11) | EUR 18.26 | EUR 9.50 | 32% |
+| Emolga (McDonald's Collection 2012 6) | EUR 17.38 | EUR 8.00 | 32% |
+| Woobat (McDonald's Collection 2012 7) | EUR 14.33 | EUR 5.00 | 32% |
+| Bunnelby (McDonald's Collection 2014 10) | EUR 3.76 | EUR 0.35 | 32% |
+| Fennekin (McDonald's Collection 2014 3) | EUR 3.35 | EUR 0.30 | 32% |
+| Froakie (McDonald's Collection 2014 4) | EUR 5.44 | EUR 0.25 | 32% |
+| Pikachu (McDonald's Collection 2014 5) | EUR 9.62 | EUR 2.99 | 32% |
+| Inkay (McDonald's Collection 2014 6) | EUR 3.73 | EUR 0.35 | 32% |
+| Honedge (McDonald's Collection 2014 7) | EUR 5.15 | EUR 0.10 | 32% |
+| Swirlix (McDonald's Collection 2014 9) | EUR 3.37 | EUR 0.45 | 32% |
+| Torchic (McDonald's Collection 2015 3) | EUR 5.92 | EUR 0.49 | 32% |
+| Mudkip (McDonald's Collection 2015 5) | EUR 12.00 | EUR 1.50 | 32% |
+| Rhyhorn (McDonald's Collection 2015 8) | EUR 6.48 | EUR 0.15 | 32% |
+| Meditite (McDonald's Collection 2015 9) | EUR 7.91 | EUR 1.95 | 32% |
+| Dedenne (McDonald's Collection 2016 10) | EUR 6.19 | EUR 0.19 | 32% |
 
 Sets met de meeste kansrijke kaarten:
 
 | set | kaarten | gemiddelde kans |
 |---|---|---|
-| SWSH Black Star Promos | 3 | 32% |
-| Mega Evolution | 1 | 32% |
-| Ascended Heroes | 1 | 32% |
-| 151 | 1 | 32% |
-| Paradox Rift | 1 | 32% |
-| Surging Sparks | 1 | 32% |
-| White Flare | 1 | 32% |
-| Battle Styles | 1 | 32% |
-| Evolving Skies | 1 | 32% |
-| Evolutions | 1 | 32% |
+| SM Black Star Promos | 78 | 32% |
+| Aquapolis | 62 | 32% |
+| SWSH Black Star Promos | 55 | 32% |
+| Skyridge | 46 | 32% |
+| XY Black Star Promos | 45 | 32% |
+| Paldean Fates | 41 | 32% |
+| Unbroken Bonds | 35 | 32% |
+| Expedition Base Set | 30 | 32% |
+| Lost Thunder | 30 | 32% |
+| Cosmic Eclipse | 29 | 32% |
 
 ## Kans dat de verkoopprijs +20% stijgt in 30 dagen
 
-**Toets op kaarten** (basis: 13% steeg zoveel)
+**Toets op kaarten** (basis: 12% steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans | stegen echt | mediaan stijging | handel: mediaan | handel: met winst |
 |---|---|---|---|---|---|---|
-| basis | +0.0% | 13% | 13% (3747) | -0.9% | +54.7% | 74% |
-| verkopen | +2.5% | 26% | 30% (3747) | +8.3% | +355.2% | 97% |
-| aanbod | +1.7% | 19% | 18% (3747) | +4.1% | +59.8% | 77% |
-| logistisch | +8.8% | 39% | 38% (3747) | +11.1% | +351.7% | 95% |
-| boom | +16.2% | 50% | 55% (3747) | +23.4% | +329.6% | 97% |
+| basis | +0.0% | 13% | 14% (3742) | -0.7% | +54.7% | 74% |
+| verkopen | +2.6% | 28% | 27% (3742) | +6.2% | +311.6% | 96% |
+| aanbod | +1.9% | 19% | 17% (3742) | +3.5% | +43.9% | 73% |
+| logistisch | +8.6% | 40% | 37% (3742) | +10.1% | +339.8% | 93% |
+| boom | +16.4% | 51% | 53% (3742) | +22.3% | +317.4% | 97% |
 
-Ter vergelijking, alle testkaarten: handel mediaan +46.3%, met winst 73%.
+Ter vergelijking, alle testkaarten: handel mediaan +45.2%, met winst 74%.
 
 **Toets op tijd** (basis: 6% steeg zoveel)
 
 | methode | vaardigheid | toplijst: kans | stegen echt | mediaan stijging | handel: mediaan | handel: met winst |
 |---|---|---|---|---|---|---|
-| basis | +0.0% | 14% | 7% (1483) | -4.2% | +60.7% | 73% |
-| verkopen | -3.8% | 31% | 7% (1483) | +2.4% | +254.9% | 95% |
-| aanbod | -1.2% | 21% | 12% (1483) | +1.8% | +86.1% | 81% |
-| logistisch | -9.7% | 44% | 11% (1483) | +2.2% | +388.8% | 97% |
-| boom | -16.3% | 50% | 13% (1483) | +3.1% | +328.2% | 98% |
+| basis | +0.0% | 14% | 7% (1199) | -4.5% | +59.4% | 72% |
+| verkopen | -3.4% | 30% | 8% (1199) | +2.4% | +253.3% | 95% |
+| aanbod | -1.1% | 20% | 11% (1199) | +1.9% | +87.5% | 81% |
+| logistisch | -8.3% | 42% | 12% (1199) | +2.3% | +366.6% | 96% |
+| boom | -16.4% | 50% | 15% (1199) | +3.2% | +313.3% | 97% |
 
-Ter vergelijking, alle testkaarten: handel mediaan +45.9%, met winst 74%.
+Ter vergelijking, alle testkaarten: handel mediaan +45.8%, met winst 74%.
 
 **Geen winnaar:** geen methode is beter dan voor elke kaart hetzelfde percentage. Geen toplijst.
 
